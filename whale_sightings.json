@@ -192,7 +192,27 @@
     "seasonalStatus": "Salish Sea (SRKW range)"
   },
   {
-    "id": "2026-12-07-washington-us-orca-01",
+    "id": "2026-12-07-bremer-canyon-wa-orca-01",
+    "name": "Orca sighting (Bremer Canyon, WA (offshore))",
+    "species": "Orca",
+    "info": "iNaturalist observation by jade_f.",
+    "date": "2026-12-07",
+    "latitude": -34.7785983333,
+    "longitude": 119.5973966667,
+    "area": "Bremer Canyon, WA (offshore)",
+    "source": "https://www.inaturalist.org/observations/419260011",
+    "behaviors": [
+      "reported",
+      "vocalizing"
+    ],
+    "observedAt": "2026-12-08T04:57:35Z",
+    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/772622016/medium.jpg",
+    "photoLicense": "cc-by-nc",
+    "photoAttribution": "(c) jade_f, some rights reserved (CC BY-NC)",
+    "seasonalStatus": "Bremer Canyon, Australia"
+  },
+  {
+    "id": "2026-12-07-washington-us-orca-02",
     "name": "Orca sighting (Washington, US)",
     "species": "Orca",
     "info": "iNaturalist observation by acepants.",
@@ -1079,6 +1099,24 @@
     "seasonalStatus": "Salish Sea (SRKW range)"
   },
   {
+    "id": "2026-11-27-cabo-san-lucas-b-c-s-gray-01",
+    "name": "Gray Whale sighting (Cabo San Lucas, B.C.S., México)",
+    "species": "Gray Whale",
+    "info": "iNaturalist observation by silvanamorales.",
+    "date": "2026-11-27",
+    "latitude": 22.8648129,
+    "longitude": -109.8852149,
+    "area": "Cabo San Lucas, B.C.S., México",
+    "source": "https://www.inaturalist.org/observations/417364924",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2026-11-27T16:17:00Z",
+    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/768796754/medium.jpg",
+    "photoLicense": "cc-by-nc",
+    "photoAttribution": "(c) silvanamorales, some rights reserved (CC BY-NC)"
+  },
+  {
     "id": "2026-11-27-alta-no-fi-no-humpback-01",
     "name": "Humpback sighting (Alta, NO-FI, NO)",
     "species": "Humpback",
@@ -1353,6 +1391,22 @@
       "reported"
     ],
     "observedAt": "2026-11-25T02:00:00Z",
+    "notable": true
+  },
+  {
+    "id": "2026-11-24-canary-islands-fin-01",
+    "name": "Fin Whale sighting (Canary Islands (offshore), Spain)",
+    "species": "Fin Whale",
+    "info": "iNaturalist observation by carolina_narciso_pinto.",
+    "date": "2026-11-24",
+    "latitude": 28.1179380666,
+    "longitude": -16.9947879131,
+    "area": "Canary Islands (offshore), Spain",
+    "source": "https://www.inaturalist.org/observations/416891083",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2026-11-24T16:10:47Z",
     "notable": true
   },
   {
@@ -2654,6 +2708,22 @@
     "notable": true
   },
   {
+    "id": "2026-11-12-canary-islands-fin-01",
+    "name": "Fin Whale sighting (Canary Islands (offshore), Spain)",
+    "species": "Fin Whale",
+    "info": "iNaturalist observation by carolina_narciso_pinto.",
+    "date": "2026-11-12",
+    "latitude": 28.0390651857,
+    "longitude": -16.8903681313,
+    "area": "Canary Islands (offshore), Spain",
+    "source": "https://www.inaturalist.org/observations/414373652",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2026-11-12T10:15:42Z",
+    "notable": true
+  },
+  {
     "id": "2026-11-11-washington-us-orca-01",
     "name": "Orca sighting (Washington, US)",
     "species": "Orca",
@@ -3830,21 +3900,6 @@
     "notable": true
   },
   {
-    "id": "2026-11-09-california-united-st-sperm-04",
-    "name": "Sperm whale sighting (California, United States)",
-    "species": "Sperm whale",
-    "info": "OBIS record from Happywhale - Risso's dolphin in North Pacific Ocean (1 individuals). Observed 2026-11-09. Source: Happywhale.com.",
-    "date": "2026-11-09",
-    "latitude": 36.797427,
-    "longitude": -121.898015,
-    "area": "California, United States",
-    "source": "https://obis.org/occurrence/719232",
-    "behaviors": [
-      "reported"
-    ],
-    "notable": true
-  },
-  {
     "id": "2026-11-09-antarctica-humpback-04",
     "name": "Humpback sighting (Antarctica)",
     "species": "Humpback",
@@ -3854,6 +3909,21 @@
     "longitude": -63.0846,
     "area": "Antarctica",
     "source": "https://obis.org/occurrence/718483",
+    "behaviors": [
+      "reported"
+    ],
+    "notable": true
+  },
+  {
+    "id": "2026-11-09-california-united-st-sperm-04",
+    "name": "Sperm whale sighting (California, United States)",
+    "species": "Sperm whale",
+    "info": "OBIS record from Happywhale - Risso's dolphin in North Pacific Ocean (1 individuals). Observed 2026-11-09. Source: Happywhale.com.",
+    "date": "2026-11-09",
+    "latitude": 36.797427,
+    "longitude": -121.898015,
+    "area": "California, United States",
+    "source": "https://obis.org/occurrence/719232",
     "behaviors": [
       "reported"
     ],
