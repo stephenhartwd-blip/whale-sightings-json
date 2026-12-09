@@ -50,7 +50,43 @@
     "seasonalStatus": "Norwegian herring season orcas"
   },
   {
-    "id": "2026-12-08-bremer-canyon-orca-02",
+    "id": "2026-12-08-sydney-humpback-03",
+    "name": "Humpback sighting (Sydney (offshore), NSW, Australia)",
+    "species": "Humpback",
+    "info": "Parsed from whale_watching_sydney_sightings on 2026-12-08.",
+    "date": "2026-12-08",
+    "latitude": -33.86,
+    "longitude": 151.57000000000002,
+    "area": "Sydney (offshore), NSW, Australia",
+    "source": "https://www.whalewatchingsydney.com.au/whale-sightings/",
+    "behaviors": [
+      "reported",
+      "feeding",
+      "breaching",
+      "traveling"
+    ],
+    "notable": true
+  },
+  {
+    "id": "2026-12-08-sydney-orca-02",
+    "name": "Orca sighting (Sydney (offshore), NSW, Australia)",
+    "species": "Orca",
+    "info": "Parsed from whale_watching_sydney_sightings on 2026-12-08.",
+    "date": "2026-12-08",
+    "latitude": -33.86,
+    "longitude": 151.57000000000002,
+    "area": "Sydney (offshore), NSW, Australia",
+    "source": "https://www.whalewatchingsydney.com.au/whale-sightings/",
+    "behaviors": [
+      "reported",
+      "feeding",
+      "breaching",
+      "traveling"
+    ],
+    "notable": true
+  },
+  {
+    "id": "2026-12-08-bremer-canyon-orca-03",
     "name": "Orca sighting (Bremer Canyon (offshore), WA, Australia)",
     "species": "Orca",
     "info": "Parsed from whale_watch_wa on 2026-12-08.",
@@ -84,7 +120,7 @@
     "notable": true
   },
   {
-    "id": "2026-12-08-faxafloi-bay-humpback-03",
+    "id": "2026-12-08-faxafloi-bay-humpback-04",
     "name": "Humpback sighting (Faxafloi Bay (offshore), Reykjavik, Iceland)",
     "species": "Humpback",
     "info": "Parsed from elding_diary on 2026-12-08.",
@@ -102,7 +138,7 @@
     ]
   },
   {
-    "id": "2026-12-08-faxafloi-bay-orca-03",
+    "id": "2026-12-08-faxafloi-bay-orca-04",
     "name": "Orca sighting (Faxafloi Bay (offshore), Reykjavik, Iceland)",
     "species": "Orca",
     "info": "Parsed from elding_diary on 2026-12-08.",
@@ -121,7 +157,7 @@
     "notable": true
   },
   {
-    "id": "2026-12-08-bay-of-fundy-humpback-04",
+    "id": "2026-12-08-bay-of-fundy-humpback-05",
     "name": "Humpback sighting (Bay of Fundy (offshore), NS, Canada)",
     "species": "Humpback",
     "info": "Parsed from brier_island_whale_sightings on 2026-12-08.",
@@ -137,7 +173,7 @@
     ]
   },
   {
-    "id": "2026-12-08-bay-of-fundy-orca-04",
+    "id": "2026-12-08-bay-of-fundy-orca-05",
     "name": "Orca sighting (Bay of Fundy (offshore), NS, Canada)",
     "species": "Orca",
     "info": "Parsed from brier_island_whale_sightings on 2026-12-08.",
@@ -154,7 +190,7 @@
     "notable": true
   },
   {
-    "id": "2026-12-08-san-juan-islands-humpback-05",
+    "id": "2026-12-08-san-juan-islands-humpback-06",
     "name": "Humpback sighting (San Juan Islands (offshore), WA, USA)",
     "species": "Humpback",
     "info": "Parsed from sanjuan_safaris_whale_report on 2026-12-08.",
@@ -173,7 +209,7 @@
     "notable": true
   },
   {
-    "id": "2026-12-08-san-juan-islands-orca-05",
+    "id": "2026-12-08-san-juan-islands-orca-06",
     "name": "Orca sighting (San Juan Islands (offshore), WA, USA)",
     "species": "Orca",
     "info": "Parsed from sanjuan_safaris_whale_report on 2026-12-08.",
@@ -189,6 +225,26 @@
       "vocalizing",
       "traveling"
     ],
+    "seasonalStatus": "Salish Sea (SRKW range)"
+  },
+  {
+    "id": "2026-12-08-metro-vancouver-bc-c-orca-07",
+    "name": "Orca sighting (Metro Vancouver, BC, Canada)",
+    "species": "Orca",
+    "info": "iNaturalist observation by b_bio.",
+    "date": "2026-12-08",
+    "latitude": 49.303839453,
+    "longitude": -123.1132911355,
+    "area": "Metro Vancouver, BC, Canada",
+    "source": "https://www.inaturalist.org/observations/419342303",
+    "behaviors": [
+      "reported",
+      "hunting"
+    ],
+    "observedAt": "2026-12-08T22:19:00Z",
+    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/772787201/medium.jpg",
+    "photoLicense": "cc-by-nc",
+    "photoAttribution": "(c) Bernadette J, some rights reserved (CC BY-NC)",
     "seasonalStatus": "Salish Sea (SRKW range)"
   },
   {
@@ -215,6 +271,22 @@
     "id": "2026-12-07-washington-us-orca-02",
     "name": "Orca sighting (Washington, US)",
     "species": "Orca",
+    "info": "iNaturalist observation by michaeltownsend.",
+    "date": "2026-12-07",
+    "latitude": 47.325714753599996,
+    "longitude": -122.5607957113,
+    "area": "Washington, US",
+    "source": "https://www.inaturalist.org/observations/419379677",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2026-12-07T21:15:54Z",
+    "seasonalStatus": "Salish Sea (SRKW range)"
+  },
+  {
+    "id": "2026-12-07-washington-us-orca-03",
+    "name": "Orca sighting (Washington, US)",
+    "species": "Orca",
     "info": "iNaturalist observation by acepants.",
     "date": "2026-12-07",
     "latitude": 47.3039327321,
@@ -230,6 +302,25 @@
     "photoLicense": "cc-by-nc",
     "photoAttribution": "(c) acepants, some rights reserved (CC BY-NC)",
     "seasonalStatus": "Salish Sea (SRKW range)"
+  },
+  {
+    "id": "2026-12-07-thames-coromandel-di-humpback-01",
+    "name": "Humpback sighting (Thames-Coromandel District, Waikato Region, New Zealand)",
+    "species": "Humpback",
+    "info": "iNaturalist observation by shaun-lee.",
+    "date": "2026-12-07",
+    "latitude": -36.6593194444,
+    "longitude": 175.8476861111,
+    "area": "Thames-Coromandel District, Waikato Region, New Zealand",
+    "source": "https://www.inaturalist.org/observations/419334143",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2026-12-07T08:13:00Z",
+    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/772771653/medium.jpg",
+    "photoLicense": "cc-by",
+    "photoAttribution": "(c) Shaun Lee, some rights reserved (CC BY)",
+    "notable": true
   },
   {
     "id": "2026-12-06-la-paz-baja-californ-humpback-01",
@@ -551,10 +642,31 @@
       "reported"
     ],
     "observedAt": "2026-12-03T09:52:00Z",
+    "notable": true,
+    "headingDegrees": 231.3,
+    "headingCardinal": "SW",
+    "movedKm": 3.0,
+    "speedKmh": 0.6,
+    "headingFromId": "2026-12-02-canterbury-region-ne-humpback-01"
+  },
+  {
+    "id": "2026-12-02-canterbury-region-ne-humpback-01",
+    "name": "Humpback sighting (Canterbury Region, New Zealand)",
+    "species": "Humpback",
+    "info": "iNaturalist observation by anttanager.",
+    "date": "2026-12-02",
+    "latitude": -42.4327122736,
+    "longitude": 173.677792299,
+    "area": "Canterbury Region, New Zealand",
+    "source": "https://www.inaturalist.org/observations/419367478",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2026-12-03T04:42:00Z",
     "notable": true
   },
   {
-    "id": "2026-12-02-yzerfontein-south-af-humpback-01",
+    "id": "2026-12-02-yzerfontein-south-af-humpback-02",
     "name": "Humpback sighting (Yzerfontein, South Africa)",
     "species": "Humpback",
     "info": "iNaturalist observation by koosretief.",
@@ -573,7 +685,7 @@
     "notable": true
   },
   {
-    "id": "2026-12-02-korsfjorden-alta-nor-humpback-02",
+    "id": "2026-12-02-korsfjorden-alta-nor-humpback-03",
     "name": "Humpback sighting (Korsfjorden, Alta, Norway)",
     "species": "Humpback",
     "info": "iNaturalist observation by bierdna.",
@@ -591,7 +703,7 @@
     "photoAttribution": "(c) bjørn lie fostad, some rights reserved (CC BY-NC)"
   },
   {
-    "id": "2026-12-02-skjerv-y-no-tr-no-humpback-03",
+    "id": "2026-12-02-skjerv-y-no-tr-no-humpback-04",
     "name": "Humpback sighting (Skjervøy, NO-TR, NO)",
     "species": "Humpback",
     "info": "iNaturalist observation by suushathet.",
@@ -1391,22 +1503,6 @@
       "reported"
     ],
     "observedAt": "2026-11-25T02:00:00Z",
-    "notable": true
-  },
-  {
-    "id": "2026-11-24-canary-islands-fin-01",
-    "name": "Fin Whale sighting (Canary Islands (offshore), Spain)",
-    "species": "Fin Whale",
-    "info": "iNaturalist observation by carolina_narciso_pinto.",
-    "date": "2026-11-24",
-    "latitude": 28.1179380666,
-    "longitude": -16.9947879131,
-    "area": "Canary Islands (offshore), Spain",
-    "source": "https://www.inaturalist.org/observations/416891083",
-    "behaviors": [
-      "reported"
-    ],
-    "observedAt": "2026-11-24T16:10:47Z",
     "notable": true
   },
   {
@@ -2708,22 +2804,6 @@
     "notable": true
   },
   {
-    "id": "2026-11-12-canary-islands-fin-01",
-    "name": "Fin Whale sighting (Canary Islands (offshore), Spain)",
-    "species": "Fin Whale",
-    "info": "iNaturalist observation by carolina_narciso_pinto.",
-    "date": "2026-11-12",
-    "latitude": 28.0390651857,
-    "longitude": -16.8903681313,
-    "area": "Canary Islands (offshore), Spain",
-    "source": "https://www.inaturalist.org/observations/414373652",
-    "behaviors": [
-      "reported"
-    ],
-    "observedAt": "2026-11-12T10:15:42Z",
-    "notable": true
-  },
-  {
     "id": "2026-11-11-washington-us-orca-01",
     "name": "Orca sighting (Washington, US)",
     "species": "Orca",
@@ -3870,6 +3950,21 @@
     "notable": true
   },
   {
+    "id": "2026-11-09-antarctica-humpback-04",
+    "name": "Humpback sighting (Antarctica)",
+    "species": "Humpback",
+    "info": "OBIS record from Happywhale - Humpback whale in Southern Ocean (1 individuals). Observed 2026-11-09. Source: Happywhale.com.",
+    "date": "2026-11-09",
+    "latitude": -64.51712,
+    "longitude": -63.0846,
+    "area": "Antarctica",
+    "source": "https://obis.org/occurrence/718483",
+    "behaviors": [
+      "reported"
+    ],
+    "notable": true
+  },
+  {
     "id": "2026-11-09-hawaii-united-states-sperm-02",
     "name": "Sperm whale sighting (Hawaii, United States)",
     "species": "Sperm whale",
@@ -3894,21 +3989,6 @@
     "longitude": -121.898697,
     "area": "California, United States",
     "source": "https://obis.org/occurrence/719239",
-    "behaviors": [
-      "reported"
-    ],
-    "notable": true
-  },
-  {
-    "id": "2026-11-09-antarctica-humpback-04",
-    "name": "Humpback sighting (Antarctica)",
-    "species": "Humpback",
-    "info": "OBIS record from Happywhale - Humpback whale in Southern Ocean (1 individuals). Observed 2026-11-09. Source: Happywhale.com.",
-    "date": "2026-11-09",
-    "latitude": -64.51712,
-    "longitude": -63.0846,
-    "area": "Antarctica",
-    "source": "https://obis.org/occurrence/718483",
     "behaviors": [
       "reported"
     ],
