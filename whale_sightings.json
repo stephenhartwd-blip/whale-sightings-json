@@ -158,6 +158,39 @@
     "seasonalStatus": "Salish Sea (SRKW range)"
   },
   {
+    "id": "2026-12-19-dassen-island-south--humpback-05",
+    "name": "Humpback sighting (Dassen Island, South Africa)",
+    "species": "Humpback",
+    "info": "iNaturalist observation by nickleggatt.",
+    "date": "2026-12-19",
+    "latitude": -33.382,
+    "longitude": 18.07989,
+    "area": "Dassen Island, South Africa",
+    "source": "https://www.inaturalist.org/observations/420878147",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2026-12-19T09:51:00Z",
+    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/775916238/medium.jpg",
+    "photoLicense": "cc-by-nc",
+    "photoAttribution": "(c) Nick Leggatt, some rights reserved (CC BY-NC)",
+    "notable": true
+  },
+  {
+    "id": "2026-12-19-eyjafjordur-humpback-06",
+    "name": "Humpback sighting (Eyjafjordur (offshore), Akureyri, Iceland)",
+    "species": "Humpback",
+    "info": "Parsed from akureyri_blog on 2026-12-19.",
+    "date": "2026-12-19",
+    "latitude": 65.75,
+    "longitude": -18.15,
+    "area": "Eyjafjordur (offshore), Akureyri, Iceland",
+    "source": "https://www.whalewatchingakureyri.is/new-blog/",
+    "behaviors": [
+      "reported"
+    ]
+  },
+  {
     "id": "2026-12-18-eyjafjordur-humpback-01",
     "name": "Humpback sighting (Eyjafjordur (offshore), Akureyri, Iceland)",
     "species": "Humpback",
@@ -1862,20 +1895,6 @@
     "notable": true
   },
   {
-    "id": "2026-11-29-eyjafjordur-humpback-03",
-    "name": "Humpback sighting (Eyjafjordur (offshore), Akureyri, Iceland)",
-    "species": "Humpback",
-    "info": "Parsed from akureyri_blog on 2026-11-29.",
-    "date": "2026-11-29",
-    "latitude": 65.75,
-    "longitude": -18.15,
-    "area": "Eyjafjordur (offshore), Akureyri, Iceland",
-    "source": "https://www.whalewatchingakureyri.is/new-blog/",
-    "behaviors": [
-      "reported"
-    ]
-  },
-  {
     "id": "2026-11-28-sitka-ak-us-humpback-01",
     "name": "Humpback sighting (Sitka, AK, US)",
     "species": "Humpback",
@@ -2237,24 +2256,6 @@
     "seasonalStatus": "Salish Sea (SRKW range)"
   },
   {
-    "id": "2026-11-27-cabo-san-lucas-b-c-s-gray-01",
-    "name": "Gray Whale sighting (Cabo San Lucas, B.C.S., México)",
-    "species": "Gray Whale",
-    "info": "iNaturalist observation by silvanamorales.",
-    "date": "2026-11-27",
-    "latitude": 22.8648129,
-    "longitude": -109.8852149,
-    "area": "Cabo San Lucas, B.C.S., México",
-    "source": "https://www.inaturalist.org/observations/417364924",
-    "behaviors": [
-      "reported"
-    ],
-    "observedAt": "2026-11-27T16:17:00Z",
-    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/768796754/medium.jpg",
-    "photoLicense": "cc-by-nc",
-    "photoAttribution": "(c) silvanamorales, some rights reserved (CC BY-NC)"
-  },
-  {
     "id": "2026-11-27-alta-no-fi-no-humpback-01",
     "name": "Humpback sighting (Alta, NO-FI, NO)",
     "species": "Humpback",
@@ -2483,25 +2484,6 @@
     "notable": true
   },
   {
-    "id": "2026-11-24-bah-a-magdalena-sudc-humpback-02",
-    "name": "Humpback sighting (Bahía Magdalena, Sudcalifornia, 23080 La Paz, B.C.S., Mexico)",
-    "species": "Humpback",
-    "info": "iNaturalist observation by ealcaniz.",
-    "date": "2026-11-24",
-    "latitude": 24.2657130024,
-    "longitude": -111.6899303265,
-    "area": "Bahía Magdalena, Sudcalifornia, 23080 La Paz, B.C.S., Mexico",
-    "source": "https://www.inaturalist.org/observations/418466365",
-    "behaviors": [
-      "reported"
-    ],
-    "observedAt": "2026-11-25T03:09:00Z",
-    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/770998113/medium.jpg",
-    "photoLicense": "cc-by-nc-sa",
-    "photoAttribution": "(c) Edu Alcaniz, some rights reserved (CC BY-NC-SA)",
-    "notable": true
-  },
-  {
     "id": "2026-11-24-waitemata-and-gulf-w-orca-01",
     "name": "Orca sighting (Waitemata and Gulf Ward, Auckland, NZ)",
     "species": "Orca",
@@ -2515,6 +2497,22 @@
       "reported"
     ],
     "observedAt": "2026-11-25T02:00:00Z",
+    "notable": true
+  },
+  {
+    "id": "2026-11-24-dominica-caribbean-sperm-01",
+    "name": "Sperm whale sighting (Dominica, Caribbean (iNaturalist))",
+    "species": "Sperm whale",
+    "info": "iNaturalist observation by maria_l.",
+    "date": "2026-11-24",
+    "latitude": 15.3183971345,
+    "longitude": -61.5243705011,
+    "area": "Dominica, Caribbean (iNaturalist)",
+    "source": "https://www.inaturalist.org/observations/420501715",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2026-11-24T13:44:00Z",
     "notable": true
   },
   {
@@ -2535,25 +2533,6 @@
     "photoLicense": "cc-by-nc",
     "photoAttribution": "(c) bobhogenkamp, some rights reserved (CC BY-NC)",
     "notable": true
-  },
-  {
-    "id": "2026-11-23-mar-de-cort-s-mx-humpback-01",
-    "name": "Humpback sighting (Mar de Cortés, MX)",
-    "species": "Humpback",
-    "info": "iNaturalist observation by odalisramirez.",
-    "date": "2026-11-23",
-    "latitude": 23.4405669141,
-    "longitude": -109.4031378087,
-    "area": "Mar de Cortés, MX",
-    "source": "https://www.inaturalist.org/observations/416587980",
-    "behaviors": [
-      "reported"
-    ],
-    "observedAt": "2026-11-23T16:40:06Z",
-    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/767235590/medium.jpg",
-    "photoLicense": "cc-by-nc",
-    "photoAttribution": "(c) odalisramirez, some rights reserved (CC BY-NC)",
-    "seasonalStatus": "Mexican Pacific breeding season"
   },
   {
     "id": "2026-11-23-canterbury-nz-sperm-01",
@@ -3049,44 +3028,6 @@
     "notable": true
   },
   {
-    "id": "2026-11-21-23574-cabo-pulmo-b-c-humpback-01",
-    "name": "Humpback sighting (23574 Cabo Pulmo, B.C.S., México)",
-    "species": "Humpback",
-    "info": "iNaturalist observation by daniboy12.",
-    "date": "2026-11-21",
-    "latitude": 23.4358513,
-    "longitude": -109.4094436,
-    "area": "23574 Cabo Pulmo, B.C.S., México",
-    "source": "https://www.inaturalist.org/observations/416586755",
-    "behaviors": [
-      "reported"
-    ],
-    "observedAt": "2026-11-21T21:32:06Z",
-    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/767233055/medium.jpg",
-    "photoLicense": "cc-by-nc",
-    "photoAttribution": "(c) Dani AP, some rights reserved (CC BY-NC)",
-    "seasonalStatus": "Mexican Pacific breeding season"
-  },
-  {
-    "id": "2026-11-21-mar-de-cort-s-mx-humpback-02",
-    "name": "Humpback sighting (Mar de Cortés, MX)",
-    "species": "Humpback",
-    "info": "iNaturalist observation by sabday163.",
-    "date": "2026-11-21",
-    "latitude": 23.3967633333,
-    "longitude": -109.39875,
-    "area": "Mar de Cortés, MX",
-    "source": "https://www.inaturalist.org/observations/416402531",
-    "behaviors": [
-      "reported"
-    ],
-    "observedAt": "2026-11-21T21:19:43Z",
-    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/766867756/medium.jpg",
-    "photoLicense": "cc-by-nc",
-    "photoAttribution": "(c) sabday163, some rights reserved (CC BY-NC)",
-    "seasonalStatus": "Mexican Pacific breeding season"
-  },
-  {
     "id": "2026-11-21-lolita-punta-cantor-orca-01",
     "name": "Orca sighting (Lolita-Punta Cantor)",
     "species": "Orca",
@@ -3183,7 +3124,7 @@
     "notable": true
   },
   {
-    "id": "2026-11-21-hout-bay-cape-town-7-humpback-03",
+    "id": "2026-11-21-hout-bay-cape-town-7-humpback-01",
     "name": "Humpback sighting (Hout Bay, Cape Town, 7872, South Africa)",
     "species": "Humpback",
     "info": "iNaturalist observation by fynbos_whisperer.",
@@ -3325,23 +3266,7 @@
     "notable": true
   },
   {
-    "id": "2026-11-19-azores-sperm-02",
-    "name": "Sperm whale sighting (Azores (offshore), Portugal)",
-    "species": "Sperm whale",
-    "info": "iNaturalist observation by claudia_brandao.",
-    "date": "2026-11-19",
-    "latitude": 38.6743722792,
-    "longitude": -28.4861623872,
-    "area": "Azores (offshore), Portugal",
-    "source": "https://www.inaturalist.org/observations/415599174",
-    "behaviors": [
-      "reported"
-    ],
-    "observedAt": "2026-11-19T12:09:10Z",
-    "notable": true
-  },
-  {
-    "id": "2026-11-19-far-north-nz-no-nz-sperm-03",
+    "id": "2026-11-19-far-north-nz-no-nz-sperm-02",
     "name": "Sperm whale sighting (Far North, NZ-NO, NZ)",
     "species": "Sperm whale",
     "info": "iNaturalist observation by dr_stoat.",
