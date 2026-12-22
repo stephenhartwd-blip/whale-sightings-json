@@ -158,6 +158,62 @@
     "seasonalStatus": "Salish Sea (SRKW range)"
   },
   {
+    "id": "2026-12-22-mx-humpback-05",
+    "name": "Humpback sighting (MX)",
+    "species": "Humpback",
+    "info": "iNaturalist observation by isaaceckert.",
+    "date": "2026-12-22",
+    "latitude": 23.4685972059,
+    "longitude": -109.3943573734,
+    "area": "MX",
+    "source": "https://www.inaturalist.org/observations/421344195",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2026-12-22T17:21:00Z",
+    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/776874076/medium.jpg",
+    "photoLicense": "cc-by-nc",
+    "photoAttribution": "(c) Isaac Eckert, some rights reserved (CC BY-NC)",
+    "seasonalStatus": "Mexican Pacific breeding season"
+  },
+  {
+    "id": "2026-12-22-altafjorden-kviby-fi-orca-05",
+    "name": "Orca sighting (Altafjorden, Kviby, Finnmark, NO)",
+    "species": "Orca",
+    "info": "iNaturalist observation by violet_evergarden.",
+    "date": "2026-12-22",
+    "latitude": 70.0632268497,
+    "longitude": 23.122181256,
+    "area": "Altafjorden, Kviby, Finnmark, NO",
+    "source": "https://www.inaturalist.org/observations/421344080",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2026-12-22T12:38:22Z",
+    "notable": true,
+    "headingDegrees": 20.8,
+    "headingCardinal": "NNE",
+    "movedKm": 1.4,
+    "speedKmh": 6.2,
+    "headingFromId": "2026-12-22-altafjorden-talvik-f-orca-06"
+  },
+  {
+    "id": "2026-12-22-altafjorden-talvik-f-orca-06",
+    "name": "Orca sighting (Altafjorden, Talvik, Finnmark, NO)",
+    "species": "Orca",
+    "info": "iNaturalist observation by violet_evergarden.",
+    "date": "2026-12-22",
+    "latitude": 70.0514827565,
+    "longitude": 23.1090702961,
+    "area": "Altafjorden, Talvik, Finnmark, NO",
+    "source": "https://www.inaturalist.org/observations/421344522",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2026-12-22T12:24:45Z",
+    "notable": true
+  },
+  {
     "id": "2026-12-21-maui-county-hi-usa-humpback-01",
     "name": "Humpback sighting (Maui County, HI, USA)",
     "species": "Humpback",
@@ -268,6 +324,22 @@
     "behaviors": [
       "reported"
     ]
+  },
+  {
+    "id": "2026-12-19-mx-humpback-01",
+    "name": "Humpback sighting (MX)",
+    "species": "Humpback",
+    "info": "iNaturalist observation by sabine69520.",
+    "date": "2026-12-19",
+    "latitude": 20.6488052008,
+    "longitude": -105.4802210186,
+    "area": "MX",
+    "source": "https://www.inaturalist.org/observations/420967149",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2026-12-20T02:48:10Z",
+    "seasonalStatus": "Mexican Pacific breeding season"
   },
   {
     "id": "2026-12-19-salish-sea-saanich-b-gray-01",
@@ -400,7 +472,7 @@
     "seasonalStatus": "Salish Sea (SRKW range)"
   },
   {
-    "id": "2026-12-19-north-pacific-ocean--humpback-01",
+    "id": "2026-12-19-north-pacific-ocean--humpback-02",
     "name": "Humpback sighting (North Pacific Ocean, MX)",
     "species": "Humpback",
     "info": "iNaturalist observation by steinm.",
@@ -419,7 +491,7 @@
     "seasonalStatus": "Mexican Pacific breeding season"
   },
   {
-    "id": "2026-12-19-wejulia-beach-cabo-s-humpback-02",
+    "id": "2026-12-19-wejulia-beach-cabo-s-humpback-03",
     "name": "Humpback sighting (Wejulia Beach, Cabo San Lucas, B.C.S., MX)",
     "species": "Humpback",
     "info": "iNaturalist observation by tightontanago.",
@@ -479,7 +551,7 @@
     "seasonalStatus": "Salish Sea (SRKW range)"
   },
   {
-    "id": "2026-12-19-dassen-island-south--humpback-03",
+    "id": "2026-12-19-dassen-island-south--humpback-04",
     "name": "Humpback sighting (Dassen Island, South Africa)",
     "species": "Humpback",
     "info": "iNaturalist observation by nickleggatt.",
@@ -498,7 +570,7 @@
     "notable": true
   },
   {
-    "id": "2026-12-19-eyjafjordur-humpback-04",
+    "id": "2026-12-19-eyjafjordur-humpback-05",
     "name": "Humpback sighting (Eyjafjordur (offshore), Akureyri, Iceland)",
     "species": "Humpback",
     "info": "Parsed from akureyri_blog on 2026-12-19.",
@@ -543,6 +615,166 @@
     "photoLicense": "cc-by-nc",
     "photoAttribution": "(c) ronanmcqueen, some rights reserved (CC BY-NC)",
     "seasonalStatus": "Hawaii breeding season"
+  },
+  {
+    "id": "2026-12-17-auckland-new-zealand-orca-01",
+    "name": "Orca sighting (Auckland, New Zealand)",
+    "species": "Orca",
+    "info": "iNaturalist observation by mattrayner.",
+    "date": "2026-12-17",
+    "latitude": -36.751470607399995,
+    "longitude": 174.9861224946,
+    "area": "Auckland, New Zealand",
+    "source": "https://www.inaturalist.org/observations/421241765",
+    "behaviors": [
+      "reported",
+      "traveling"
+    ],
+    "observedAt": "2026-12-17T21:20:00Z",
+    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/776660628/medium.jpg",
+    "photoLicense": "cc-by-nc",
+    "photoAttribution": "(c) mattrayner, some rights reserved (CC BY-NC)",
+    "notable": true
+  },
+  {
+    "id": "2026-12-17-auckland-new-zealand-orca-02",
+    "name": "Orca sighting (Auckland, New Zealand)",
+    "species": "Orca",
+    "info": "iNaturalist observation by mattrayner.",
+    "date": "2026-12-17",
+    "latitude": -36.751470607399995,
+    "longitude": 174.9861224946,
+    "area": "Auckland, New Zealand",
+    "source": "https://www.inaturalist.org/observations/421241764",
+    "behaviors": [
+      "reported",
+      "traveling"
+    ],
+    "observedAt": "2026-12-17T21:20:00Z",
+    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/776660623/medium.jpg",
+    "photoLicense": "cc-by-nc",
+    "photoAttribution": "(c) mattrayner, some rights reserved (CC BY-NC)",
+    "notable": true
+  },
+  {
+    "id": "2026-12-17-auckland-new-zealand-orca-03",
+    "name": "Orca sighting (Auckland, New Zealand)",
+    "species": "Orca",
+    "info": "iNaturalist observation by mattrayner.",
+    "date": "2026-12-17",
+    "latitude": -36.751470607399995,
+    "longitude": 174.9861224946,
+    "area": "Auckland, New Zealand",
+    "source": "https://www.inaturalist.org/observations/421241761",
+    "behaviors": [
+      "reported",
+      "traveling"
+    ],
+    "observedAt": "2026-12-17T21:20:00Z",
+    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/776660627/medium.jpg",
+    "photoLicense": "cc-by-nc",
+    "photoAttribution": "(c) mattrayner, some rights reserved (CC BY-NC)",
+    "notable": true
+  },
+  {
+    "id": "2026-12-17-auckland-new-zealand-orca-04",
+    "name": "Orca sighting (Auckland, New Zealand)",
+    "species": "Orca",
+    "info": "iNaturalist observation by mattrayner.",
+    "date": "2026-12-17",
+    "latitude": -36.751470607399995,
+    "longitude": 174.9861224946,
+    "area": "Auckland, New Zealand",
+    "source": "https://www.inaturalist.org/observations/421241760",
+    "behaviors": [
+      "reported",
+      "traveling"
+    ],
+    "observedAt": "2026-12-17T21:20:00Z",
+    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/776660531/medium.jpg",
+    "photoLicense": "cc-by-nc",
+    "photoAttribution": "(c) mattrayner, some rights reserved (CC BY-NC)",
+    "notable": true
+  },
+  {
+    "id": "2026-12-17-auckland-new-zealand-orca-05",
+    "name": "Orca sighting (Auckland, New Zealand)",
+    "species": "Orca",
+    "info": "iNaturalist observation by mattrayner.",
+    "date": "2026-12-17",
+    "latitude": -36.751470607399995,
+    "longitude": 174.9861224946,
+    "area": "Auckland, New Zealand",
+    "source": "https://www.inaturalist.org/observations/421241759",
+    "behaviors": [
+      "reported",
+      "traveling"
+    ],
+    "observedAt": "2026-12-17T21:20:00Z",
+    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/776660529/medium.jpg",
+    "photoLicense": "cc-by-nc",
+    "photoAttribution": "(c) mattrayner, some rights reserved (CC BY-NC)",
+    "notable": true
+  },
+  {
+    "id": "2026-12-17-auckland-new-zealand-orca-06",
+    "name": "Orca sighting (Auckland, New Zealand)",
+    "species": "Orca",
+    "info": "iNaturalist observation by mattrayner.",
+    "date": "2026-12-17",
+    "latitude": -36.751470607399995,
+    "longitude": 174.9861224946,
+    "area": "Auckland, New Zealand",
+    "source": "https://www.inaturalist.org/observations/421241757",
+    "behaviors": [
+      "reported",
+      "traveling"
+    ],
+    "observedAt": "2026-12-17T21:20:00Z",
+    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/776660515/medium.jpg",
+    "photoLicense": "cc-by-nc",
+    "photoAttribution": "(c) mattrayner, some rights reserved (CC BY-NC)",
+    "notable": true
+  },
+  {
+    "id": "2026-12-17-auckland-new-zealand-orca-07",
+    "name": "Orca sighting (Auckland, New Zealand)",
+    "species": "Orca",
+    "info": "iNaturalist observation by mattrayner.",
+    "date": "2026-12-17",
+    "latitude": -36.751470607399995,
+    "longitude": 174.9861224946,
+    "area": "Auckland, New Zealand",
+    "source": "https://www.inaturalist.org/observations/421241756",
+    "behaviors": [
+      "reported",
+      "traveling"
+    ],
+    "observedAt": "2026-12-17T21:20:00Z",
+    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/776660513/medium.jpg",
+    "photoLicense": "cc-by-nc",
+    "photoAttribution": "(c) mattrayner, some rights reserved (CC BY-NC)",
+    "notable": true
+  },
+  {
+    "id": "2026-12-17-auckland-new-zealand-orca-08",
+    "name": "Orca sighting (Auckland, New Zealand)",
+    "species": "Orca",
+    "info": "iNaturalist observation by mattrayner.",
+    "date": "2026-12-17",
+    "latitude": -36.751470607399995,
+    "longitude": 174.9861224946,
+    "area": "Auckland, New Zealand",
+    "source": "https://www.inaturalist.org/observations/421241755",
+    "behaviors": [
+      "reported",
+      "traveling"
+    ],
+    "observedAt": "2026-12-17T21:20:00Z",
+    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/776660516/medium.jpg",
+    "photoLicense": "cc-by-nc",
+    "photoAttribution": "(c) mattrayner, some rights reserved (CC BY-NC)",
+    "notable": true
   },
   {
     "id": "2026-12-17-seattle-wa-usa-gray-01",
@@ -652,7 +884,87 @@
     "notable": true
   },
   {
-    "id": "2026-12-16-maui-county-hi-usa-humpback-01",
+    "id": "2026-12-16-pacific-mexico-humpback-01",
+    "name": "Humpback sighting (Pacific Mexico (offshore))",
+    "species": "Humpback",
+    "info": "iNaturalist observation by tidechaser96.",
+    "date": "2026-12-16",
+    "latitude": 20.7087895125,
+    "longitude": -105.5587155382,
+    "area": "Pacific Mexico (offshore)",
+    "source": "https://www.inaturalist.org/observations/420673999",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2026-12-16T21:49:00Z",
+    "seasonalStatus": "Mexican Pacific breeding season"
+  },
+  {
+    "id": "2026-12-16-pacific-mexico-humpback-02",
+    "name": "Humpback sighting (Pacific Mexico (offshore))",
+    "species": "Humpback",
+    "info": "iNaturalist observation by tidechaser96.",
+    "date": "2026-12-16",
+    "latitude": 20.7087895125,
+    "longitude": -105.5587155382,
+    "area": "Pacific Mexico (offshore)",
+    "source": "https://www.inaturalist.org/observations/420674000",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2026-12-16T21:38:00Z",
+    "seasonalStatus": "Mexican Pacific breeding season"
+  },
+  {
+    "id": "2026-12-16-pacific-mexico-humpback-03",
+    "name": "Humpback sighting (Pacific Mexico (offshore))",
+    "species": "Humpback",
+    "info": "iNaturalist observation by tidechaser96.",
+    "date": "2026-12-16",
+    "latitude": 20.7087895125,
+    "longitude": -105.5587155382,
+    "area": "Pacific Mexico (offshore)",
+    "source": "https://www.inaturalist.org/observations/420674004",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2026-12-16T21:33:00Z",
+    "seasonalStatus": "Mexican Pacific breeding season"
+  },
+  {
+    "id": "2026-12-16-pacific-mexico-humpback-04",
+    "name": "Humpback sighting (Pacific Mexico (offshore))",
+    "species": "Humpback",
+    "info": "iNaturalist observation by tidechaser96.",
+    "date": "2026-12-16",
+    "latitude": 20.7087895125,
+    "longitude": -105.5587155382,
+    "area": "Pacific Mexico (offshore)",
+    "source": "https://www.inaturalist.org/observations/420673998",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2026-12-16T21:28:00Z",
+    "seasonalStatus": "Mexican Pacific breeding season"
+  },
+  {
+    "id": "2026-12-16-pacific-mexico-humpback-05",
+    "name": "Humpback sighting (Pacific Mexico (offshore))",
+    "species": "Humpback",
+    "info": "iNaturalist observation by tidechaser96.",
+    "date": "2026-12-16",
+    "latitude": 20.7087895125,
+    "longitude": -105.5587155382,
+    "area": "Pacific Mexico (offshore)",
+    "source": "https://www.inaturalist.org/observations/420673997",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2026-12-16T21:26:00Z",
+    "seasonalStatus": "Mexican Pacific breeding season"
+  },
+  {
+    "id": "2026-12-16-maui-county-hi-usa-humpback-06",
     "name": "Humpback sighting (Maui County, HI, USA)",
     "species": "Humpback",
     "info": "iNaturalist observation by bbarker505.",
@@ -673,10 +985,10 @@
     "headingCardinal": "NNW",
     "movedKm": 4.2,
     "speedKmh": 9.0,
-    "headingFromId": "2026-12-16-maui-county-hi-usa-humpback-02"
+    "headingFromId": "2026-12-16-maui-county-hi-usa-humpback-07"
   },
   {
-    "id": "2026-12-16-maui-county-hi-usa-humpback-02",
+    "id": "2026-12-16-maui-county-hi-usa-humpback-07",
     "name": "Humpback sighting (Maui County, HI, USA)",
     "species": "Humpback",
     "info": "iNaturalist observation by bbarker505.",
@@ -697,10 +1009,10 @@
     "headingCardinal": "W",
     "movedKm": 1.2,
     "speedKmh": 3.7,
-    "headingFromId": "2026-12-16-maui-county-hi-usa-humpback-03"
+    "headingFromId": "2026-12-16-maui-county-hi-usa-humpback-08"
   },
   {
-    "id": "2026-12-16-maui-county-hi-usa-humpback-03",
+    "id": "2026-12-16-maui-county-hi-usa-humpback-08",
     "name": "Humpback sighting (Maui County, HI, USA)",
     "species": "Humpback",
     "info": "iNaturalist observation by bbarker505.",
@@ -721,10 +1033,10 @@
     "headingCardinal": "SSW",
     "movedKm": 1.6,
     "speedKmh": 3.9,
-    "headingFromId": "2026-12-16-maui-county-us-hi-us-humpback-04"
+    "headingFromId": "2026-12-16-maui-county-us-hi-us-humpback-09"
   },
   {
-    "id": "2026-12-16-maui-county-us-hi-us-humpback-04",
+    "id": "2026-12-16-maui-county-us-hi-us-humpback-09",
     "name": "Humpback sighting (Maui County, US-HI, US)",
     "species": "Humpback",
     "info": "iNaturalist observation by bbarker505.",
@@ -743,7 +1055,7 @@
     "seasonalStatus": "Hawaii breeding season"
   },
   {
-    "id": "2026-12-16-eyjafjordur-humpback-05",
+    "id": "2026-12-16-eyjafjordur-humpback-10",
     "name": "Humpback sighting (Eyjafjordur (offshore), Akureyri, Iceland)",
     "species": "Humpback",
     "info": "Parsed from akureyri_blog on 2026-12-16.",
@@ -1673,7 +1985,23 @@
     "seasonalStatus": "California migration corridor"
   },
   {
-    "id": "2026-12-04-simon-s-town-cape-to-humpback-02",
+    "id": "2026-12-04-dare-county-nc-usa-humpback-02",
+    "name": "Humpback sighting (Dare County, NC, USA)",
+    "species": "Humpback",
+    "info": "iNaturalist observation by garryaceae.",
+    "date": "2026-12-04",
+    "latitude": 35.931433176300004,
+    "longitude": -75.5917156488,
+    "area": "Dare County, NC, USA",
+    "source": "https://www.inaturalist.org/observations/419194019",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2026-12-04T15:49:23Z",
+    "notable": true
+  },
+  {
+    "id": "2026-12-04-simon-s-town-cape-to-humpback-03",
     "name": "Humpback sighting (Simon's Town, Cape Town, 7975, South Africa)",
     "species": "Humpback",
     "info": "iNaturalist observation by slowphiebland.",
@@ -1945,7 +2273,26 @@
     "notable": true
   },
   {
-    "id": "2026-12-02-yzerfontein-south-af-humpback-02",
+    "id": "2026-12-02-southern-shores-beac-humpback-02",
+    "name": "Humpback sighting (Southern Shores Beach, Dare County, NC, USA)",
+    "species": "Humpback",
+    "info": "iNaturalist observation by jefflewisnature.",
+    "date": "2026-12-02",
+    "latitude": 36.160764821700006,
+    "longitude": -75.7316728723,
+    "area": "Southern Shores Beach, Dare County, NC, USA",
+    "source": "https://www.inaturalist.org/observations/421093927",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2026-12-02T15:56:00Z",
+    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/776349902/medium.jpg",
+    "photoLicense": "cc-by-nc",
+    "photoAttribution": "(c) jefflewisnature, some rights reserved (CC BY-NC)",
+    "notable": true
+  },
+  {
+    "id": "2026-12-02-yzerfontein-south-af-humpback-03",
     "name": "Humpback sighting (Yzerfontein, South Africa)",
     "species": "Humpback",
     "info": "iNaturalist observation by koosretief.",
@@ -1964,7 +2311,7 @@
     "notable": true
   },
   {
-    "id": "2026-12-02-korsfjorden-alta-nor-humpback-03",
+    "id": "2026-12-02-korsfjorden-alta-nor-humpback-04",
     "name": "Humpback sighting (Korsfjorden, Alta, Norway)",
     "species": "Humpback",
     "info": "iNaturalist observation by bierdna.",
@@ -1982,7 +2329,7 @@
     "photoAttribution": "(c) bjørn lie fostad, some rights reserved (CC BY-NC)"
   },
   {
-    "id": "2026-12-02-skjerv-y-no-tr-no-humpback-04",
+    "id": "2026-12-02-skjerv-y-no-tr-no-humpback-05",
     "name": "Humpback sighting (Skjervøy, NO-TR, NO)",
     "species": "Humpback",
     "info": "iNaturalist observation by suushathet.",
@@ -2169,26 +2516,7 @@
     "seasonalStatus": "Salish Sea (SRKW range)"
   },
   {
-    "id": "2026-11-30-pacific-ocean-huatul-humpback-02",
-    "name": "Humpback sighting (Pacific Ocean, Huatulco Oaxaca Mexico)",
-    "species": "Humpback",
-    "info": "iNaturalist observation by jaspersail.",
-    "date": "2026-11-30",
-    "latitude": 15.6893190596,
-    "longitude": -96.1568068355,
-    "area": "Pacific Ocean, Huatulco Oaxaca Mexico",
-    "source": "https://www.inaturalist.org/observations/420054888",
-    "behaviors": [
-      "reported"
-    ],
-    "observedAt": "2026-11-30T18:16:00Z",
-    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/774243008/medium.jpg",
-    "photoLicense": "cc-by-nc",
-    "photoAttribution": "(c) John Christensen, some rights reserved (CC BY-NC)",
-    "notable": true
-  },
-  {
-    "id": "2026-11-30-skjerv-y-municipalit-humpback-03",
+    "id": "2026-11-30-skjerv-y-municipalit-humpback-02",
     "name": "Humpback sighting (Skjervøy municipality, Norway)",
     "species": "Humpback",
     "info": "iNaturalist observation by clickid.",
@@ -2206,42 +2534,7 @@
     "photoAttribution": "(c) clickid, some rights reserved (CC BY-NC)"
   },
   {
-    "id": "2026-11-30-north-pacific-ocean--humpback-04",
-    "name": "Humpback sighting (North Pacific Ocean, MX)",
-    "species": "Humpback",
-    "info": "iNaturalist observation by dylanrinda.",
-    "date": "2026-11-30",
-    "latitude": 22.8756383333,
-    "longitude": -109.8872133333,
-    "area": "North Pacific Ocean, MX",
-    "source": "https://www.inaturalist.org/observations/417978938",
-    "behaviors": [
-      "reported"
-    ],
-    "observedAt": "2026-11-30T17:21:38Z",
-    "seasonalStatus": "Mexican Pacific breeding season"
-  },
-  {
-    "id": "2026-11-29-v4xv-wc-tourist-corr-humpback-01",
-    "name": "Humpback sighting (V4XV+WC, Tourist Corridor, Cabo Bello, 23455 Cabo San Lucas, BCS, México)",
-    "species": "Humpback",
-    "info": "iNaturalist observation by angel-saurio42.",
-    "date": "2026-11-29",
-    "latitude": 22.879472500000002,
-    "longitude": -109.8557329,
-    "area": "V4XV+WC, Tourist Corridor, Cabo Bello, 23455 Cabo San Lucas, BCS, México",
-    "source": "https://www.inaturalist.org/observations/420119578",
-    "behaviors": [
-      "reported"
-    ],
-    "observedAt": "2026-11-29T19:17:08Z",
-    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/774379346/medium.jpg",
-    "photoLicense": "cc-by-nc",
-    "photoAttribution": "(c) Angel mejía, some rights reserved (CC BY-NC)",
-    "seasonalStatus": "Mexican Pacific breeding season"
-  },
-  {
-    "id": "2026-11-29-west-coast-district--humpback-02",
+    "id": "2026-11-29-west-coast-district--humpback-01",
     "name": "Humpback sighting (West Coast District Municipality, South Africa)",
     "species": "Humpback",
     "info": "iNaturalist observation by momentsinjensworld.",
@@ -2810,25 +3103,6 @@
     "seasonalStatus": "Salish Sea (SRKW range)"
   },
   {
-    "id": "2026-11-24-bah-a-magdalena-sudc-humpback-01",
-    "name": "Humpback sighting (Bahía Magdalena, Sudcalifornia, 23080 La Paz, B.C.S., Mexico)",
-    "species": "Humpback",
-    "info": "iNaturalist observation by ealcaniz.",
-    "date": "2026-11-24",
-    "latitude": 24.2657130024,
-    "longitude": -111.6899303265,
-    "area": "Bahía Magdalena, Sudcalifornia, 23080 La Paz, B.C.S., Mexico",
-    "source": "https://www.inaturalist.org/observations/418466365",
-    "behaviors": [
-      "reported"
-    ],
-    "observedAt": "2026-11-25T03:09:00Z",
-    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/770998113/medium.jpg",
-    "photoLicense": "cc-by-nc-sa",
-    "photoAttribution": "(c) Edu Alcaniz, some rights reserved (CC BY-NC-SA)",
-    "notable": true
-  },
-  {
     "id": "2026-11-24-waitemata-and-gulf-w-orca-01",
     "name": "Orca sighting (Waitemata and Gulf Ward, Auckland, NZ)",
     "species": "Orca",
@@ -2845,20 +3119,54 @@
     "notable": true
   },
   {
-    "id": "2026-11-24-dominica-caribbean-sperm-01",
-    "name": "Sperm whale sighting (Dominica, Caribbean (iNaturalist))",
+    "id": "2026-11-24-canary-islands-fin-01",
+    "name": "Fin Whale sighting (Canary Islands (offshore), Spain)",
+    "species": "Fin Whale",
+    "info": "iNaturalist observation by carolina_narciso_pinto.",
+    "date": "2026-11-24",
+    "latitude": 28.1179380666,
+    "longitude": -16.9947879131,
+    "area": "Canary Islands (offshore), Spain",
+    "source": "https://www.inaturalist.org/observations/416891083",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2026-11-24T16:10:47Z",
+    "notable": true
+  },
+  {
+    "id": "2026-11-24-caribbean-sea-sperm-01",
+    "name": "Sperm whale sighting (Caribbean Sea (offshore))",
     "species": "Sperm whale",
     "info": "iNaturalist observation by maria_l.",
     "date": "2026-11-24",
     "latitude": 15.3183971345,
     "longitude": -61.5243705011,
-    "area": "Dominica, Caribbean (iNaturalist)",
+    "area": "Caribbean Sea (offshore)",
     "source": "https://www.inaturalist.org/observations/420501715",
     "behaviors": [
       "reported"
     ],
     "observedAt": "2026-11-24T13:44:00Z",
     "notable": true
+  },
+  {
+    "id": "2026-11-23-b7607-provincia-de-b-humpback-01",
+    "name": "Humpback sighting (B7607, Provincia de Buenos Aires, Argentina)",
+    "species": "Humpback",
+    "info": "iNaturalist observation by giselep.",
+    "date": "2026-11-23",
+    "latitude": -38.2917834762,
+    "longitude": -57.8232565758,
+    "area": "B7607, Provincia de Buenos Aires, Argentina",
+    "source": "https://www.inaturalist.org/observations/420273826",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2026-11-23T23:48:47Z",
+    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/774712251/medium.jpg",
+    "photoLicense": "cc-by-nc",
+    "photoAttribution": "(c) Gisele, some rights reserved (CC BY-NC)"
   },
   {
     "id": "2026-11-23-burfjord-troms-no-orca-01",
@@ -2878,25 +3186,6 @@
     "photoLicense": "cc-by-nc",
     "photoAttribution": "(c) bobhogenkamp, some rights reserved (CC BY-NC)",
     "notable": true
-  },
-  {
-    "id": "2026-11-23-mar-de-cort-s-mx-humpback-01",
-    "name": "Humpback sighting (Mar de Cortés, MX)",
-    "species": "Humpback",
-    "info": "iNaturalist observation by odalisramirez.",
-    "date": "2026-11-23",
-    "latitude": 23.4405669141,
-    "longitude": -109.4031378087,
-    "area": "Mar de Cortés, MX",
-    "source": "https://www.inaturalist.org/observations/416587980",
-    "behaviors": [
-      "reported"
-    ],
-    "observedAt": "2026-11-23T16:40:06Z",
-    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/767235590/medium.jpg",
-    "photoLicense": "cc-by-nc",
-    "photoAttribution": "(c) odalisramirez, some rights reserved (CC BY-NC)",
-    "seasonalStatus": "Mexican Pacific breeding season"
   },
   {
     "id": "2026-11-23-canterbury-nz-sperm-01",
