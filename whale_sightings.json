@@ -211,6 +211,27 @@
       "reported"
     ],
     "observedAt": "2026-12-22T12:24:45Z",
+    "notable": true,
+    "headingDegrees": 302.8,
+    "headingCardinal": "WNW",
+    "movedKm": 2.2,
+    "speedKmh": 1.3,
+    "headingFromId": "2026-12-22-altafjorden-kviby-fi-orca-07"
+  },
+  {
+    "id": "2026-12-22-altafjorden-kviby-fi-orca-07",
+    "name": "Orca sighting (Altafjorden, Kviby, Finnmark, NO)",
+    "species": "Orca",
+    "info": "iNaturalist observation by violet_evergarden.",
+    "date": "2026-12-22",
+    "latitude": 70.0405750321,
+    "longitude": 23.1586844978,
+    "area": "Altafjorden, Kviby, Finnmark, NO",
+    "source": "https://www.inaturalist.org/observations/421344373",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2026-12-22T10:37:42Z",
     "notable": true
   },
   {
@@ -1334,6 +1355,22 @@
     "seasonalStatus": "Salish Sea (SRKW range)"
   },
   {
+    "id": "2026-12-12-north-pacific-ocean--humpback-02",
+    "name": "Humpback sighting (North Pacific Ocean, HI, US)",
+    "species": "Humpback",
+    "info": "iNaturalist observation by aburke.",
+    "date": "2026-12-12",
+    "latitude": 19.7676501426,
+    "longitude": -156.0731571517,
+    "area": "North Pacific Ocean, HI, US",
+    "source": "https://www.inaturalist.org/observations/421361902",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2026-12-12T21:42:59Z",
+    "seasonalStatus": "Hawaii breeding season"
+  },
+  {
     "id": "2026-12-12-atlantic-ocean-argen-orca-02",
     "name": "Orca sighting (Atlantic Ocean - Argentina EEZ)",
     "species": "Orca",
@@ -1349,7 +1386,7 @@
     "notable": true
   },
   {
-    "id": "2026-12-12-eyjafjordur-humpback-02",
+    "id": "2026-12-12-eyjafjordur-humpback-03",
     "name": "Humpback sighting (Eyjafjordur (offshore), Akureyri, Iceland)",
     "species": "Humpback",
     "info": "Parsed from akureyri_blog on 2026-12-12.",
@@ -1985,23 +2022,7 @@
     "seasonalStatus": "California migration corridor"
   },
   {
-    "id": "2026-12-04-dare-county-nc-usa-humpback-02",
-    "name": "Humpback sighting (Dare County, NC, USA)",
-    "species": "Humpback",
-    "info": "iNaturalist observation by garryaceae.",
-    "date": "2026-12-04",
-    "latitude": 35.931433176300004,
-    "longitude": -75.5917156488,
-    "area": "Dare County, NC, USA",
-    "source": "https://www.inaturalist.org/observations/419194019",
-    "behaviors": [
-      "reported"
-    ],
-    "observedAt": "2026-12-04T15:49:23Z",
-    "notable": true
-  },
-  {
-    "id": "2026-12-04-simon-s-town-cape-to-humpback-03",
+    "id": "2026-12-04-simon-s-town-cape-to-humpback-02",
     "name": "Humpback sighting (Simon's Town, Cape Town, 7975, South Africa)",
     "species": "Humpback",
     "info": "iNaturalist observation by slowphiebland.",
@@ -2273,26 +2294,7 @@
     "notable": true
   },
   {
-    "id": "2026-12-02-southern-shores-beac-humpback-02",
-    "name": "Humpback sighting (Southern Shores Beach, Dare County, NC, USA)",
-    "species": "Humpback",
-    "info": "iNaturalist observation by jefflewisnature.",
-    "date": "2026-12-02",
-    "latitude": 36.160764821700006,
-    "longitude": -75.7316728723,
-    "area": "Southern Shores Beach, Dare County, NC, USA",
-    "source": "https://www.inaturalist.org/observations/421093927",
-    "behaviors": [
-      "reported"
-    ],
-    "observedAt": "2026-12-02T15:56:00Z",
-    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/776349902/medium.jpg",
-    "photoLicense": "cc-by-nc",
-    "photoAttribution": "(c) jefflewisnature, some rights reserved (CC BY-NC)",
-    "notable": true
-  },
-  {
-    "id": "2026-12-02-yzerfontein-south-af-humpback-03",
+    "id": "2026-12-02-yzerfontein-south-af-humpback-02",
     "name": "Humpback sighting (Yzerfontein, South Africa)",
     "species": "Humpback",
     "info": "iNaturalist observation by koosretief.",
@@ -2311,7 +2313,7 @@
     "notable": true
   },
   {
-    "id": "2026-12-02-korsfjorden-alta-nor-humpback-04",
+    "id": "2026-12-02-korsfjorden-alta-nor-humpback-03",
     "name": "Humpback sighting (Korsfjorden, Alta, Norway)",
     "species": "Humpback",
     "info": "iNaturalist observation by bierdna.",
@@ -2329,7 +2331,7 @@
     "photoAttribution": "(c) bjørn lie fostad, some rights reserved (CC BY-NC)"
   },
   {
-    "id": "2026-12-02-skjerv-y-no-tr-no-humpback-05",
+    "id": "2026-12-02-skjerv-y-no-tr-no-humpback-04",
     "name": "Humpback sighting (Skjervøy, NO-TR, NO)",
     "species": "Humpback",
     "info": "iNaturalist observation by suushathet.",
@@ -3132,22 +3134,6 @@
       "reported"
     ],
     "observedAt": "2026-11-24T16:10:47Z",
-    "notable": true
-  },
-  {
-    "id": "2026-11-24-caribbean-sea-sperm-01",
-    "name": "Sperm whale sighting (Caribbean Sea (offshore))",
-    "species": "Sperm whale",
-    "info": "iNaturalist observation by maria_l.",
-    "date": "2026-11-24",
-    "latitude": 15.3183971345,
-    "longitude": -61.5243705011,
-    "area": "Caribbean Sea (offshore)",
-    "source": "https://www.inaturalist.org/observations/420501715",
-    "behaviors": [
-      "reported"
-    ],
-    "observedAt": "2026-11-24T13:44:00Z",
     "notable": true
   },
   {
