@@ -35,43 +35,7 @@
     "seasonalStatus": "Norwegian herring season orcas"
   },
   {
-    "id": "2026-12-28-sydney-humpback-02",
-    "name": "Humpback sighting (Sydney (offshore), NSW, Australia)",
-    "species": "Humpback",
-    "info": "Parsed from whale_watching_sydney_sightings on 2026-12-28.",
-    "date": "2026-12-28",
-    "latitude": -33.86,
-    "longitude": 151.57000000000002,
-    "area": "Sydney (offshore), NSW, Australia",
-    "source": "https://www.whalewatchingsydney.com.au/whale-sightings/",
-    "behaviors": [
-      "reported",
-      "feeding",
-      "breaching",
-      "traveling"
-    ],
-    "notable": true
-  },
-  {
-    "id": "2026-12-28-sydney-orca-02",
-    "name": "Orca sighting (Sydney (offshore), NSW, Australia)",
-    "species": "Orca",
-    "info": "Parsed from whale_watching_sydney_sightings on 2026-12-28.",
-    "date": "2026-12-28",
-    "latitude": -33.86,
-    "longitude": 151.57000000000002,
-    "area": "Sydney (offshore), NSW, Australia",
-    "source": "https://www.whalewatchingsydney.com.au/whale-sightings/",
-    "behaviors": [
-      "reported",
-      "feeding",
-      "breaching",
-      "traveling"
-    ],
-    "notable": true
-  },
-  {
-    "id": "2026-12-28-bremer-canyon-orca-03",
+    "id": "2026-12-28-bremer-canyon-orca-02",
     "name": "Orca sighting (Bremer Canyon (offshore), WA, Australia)",
     "species": "Orca",
     "info": "Parsed from whale_watch_wa on 2026-12-28.",
@@ -105,7 +69,7 @@
     "notable": true
   },
   {
-    "id": "2026-12-28-faxafloi-bay-humpback-03",
+    "id": "2026-12-28-faxafloi-bay-humpback-02",
     "name": "Humpback sighting (Faxafloi Bay (offshore), Reykjavik, Iceland)",
     "species": "Humpback",
     "info": "Parsed from elding_diary on 2026-12-28.",
@@ -121,6 +85,39 @@
       "breaching",
       "traveling"
     ]
+  },
+  {
+    "id": "2026-12-28-bay-of-fundy-humpback-03",
+    "name": "Humpback sighting (Bay of Fundy (offshore), NS, Canada)",
+    "species": "Humpback",
+    "info": "Parsed from brier_island_whale_sightings on 2026-12-28.",
+    "date": "2026-12-28",
+    "latitude": 44.26,
+    "longitude": -66.42,
+    "area": "Bay of Fundy (offshore), NS, Canada",
+    "source": "https://brierislandwhalewatch.com/whale-watching/whale-sightings/",
+    "behaviors": [
+      "reported",
+      "hunting",
+      "vocalizing"
+    ]
+  },
+  {
+    "id": "2026-12-28-bay-of-fundy-orca-03",
+    "name": "Orca sighting (Bay of Fundy (offshore), NS, Canada)",
+    "species": "Orca",
+    "info": "Parsed from brier_island_whale_sightings on 2026-12-28.",
+    "date": "2026-12-28",
+    "latitude": 44.26,
+    "longitude": -66.42,
+    "area": "Bay of Fundy (offshore), NS, Canada",
+    "source": "https://brierislandwhalewatch.com/whale-watching/whale-sightings/",
+    "behaviors": [
+      "reported",
+      "hunting",
+      "vocalizing"
+    ],
+    "notable": true
   },
   {
     "id": "2026-12-28-san-juan-islands-humpback-04",
@@ -159,6 +156,25 @@
       "traveling"
     ],
     "seasonalStatus": "Salish Sea (SRKW range)"
+  },
+  {
+    "id": "2026-12-28-mx-humpback-05",
+    "name": "Humpback sighting (MX)",
+    "species": "Humpback",
+    "info": "iNaturalist observation by ut_waspsguy.",
+    "date": "2026-12-28",
+    "latitude": 20.7507140095,
+    "longitude": -105.5542812003,
+    "area": "MX",
+    "source": "https://www.inaturalist.org/observations/422318883",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2026-12-28T19:14:00Z",
+    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/778872928/medium.jpg",
+    "photoLicense": "cc-by-nc",
+    "photoAttribution": "(c) ut_waspsguy, some rights reserved (CC BY-NC)",
+    "seasonalStatus": "Mexican Pacific breeding season"
   },
   {
     "id": "2026-12-27-mx-humpback-01",
@@ -2001,22 +2017,6 @@
     "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/772842578/medium.jpg",
     "photoLicense": "cc-by-nc",
     "photoAttribution": "(c) nudiobsessed, some rights reserved (CC BY-NC)",
-    "notable": true
-  },
-  {
-    "id": "2026-12-08-mexico-pacific-gulf-sperm-01",
-    "name": "Sperm whale sighting (Mexico Pacific & Gulf (offshore))",
-    "species": "Sperm whale",
-    "info": "iNaturalist observation by ricky1212.",
-    "date": "2026-12-08",
-    "latitude": 17.5565473934,
-    "longitude": -87.6636284698,
-    "area": "Mexico Pacific & Gulf (offshore)",
-    "source": "https://www.inaturalist.org/observations/419926590",
-    "behaviors": [
-      "reported"
-    ],
-    "observedAt": "2026-12-08T17:47:59Z",
     "notable": true
   },
   {
