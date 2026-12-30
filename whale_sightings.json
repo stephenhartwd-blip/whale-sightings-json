@@ -35,7 +35,43 @@
     "seasonalStatus": "Norwegian herring season orcas"
   },
   {
-    "id": "2026-12-30-bremer-canyon-orca-02",
+    "id": "2026-12-30-sydney-humpback-02",
+    "name": "Humpback sighting (Sydney (offshore), NSW, Australia)",
+    "species": "Humpback",
+    "info": "Parsed from whale_watching_sydney_sightings on 2026-12-30.",
+    "date": "2026-12-30",
+    "latitude": -33.86,
+    "longitude": 151.57000000000002,
+    "area": "Sydney (offshore), NSW, Australia",
+    "source": "https://www.whalewatchingsydney.com.au/whale-sightings/",
+    "behaviors": [
+      "reported",
+      "feeding",
+      "breaching",
+      "traveling"
+    ],
+    "notable": true
+  },
+  {
+    "id": "2026-12-30-sydney-orca-02",
+    "name": "Orca sighting (Sydney (offshore), NSW, Australia)",
+    "species": "Orca",
+    "info": "Parsed from whale_watching_sydney_sightings on 2026-12-30.",
+    "date": "2026-12-30",
+    "latitude": -33.86,
+    "longitude": 151.57000000000002,
+    "area": "Sydney (offshore), NSW, Australia",
+    "source": "https://www.whalewatchingsydney.com.au/whale-sightings/",
+    "behaviors": [
+      "reported",
+      "feeding",
+      "breaching",
+      "traveling"
+    ],
+    "notable": true
+  },
+  {
+    "id": "2026-12-30-bremer-canyon-orca-03",
     "name": "Orca sighting (Bremer Canyon (offshore), WA, Australia)",
     "species": "Orca",
     "info": "Parsed from whale_watch_wa on 2026-12-30.",
@@ -69,7 +105,7 @@
     "notable": true
   },
   {
-    "id": "2026-12-30-faxafloi-bay-humpback-02",
+    "id": "2026-12-30-faxafloi-bay-humpback-03",
     "name": "Humpback sighting (Faxafloi Bay (offshore), Reykjavik, Iceland)",
     "species": "Humpback",
     "info": "Parsed from elding_diary on 2026-12-30.",
@@ -85,39 +121,6 @@
       "breaching",
       "traveling"
     ]
-  },
-  {
-    "id": "2026-12-30-bay-of-fundy-humpback-03",
-    "name": "Humpback sighting (Bay of Fundy (offshore), NS, Canada)",
-    "species": "Humpback",
-    "info": "Parsed from brier_island_whale_sightings on 2026-12-30.",
-    "date": "2026-12-30",
-    "latitude": 44.26,
-    "longitude": -66.42,
-    "area": "Bay of Fundy (offshore), NS, Canada",
-    "source": "https://brierislandwhalewatch.com/whale-watching/whale-sightings/",
-    "behaviors": [
-      "reported",
-      "hunting",
-      "vocalizing"
-    ]
-  },
-  {
-    "id": "2026-12-30-bay-of-fundy-orca-03",
-    "name": "Orca sighting (Bay of Fundy (offshore), NS, Canada)",
-    "species": "Orca",
-    "info": "Parsed from brier_island_whale_sightings on 2026-12-30.",
-    "date": "2026-12-30",
-    "latitude": 44.26,
-    "longitude": -66.42,
-    "area": "Bay of Fundy (offshore), NS, Canada",
-    "source": "https://brierislandwhalewatch.com/whale-watching/whale-sightings/",
-    "behaviors": [
-      "reported",
-      "hunting",
-      "vocalizing"
-    ],
-    "notable": true
   },
   {
     "id": "2026-12-30-san-juan-islands-humpback-04",
@@ -233,6 +236,25 @@
     "photoLicense": "cc-by-nc",
     "photoAttribution": "(c) Andrew Stevoff, some rights reserved (CC BY-NC)",
     "seasonalStatus": "Hawaii breeding season"
+  },
+  {
+    "id": "2026-12-29-dominica-caribbean-sperm-01",
+    "name": "Sperm whale sighting (Dominica, Caribbean (iNaturalist))",
+    "species": "Sperm whale",
+    "info": "iNaturalist observation by birdnerdjosh.",
+    "date": "2026-12-29",
+    "latitude": 15.5801137768,
+    "longitude": -61.471869737700004,
+    "area": "Dominica, Caribbean (iNaturalist)",
+    "source": "https://www.inaturalist.org/observations/422613324",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2026-12-29T14:37:47Z",
+    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/779468465/medium.jpg",
+    "photoLicense": "cc-by-nc",
+    "photoAttribution": "(c) Josh Cantor, some rights reserved (CC BY-NC)",
+    "notable": true
   },
   {
     "id": "2026-12-29-eyjafjordur-humpback-03",
@@ -3468,24 +3490,6 @@
     "photoLicense": "cc-by",
     "photoAttribution": "(c) Jacobus Retief, some rights reserved (CC BY)",
     "notable": true
-  },
-  {
-    "id": "2026-12-02-korsfjorden-alta-nor-humpback-03",
-    "name": "Humpback sighting (Korsfjorden, Alta, Norway)",
-    "species": "Humpback",
-    "info": "iNaturalist observation by bierdna.",
-    "date": "2026-12-02",
-    "latitude": 70.2299655629,
-    "longitude": 23.2952118842,
-    "area": "Korsfjorden, Alta, Norway",
-    "source": "https://www.inaturalist.org/observations/419175682",
-    "behaviors": [
-      "reported"
-    ],
-    "observedAt": "2026-12-02T12:46:00Z",
-    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/772445319/medium.jpg",
-    "photoLicense": "cc-by-nc",
-    "photoAttribution": "(c) bjørn lie fostad, some rights reserved (CC BY-NC)"
   },
   {
     "id": "2026-12-01-port-protection-ak-u-humpback-01",
