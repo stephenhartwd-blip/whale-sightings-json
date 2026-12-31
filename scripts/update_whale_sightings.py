@@ -799,6 +799,10 @@ def extract_dated_sections(text: str, tz_name: str, today: datetime,
     return out
 
 
+class PageUnreadable(Exception):
+    """The site answered, but not with its sightings page."""
+
+
 def build_candidates_from_generic_html(
     cfg: Dict[str, Any],
     session: requests.Session,
@@ -825,8 +829,12 @@ def build_candidates_from_generic_html(
     if not fixed:
         return []
 
+    sections = extract_dated_sections(text, tz_name, today, cfg)
+    if not sections:
+        raise PageUnreadable("no dated sightings on the page (blocked, or redesigned)")
+
     latest: Dict[str, Tuple[datetime, str]] = {}
-    for dt, section in extract_dated_sections(text, tz_name, today, cfg):
+    for dt, section in sections:
         if dt.date() > today.date() or is_dead_observation(section):
             continue
         for species in detect_species(drop_negated(section)):
@@ -871,6 +879,8 @@ def parse_rss_feed(cfg: Dict[str, Any], session: requests.Session, tz_name: str,
     r = session.get(url, timeout=45)
     r.raise_for_status()
     feed = feedparser.parse(r.content)
+    if not feed.entries:
+        raise PageUnreadable("no entries in the feed (blocked, or moved)")
 
     today = now_local(tz_name)
     candidates: List[Candidate] = []
@@ -2425,6 +2435,32 @@ def merge_existing_trails(
 # Config + main
 # -------------------------
 
+def is_website_source(cfg: Dict[str, Any]) -> bool:
+    return PARSERS.get(cfg.get("parser")) in (parse_generic_html, parse_rss_feed)
+
+
+def previous_website_candidates(cfg: Dict[str, Any], previous: List[Dict[str, Any]],
+                                tz_name: str, source_key: str) -> List[Candidate]:
+    """This website's pins from the last published map.
+
+    Some sites answer GitHub's servers with a page that has no sightings on some
+    runs and the real page on others. Keeping the last real sighting stops those
+    pins flickering; the max_days window still retires them.
+    """
+    prefix = f"Reported by {cfg.get('credit') or source_key} on "
+    out: List[Candidate] = []
+    for e in previous:
+        if not str(e.get("info", "")).startswith(prefix) or e.get("species") not in ALLOWED_SPECIES:
+            continue
+        dt = best_effort_parse_date(e.get("date", ""), tz_name, now_local(tz_name))
+        if dt:
+            out.append(Candidate(
+                date=dt, species=e["species"], name=e["name"], info=e["info"], area=e["area"],
+                source=e["source"], latitude=float(e["latitude"]), longitude=float(e["longitude"]),
+                behaviors=list(e.get("behaviors") or []), source_key=source_key))
+    return out
+
+
 def load_config(path: str) -> Dict[str, Any]:
     try:
         with open(path, "r", encoding="utf-8") as f:
@@ -2460,6 +2496,15 @@ def main() -> None:
 
     all_candidates: List[Candidate] = []
 
+    try:
+        with open(os.path.join(root, "whale_sightings.json"), encoding="utf-8") as f:
+            previous = json.load(f)
+    except (OSError, ValueError):
+        previous = []
+    # The map refreshes every 15 minutes; small tour company sites are only
+    # visited by the first run of each hour.
+    visit_websites = now_dt.minute < 15
+
     for s in cfg.get("sources", []):
         source_key = str(s.get("key", "unknown")).strip() or "unknown"
         parser_name = s.get("parser")
@@ -2469,6 +2514,13 @@ def main() -> None:
             print(f"SKIP: {source_key} (unknown parser: {parser_name}) url={url}")
             continue
 
+        website = is_website_source(s)
+        if website and not visit_websites:
+            kept = previous_website_candidates(s, previous, tz_name, source_key)
+            all_candidates.extend(kept)
+            print(f"KEEP: {source_key} not visited this run -> {len(kept)} kept")
+            continue
+
         try:
             items = PARSERS[parser_name](s, session, tz_name, source_key)
             items = [c for c in items if within_window(c.date, now_dt, max_days)]
@@ -2476,6 +2528,10 @@ def main() -> None:
             print(f"OK: {source_key} parser={parser_name} -> {len(items)} candidates")
         except Exception as e:
             print(f"WARN: {source_key} failed: {e}")
+            if website:
+                kept = previous_website_candidates(s, previous, tz_name, source_key)
+                all_candidates.extend(kept)
+                print(f"KEEP: {source_key} -> {len(kept)} from the last map")
 
     filtered = [c for c in all_candidates if within_window(c.date, now_dt, max_days)]
     # select_candidates deduplicates via (date, species, area, source) key —
