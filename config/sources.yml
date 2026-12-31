@@ -858,7 +858,7 @@ sources:
 
   - key: obis_orca_pacific
     parser: obis_api
-    aphia_id: 137013
+    aphia_id: 137102
     area: "Pacific Ocean (OBIS)"
     latitude: 48.50
     longitude: -124.00
@@ -1156,6 +1156,10 @@ sources:
     area: "Salish Sea (Acartia)"
     latitude: 48.50
     longitude: -123.10
+    swlat: 48.0
+    swlng: -125.5
+    nelat: 50.5
+    nelng: -122.1
     max_items: 15
     trusted_only: true
     uncertain_offshore_nudge: { dlat: 0.00, dlon: 0.00 }
@@ -1165,6 +1169,10 @@ sources:
     area: "Puget Sound (Acartia)"
     latitude: 47.90
     longitude: -122.55
+    swlat: 47.0
+    swlng: -123.2
+    nelat: 48.0
+    nelng: -122.1
     max_items: 15
     trusted_only: true
     uncertain_offshore_nudge: { dlat: 0.00, dlon: 0.00 }
@@ -1190,7 +1198,7 @@ sources:
   - key: obis_orca_australia
     parser: obis_api
     area: "Australia"
-    aphia_id: 137013
+    aphia_id: 137102
     latitude: -35.00
     longitude: 138.00
     bbox: { lat_min: -45.0, lat_max: -10.0, lon_min: 110.0, lon_max: 155.0 }
@@ -1248,7 +1256,7 @@ sources:
   - key: obis_orca_nz
     parser: obis_api
     area: "New Zealand"
-    aphia_id: 137013
+    aphia_id: 137102
     latitude: -44.00
     longitude: 168.00
     bbox: { lat_min: -52.0, lat_max: -34.0, lon_min: 166.0, lon_max: 178.0 }
@@ -2739,7 +2747,7 @@ sources:
 
   - key: gbif_humpback_alaska
     parser: gbif_api
-    taxon_key: 2440718
+    taxon_key: 5220086
     swlat: 54.0
     swlng: -170.0
     nelat: 62.0
@@ -2753,7 +2761,7 @@ sources:
 
   - key: gbif_orca_alaska
     parser: gbif_api
-    taxon_key: 2440977
+    taxon_key: 2440483
     swlat: 54.0
     swlng: -170.0
     nelat: 62.0
@@ -2779,7 +2787,7 @@ sources:
     latitude: 30.5
     longitude: -80.0
     max_items: 15
-    force_species: ["Other"]
+    force_species: ["North Atlantic Right\u00a0Whale"]
     uncertain_offshore_nudge: { dlat: 0.00, dlon: 0.00 }
 
   - key: inat_humpback_florida
@@ -2868,7 +2876,7 @@ sources:
 
   - key: gbif_humpback_se_usa
     parser: gbif_api
-    taxon_key: 2440718
+    taxon_key: 5220086
     swlat: 24.0
     swlng: -82.0
     nelat: 36.0
@@ -2882,7 +2890,7 @@ sources:
 
   - key: gbif_sperm_whale_gulf_mexico
     parser: gbif_api
-    taxon_key: 2440523
+    taxon_key: 8123917
     swlat: 18.0
     swlng: -97.0
     nelat: 30.0
@@ -2941,7 +2949,7 @@ sources:
 
   - key: gbif_blue_whale_mexico
     parser: gbif_api
-    taxon_key: 5220003
+    taxon_key: 2440735
     swlat: 18.0
     swlng: -117.0
     nelat: 32.0
@@ -3042,7 +3050,7 @@ sources:
 
   - key: gbif_humpback_brazil
     parser: gbif_api
-    taxon_key: 2440718
+    taxon_key: 5220086
     swlat: -24.0
     swlng: -50.0
     nelat: -5.0
@@ -3056,7 +3064,7 @@ sources:
 
   - key: gbif_humpback_colombia_ecuador
     parser: gbif_api
-    taxon_key: 2440718
+    taxon_key: 5220086
     swlat: -5.0
     swlng: -82.0
     nelat: 9.0
@@ -3070,7 +3078,7 @@ sources:
 
   - key: gbif_orca_patagonia
     parser: gbif_api
-    taxon_key: 2440977
+    taxon_key: 2440483
     swlat: -52.0
     swlng: -72.0
     nelat: -36.0
@@ -3129,7 +3137,7 @@ sources:
 
   - key: gbif_blue_whale_indian_ocean
     parser: gbif_api
-    taxon_key: 2440718
+    taxon_key: 2440735
     swlat: -20.0
     swlng: 45.0
     nelat: 25.0
@@ -3143,7 +3151,7 @@ sources:
 
   - key: gbif_sperm_whale_indian_ocean
     parser: gbif_api
-    taxon_key: 5220003
+    taxon_key: 8123917
     swlat: -20.0
     swlng: 40.0
     nelat: 25.0
@@ -3157,7 +3165,7 @@ sources:
 
   - key: obis_blue_whale_indian_ocean
     parser: obis_api
-    taxon_id: 137087
+    aphia_id: 137090
     swlat: -25.0
     swlng: 40.0
     nelat: 25.0
@@ -3171,7 +3179,7 @@ sources:
 
   - key: obis_humpback_indian_ocean
     parser: obis_api
-    taxon_id: 137092
+    aphia_id: 137092
     swlat: -30.0
     swlng: 40.0
     nelat: 20.0
@@ -3216,7 +3224,7 @@ sources:
 
   - key: gbif_humpback_east_africa
     parser: gbif_api
-    taxon_key: 2440726
+    taxon_key: 5220086
     swlat: -35.0
     swlng: 28.0
     nelat: 5.0
@@ -3230,7 +3238,7 @@ sources:
 
   - key: obis_humpback_east_africa
     parser: obis_api
-    taxon_id: 137092
+    aphia_id: 137092
     swlat: -35.0
     swlng: 28.0
     nelat: 5.0
@@ -3275,7 +3283,7 @@ sources:
 
   - key: gbif_humpback_west_africa
     parser: gbif_api
-    taxon_key: 2440726
+    taxon_key: 5220086
     swlat: -5.0
     swlng: -25.0
     nelat: 20.0
@@ -3289,7 +3297,7 @@ sources:
 
   - key: obis_humpback_west_africa
     parser: obis_api
-    taxon_id: 137092
+    aphia_id: 137092
     swlat: -5.0
     swlng: -25.0
     nelat: 20.0
@@ -3320,7 +3328,7 @@ sources:
 
   - key: gbif_humpback_south_africa
     parser: gbif_api
-    taxon_key: 2440726
+    taxon_key: 5220086
     swlat: -36.0
     swlng: 14.0
     nelat: -26.0
@@ -3334,7 +3342,7 @@ sources:
 
   - key: obis_orca_south_africa
     parser: obis_api
-    taxon_id: 137102
+    aphia_id: 137102
     swlat: -38.0
     swlng: 10.0
     nelat: -20.0
@@ -3379,7 +3387,7 @@ sources:
 
   - key: gbif_sperm_whale_pacific_islands
     parser: gbif_api
-    taxon_key: 5220003
+    taxon_key: 8123917
     swlat: -20.0
     swlng: 155.0
     nelat: 20.0
@@ -3393,7 +3401,7 @@ sources:
 
   - key: obis_humpback_pacific_islands
     parser: obis_api
-    taxon_id: 137092
+    aphia_id: 137092
     swlat: -25.0
     swlng: 160.0
     nelat: 25.0
@@ -3438,7 +3446,7 @@ sources:
 
   - key: gbif_orca_north_pacific
     parser: gbif_api
-    taxon_key: 2440977
+    taxon_key: 2440483
     swlat: 30.0
     swlng: 130.0
     nelat: 65.0
@@ -3452,7 +3460,7 @@ sources:
 
   - key: obis_orca_north_pacific
     parser: obis_api
-    taxon_id: 137102
+    aphia_id: 137102
     swlat: 30.0
     swlng: 135.0
     nelat: 65.0
@@ -3483,7 +3491,7 @@ sources:
 
   - key: gbif_humpback_south_georgia
     parser: gbif_api
-    taxon_key: 2440726
+    taxon_key: 5220086
     swlat: -60.0
     swlng: -50.0
     nelat: -45.0
@@ -3497,7 +3505,7 @@ sources:
 
   - key: obis_orca_southern_ocean
     parser: obis_api
-    taxon_id: 137102
+    aphia_id: 137102
     swlat: -75.0
     swlng: -180.0
     nelat: -45.0
@@ -3546,7 +3554,7 @@ sources:
 
   - key: gbif_blue_whale_bay_of_bengal
     parser: gbif_api
-    taxon_key: 2440718
+    taxon_key: 2440735
     swlat: 5.0
     swlng: 78.0
     nelat: 25.0
@@ -3560,7 +3568,7 @@ sources:
 
   - key: obis_blue_whale_bay_of_bengal
     parser: obis_api
-    taxon_id: 137087
+    aphia_id: 137090
     swlat: 5.0
     swlng: 78.0
     nelat: 25.0
@@ -3603,7 +3611,7 @@ sources:
 
   - key: gbif_humpback_red_sea
     parser: gbif_api
-    taxon_key: 2440726
+    taxon_key: 5220086
     swlat: 11.0
     swlng: 40.0
     nelat: 28.0
@@ -3617,7 +3625,7 @@ sources:
 
   - key: obis_humpback_red_sea
     parser: obis_api
-    taxon_id: 137092
+    aphia_id: 137092
     swlat: 10.0
     swlng: 40.0
     nelat: 28.0
@@ -3646,7 +3654,7 @@ sources:
 
   - key: gbif_blue_whale_south_china_sea
     parser: gbif_api
-    taxon_key: 2440718
+    taxon_key: 2440735
     swlat: 3.0
     swlng: 105.0
     nelat: 22.0
@@ -3660,7 +3668,7 @@ sources:
 
   - key: obis_sperm_whale_south_china_sea
     parser: obis_api
-    taxon_id: 137096
+    aphia_id: 137119
     swlat: 0.0
     swlng: 103.0
     nelat: 22.0
@@ -3702,7 +3710,7 @@ sources:
 
   - key: gbif_orca_sea_of_japan
     parser: gbif_api
-    taxon_key: 2440977
+    taxon_key: 2440483
     swlat: 33.0
     swlng: 127.0
     nelat: 52.0
@@ -3716,7 +3724,7 @@ sources:
 
   - key: obis_humpback_japan
     parser: obis_api
-    taxon_id: 137092
+    aphia_id: 137092
     swlat: 24.0
     swlng: 125.0
     nelat: 46.0
@@ -3730,7 +3738,7 @@ sources:
 
   - key: obis_orca_russia_far_east
     parser: obis_api
-    taxon_id: 137102
+    aphia_id: 137102
     swlat: 43.0
     swlng: 130.0
     nelat: 65.0
@@ -3759,7 +3767,7 @@ sources:
 
   - key: gbif_humpback_gulf_of_guinea
     parser: gbif_api
-    taxon_key: 2440726
+    taxon_key: 5220086
     swlat: -8.0
     swlng: -10.0
     nelat: 10.0
@@ -3773,7 +3781,7 @@ sources:
 
   - key: obis_humpback_gulf_of_guinea
     parser: obis_api
-    taxon_id: 137092
+    aphia_id: 137092
     swlat: -10.0
     swlng: -10.0
     nelat: 10.0
@@ -3816,7 +3824,7 @@ sources:
 
   - key: gbif_fin_whale_mediterranean
     parser: gbif_api
-    taxon_key: 2440523
+    taxon_key: 2440718
     swlat: 30.0
     swlng: -6.0
     nelat: 46.0
@@ -3830,7 +3838,7 @@ sources:
 
   - key: obis_fin_whale_mediterranean
     parser: obis_api
-    taxon_id: 137090
+    aphia_id: 137091
     swlat: 30.0
     swlng: -6.0
     nelat: 46.0
@@ -3858,7 +3866,7 @@ sources:
 
   - key: gbif_orca_strait_of_gibraltar
     parser: gbif_api
-    taxon_key: 2440977
+    taxon_key: 2440483
     swlat: 34.0
     swlng: -10.0
     nelat: 40.0
@@ -3887,7 +3895,7 @@ sources:
 
   - key: gbif_humpback_greenland
     parser: gbif_api
-    taxon_key: 2440726
+    taxon_key: 5220086
     swlat: 58.0
     swlng: -55.0
     nelat: 78.0
@@ -3901,7 +3909,7 @@ sources:
 
   - key: obis_orca_greenland
     parser: obis_api
-    taxon_id: 137102
+    aphia_id: 137102
     swlat: 58.0
     swlng: -58.0
     nelat: 78.0
@@ -3915,7 +3923,7 @@ sources:
 
   - key: gbif_orca_arctic_canada
     parser: gbif_api
-    taxon_key: 2440977
+    taxon_key: 2440483
     swlat: 62.0
     swlng: -95.0
     nelat: 80.0
@@ -3944,7 +3952,7 @@ sources:
 
   - key: gbif_humpback_french_polynesia
     parser: gbif_api
-    taxon_key: 2440726
+    taxon_key: 5220086
     swlat: -25.0
     swlng: -155.0
     nelat: -10.0
@@ -3958,7 +3966,7 @@ sources:
 
   - key: obis_humpback_central_pacific
     parser: obis_api
-    taxon_id: 137092
+    aphia_id: 137092
     swlat: -25.0
     swlng: -180.0
     nelat: 5.0
@@ -4001,7 +4009,7 @@ sources:
 
   - key: gbif_humpback_south_atlantic
     parser: gbif_api
-    taxon_key: 2440726
+    taxon_key: 5220086
     swlat: -55.0
     swlng: -40.0
     nelat: -10.0
@@ -4015,7 +4023,7 @@ sources:
 
   - key: obis_humpback_south_atlantic
     parser: obis_api
-    taxon_id: 137092
+    aphia_id: 137092
     swlat: -55.0
     swlng: -40.0
     nelat: -5.0
@@ -4029,7 +4037,7 @@ sources:
 
   - key: obis_fin_whale_south_atlantic
     parser: obis_api
-    taxon_id: 137090
+    aphia_id: 137091
     swlat: -55.0
     swlng: -50.0
     nelat: -20.0
@@ -4044,7 +4052,7 @@ sources:
   # ── NORTH ATLANTIC DEEP OCEAN — mid-ocean sightings ──────────────────────
   - key: obis_sperm_whale_n_atlantic
     parser: obis_api
-    taxon_id: 137096
+    aphia_id: 137119
     swlat: 20.0
     swlng: -65.0
     nelat: 55.0
@@ -4058,7 +4066,7 @@ sources:
 
   - key: gbif_sperm_whale_n_atlantic
     parser: gbif_api
-    taxon_key: 5220003
+    taxon_key: 8123917
     swlat: 20.0
     swlng: -65.0
     nelat: 55.0
@@ -4101,7 +4109,7 @@ sources:
 
   - key: obis_humpback_w_africa_coast
     parser: obis_api
-    taxon_id: 137092
+    aphia_id: 137092
     swlat: 5.0
     swlng: -25.0
     nelat: 26.0
@@ -4116,7 +4124,7 @@ sources:
   # ── ICELAND (expanded) ────────────────────────────────────────────────────
   - key: gbif_humpback_iceland
     parser: gbif_api
-    taxon_key: 2440726
+    taxon_key: 5220086
     swlat: 62.0
     swlng: -28.0
     nelat: 68.0
@@ -4130,7 +4138,7 @@ sources:
 
   - key: obis_humpback_iceland
     parser: obis_api
-    taxon_id: 137092
+    aphia_id: 137092
     swlat: 62.0
     swlng: -28.0
     nelat: 68.0
@@ -4144,7 +4152,7 @@ sources:
 
   - key: obis_fin_whale_iceland
     parser: obis_api
-    taxon_id: 137090
+    aphia_id: 137091
     swlat: 62.0
     swlng: -28.0
     nelat: 68.0
@@ -4159,7 +4167,7 @@ sources:
   # ── UK / IRELAND / SCOTTISH WATERS ───────────────────────────────────────
   - key: gbif_humpback_uk
     parser: gbif_api
-    taxon_key: 2440726
+    taxon_key: 5220086
     swlat: 49.0
     swlng: -12.0
     nelat: 62.0
@@ -4173,7 +4181,7 @@ sources:
 
   - key: obis_fin_whale_uk
     parser: obis_api
-    taxon_id: 137090
+    aphia_id: 137091
     swlat: 48.0
     swlng: -14.0
     nelat: 62.0
@@ -4187,7 +4195,7 @@ sources:
 
   - key: obis_orca_uk
     parser: obis_api
-    taxon_id: 137102
+    aphia_id: 137102
     swlat: 48.0
     swlng: -14.0
     nelat: 62.0
@@ -4216,7 +4224,7 @@ sources:
 
   - key: gbif_fin_whale_bay_of_biscay
     parser: gbif_api
-    taxon_key: 2440523
+    taxon_key: 2440718
     swlat: 43.0
     swlng: -10.0
     nelat: 48.0
@@ -4230,7 +4238,7 @@ sources:
 
   - key: obis_fin_whale_bay_of_biscay
     parser: obis_api
-    taxon_id: 137090
+    aphia_id: 137091
     swlat: 43.0
     swlng: -10.0
     nelat: 48.0
@@ -4259,7 +4267,7 @@ sources:
 
   - key: gbif_sperm_whale_portugal
     parser: gbif_api
-    taxon_key: 5220003
+    taxon_key: 8123917
     swlat: 36.0
     swlng: -12.0
     nelat: 44.0
@@ -4288,7 +4296,7 @@ sources:
 
   - key: gbif_humpback_korea
     parser: gbif_api
-    taxon_key: 2440726
+    taxon_key: 5220086
     swlat: 33.0
     swlng: 124.0
     nelat: 42.0
@@ -4303,7 +4311,7 @@ sources:
   # ── MEXICO — Gulf of California extended ─────────────────────────────────
   - key: obis_blue_whale_gulf_california
     parser: obis_api
-    taxon_id: 137087
+    aphia_id: 137090
     swlat: 22.0
     swlng: -115.0
     nelat: 32.0
@@ -4317,7 +4325,7 @@ sources:
 
   - key: obis_humpback_mexico_pacific
     parser: obis_api
-    taxon_id: 137092
+    aphia_id: 137092
     swlat: 15.0
     swlng: -115.0
     nelat: 32.0
@@ -4346,7 +4354,7 @@ sources:
 
   - key: gbif_right_whale_patagonia
     parser: gbif_api
-    taxon_key: 2440726
+    taxon_key: 2440332
     swlat: -50.0
     swlng: -68.0
     nelat: -35.0
@@ -4355,12 +4363,12 @@ sources:
     latitude: -42.0
     longitude: -63.0
     max_items: 15
-    force_species: ["Other"]
+    force_species: ["Southern Right Whale"]
     uncertain_offshore_nudge: { dlat: 0.00, dlon: 0.00 }
 
   - key: obis_humpback_argentina
     parser: obis_api
-    taxon_id: 137092
+    aphia_id: 137092
     swlat: -55.0
     swlng: -68.0
     nelat: -30.0
@@ -4375,7 +4383,7 @@ sources:
   # ── COLOMBIA / ECUADOR PACIFIC ────────────────────────────────────────────
   - key: obis_humpback_colombia_ecuador
     parser: obis_api
-    taxon_id: 137092
+    aphia_id: 137092
     swlat: -5.0
     swlng: -90.0
     nelat: 10.0
@@ -4389,7 +4397,7 @@ sources:
 
   - key: gbif_humpback_colombia_pacific
     parser: gbif_api
-    taxon_key: 2440726
+    taxon_key: 5220086
     swlat: -5.0
     swlng: -85.0
     nelat: 12.0
@@ -4418,7 +4426,7 @@ sources:
 
   - key: gbif_humpback_angola_namibia
     parser: gbif_api
-    taxon_key: 2440726
+    taxon_key: 5220086
     swlat: -30.0
     swlng: 8.0
     nelat: -5.0
@@ -4433,7 +4441,7 @@ sources:
   # ── ROSS SEA / WEDDELL SEA (Antarctica) ──────────────────────────────────
   - key: gbif_orca_antarctica
     parser: gbif_api
-    taxon_key: 2440977
+    taxon_key: 2440483
     swlat: -80.0
     swlng: -180.0
     nelat: -55.0

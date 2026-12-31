@@ -54,9 +54,17 @@ except Exception:
 #
 # No app release is required to display these: the app derives its species filter
 # chips from the data, falls through to the raw species name, and uses a default pin.
+# The \u00a0 (non-breaking space) before "Whale" is DELIBERATE. App builds up to and
+# including v31 treat any species containing "right whale" as "Southern Right Whale"
+# (Whale.swift isSouthernRight). The non-breaking space looks identical on screen but
+# does not match that check, so shipped apps show the correct name. Always use this
+# constant (and the same escape in sources.yml); do not retype the name by hand.
+NORTH_ATLANTIC_RIGHT = "North Atlantic Right\u00a0Whale"
+
 ALLOWED_SPECIES = {
     "Orca", "Humpback", "Sperm whale", "Blue Whale", "Gray Whale", "Fin Whale",
     "Great White Shark", "Southern Right Whale", "Bryde's Whale",
+    NORTH_ATLANTIC_RIGHT,
 }
 
 DEAD_KEYWORDS = frozenset([
@@ -147,14 +155,52 @@ GLOBAL_ALLOWED_INAT_PHOTO_LICENSES: Optional[set[str]] = None
 OBIS_BASE = "https://api.obis.org/v3"
 
 # Maps OBIS WoRMS AphiaID -> species name used in the pipeline
-OBIS_TAXON_MAP = {
-    137013: "Orca",            # Orcinus orca
-    137092: "Humpback",        # Megaptera novaeangliae
-    137119: "Gray Whale",      # Eschrichtius robustus
-    137090: "Blue Whale",      # Balaenoptera musculus
-    137091: "Fin Whale",       # Balaenoptera physalus
-    137117: "Sperm whale",     # Physeter macrocephalus
+# WoRMS AphiaIDs used to QUERY OBIS. Each verified against marinespecies.org Dec 2026.
+# The old table had Orca as 137013 (the genus Balaenoptera), Gray Whale as 137119
+# (sperm whale) and Sperm whale as 137117 (harbour porpoise).
+OBIS_APHIA_IDS: Dict[str, int] = {
+    "Orca":                 137102,  # Orcinus orca
+    "Humpback":             137092,  # Megaptera novaeangliae
+    "Gray Whale":           137112,  # Eschrichtius robustus
+    "Blue Whale":           137090,  # Balaenoptera musculus
+    "Fin Whale":            137091,  # Balaenoptera physalus
+    "Sperm whale":          137119,  # Physeter macrocephalus
+    "Southern Right Whale": 220222,  # Eubalaena australis
+    "Bryde's Whale":        137089,  # Balaenoptera edeni
+    NORTH_ATLANTIC_RIGHT:   159023,  # Eubalaena glacialis
 }
+
+# Scientific name -> the name shown in the app.
+SCIENTIFIC_TO_SPECIES: Dict[str, str] = {
+    "orcinus orca":           "Orca",
+    "megaptera novaeangliae": "Humpback",
+    "physeter macrocephalus": "Sperm whale",
+    "physeter catodon":       "Sperm whale",
+    "balaenoptera musculus":  "Blue Whale",
+    "eschrichtius robustus":  "Gray Whale",
+    "balaenoptera physalus":  "Fin Whale",
+    "eubalaena australis":    "Southern Right Whale",
+    "eubalaena glacialis":    NORTH_ATLANTIC_RIGHT,
+    "balaenoptera edeni":     "Bryde's Whale",
+    "balaenoptera brydei":    "Bryde's Whale",
+    "carcharodon carcharias": "Great White Shark",
+}
+
+def species_from_scientific(*names: Optional[str]) -> Optional[str]:
+    """The app species for a record's OWN scientific name, or None if we don't show it.
+
+    Database records (OBIS, GBIF, ALA) must be labelled with this and never with the
+    source's force_species. force_species says what we ASKED for; when a taxon ID in
+    the query was wrong, stamping it on the results put one Risso's dolphin on the map
+    as five different whales, and fin whales on it as orcas.
+    """
+    for n in names:
+        words = (n or "").lower().split()
+        if len(words) >= 2:
+            sp = SCIENTIFIC_TO_SPECIES.get(f"{words[0]} {words[1]}")
+            if sp:
+                return sp
+    return None
 
 
 # -------------------------
@@ -384,6 +430,9 @@ _SEASONAL_RULES: List[Tuple] = [
     # Fin Whale
     ("Fin Whale",  41,  45,   4,   10,  [4,5,6,7,8,9,10],  "Pelagos Sanctuary, Mediterranean"),
     ("Fin Whale",  36,  42,  -32,  -24, [3,4,5,6,7,8,9],   "Azores / NE Atlantic"),
+    # North Atlantic Right Whale
+    (NORTH_ATLANTIC_RIGHT, 27, 37, -82, -74, [11,12,1,2,3,4], "Southeast US calving season"),
+    (NORTH_ATLANTIC_RIGHT, 37, 52, -76, -55, list(range(1,13)), "Northeast feeding and migration waters"),
     # Sperm Whale
     ("Sperm whale", 27, 30,  -18,  -13, list(range(1,13)),  "Canary Islands (year-round)"),
     ("Sperm whale", 14, 18,  -26,  -22, list(range(1,13)),  "Cape Verde (year-round)"),
@@ -959,6 +1008,26 @@ def parse_orcanetwork_recent_sightings(cfg: Dict[str, Any], session: requests.Se
 INAT_BASE = "https://api.inaturalist.org/v1"
 _inat_place_cache: Dict[str, Optional[int]] = {}
 
+# iNaturalist asks for about 60 requests a minute and answers 429 beyond that. There
+# are ~150 iNat sources, so without pacing everything late in sources.yml (Florida,
+# the Carolinas, North Atlantic right whales...) silently returned nothing.
+INAT_MIN_INTERVAL = 1.0
+_inat_last_request = 0.0
+
+def _inat_get(session: requests.Session, url: str, params: Dict[str, Any]) -> requests.Response:
+    global _inat_last_request
+    for attempt in range(3):
+        wait = INAT_MIN_INTERVAL - (time.monotonic() - _inat_last_request)
+        if wait > 0:
+            time.sleep(wait)
+        r = session.get(url, params=params, timeout=30)
+        _inat_last_request = time.monotonic()
+        if r.status_code != 429 or attempt == 2:
+            break
+        time.sleep(15 * (attempt + 1))
+    r.raise_for_status()
+    return r
+
 def _inat_place_id(session: requests.Session, place_query: str) -> Optional[int]:
     place_query = (place_query or "").strip()
     if not place_query:
@@ -967,7 +1036,7 @@ def _inat_place_id(session: requests.Session, place_query: str) -> Optional[int]
         return _inat_place_cache[place_query]
 
     try:
-        r = session.get(f"{INAT_BASE}/places/autocomplete", params={"q": place_query}, timeout=30)
+        r = _inat_get(session, f"{INAT_BASE}/places/autocomplete", {"q": place_query})
         r.raise_for_status()
         data = r.json() or {}
         results = data.get("results") or []
@@ -1100,7 +1169,7 @@ def parse_inaturalist_api(cfg: Dict[str, Any], session: requests.Session, tz_nam
     elif place_id:
         params["place_id"] = place_id
 
-    r = session.get(f"{INAT_BASE}/observations", params=params, timeout=30)
+    r = _inat_get(session, f"{INAT_BASE}/observations", params)
     r.raise_for_status()
     data = r.json() or {}
     results = data.get("results") or []
@@ -1182,6 +1251,9 @@ def parse_inaturalist_api(cfg: Dict[str, Any], session: requests.Session, tz_nam
         species = species_list[0]
         name = f"{species} sighting ({area})"
         info = f"iNaturalist observation by {user}."
+        if species == NORTH_ATLANTIC_RIGHT:
+            info += (" Approximate location. Critically endangered: US law requires"
+                     " staying at least 500 yards away.")
 
         out.append(
             Candidate(
@@ -1241,7 +1313,9 @@ def parse_obis_api(cfg: Dict[str, Any], session: requests.Session, tz_name: str,
         "size": min(max_items * 6, 100),
         "offset": 0,
     }
-    if aphia_id:
+    if force_species and force_species[0] in OBIS_APHIA_IDS:
+        params["taxonid"] = OBIS_APHIA_IDS[force_species[0]]
+    elif aphia_id:
         params["taxonid"] = int(aphia_id)
     elif taxon_name:
         params["scientificname"] = taxon_name
@@ -1296,17 +1370,8 @@ def parse_obis_api(cfg: Dict[str, Any], session: requests.Session, tz_name: str,
         if is_dead_observation(blob):
             continue
 
-        obs_aphia = obs.get("aphiaID") or obs.get("speciesid")
-        species_list: List[str] = []
-        if obs_aphia and int(obs_aphia) in OBIS_TAXON_MAP:
-            species_list = [OBIS_TAXON_MAP[int(obs_aphia)]]
-        else:
-            species_list = detect_species(blob, force=force_species)
-
-        if force_species:
-            species_list = force_species
-
-        if not species_list:
+        species = species_from_scientific(sci_name, obs.get("species"))
+        if not species:
             continue
 
         locality = (obs.get("locality") or obs.get("waterBody") or area_default or "").strip()
@@ -1329,7 +1394,6 @@ def parse_obis_api(cfg: Dict[str, Any], session: requests.Session, tz_name: str,
         count_str = obs.get("individualCount")
         count_note = f" ({count_str} individuals)" if count_str else ""
 
-        species = species_list[0]
         name = f"{species} sighting ({area})" if area else f"{species} sighting"
         info = f"OBIS record from {dataset_name}{count_note}. Observed {date_part}."
         if institution:
@@ -1369,27 +1433,22 @@ def parse_generic_html(cfg: Dict[str, Any], session: requests.Session, tz_name: 
 
 ACARTIA_BASE = "https://acartia.io/api/v1"
 
+# Only exact matches. Anything not listed (minke, porpoise, dolphin, beluga...) is
+# skipped; it must never be relabelled as a species it is not.
 ACARTIA_SPECIES_MAP = {
     "killer whale":                     "Orca",
     "orca":                             "Orca",
     "southern resident killer whale":   "Orca",
+    "southern resident orca":           "Orca",
     "bigg's killer whale":              "Orca",
     "transient killer whale":           "Orca",
     "humpback whale":                   "Humpback",
     "humpback":                         "Humpback",
     "gray whale":                       "Gray Whale",
     "grey whale":                       "Gray Whale",
-    "minke whale":                      "Fin Whale",
     "fin whale":                        "Fin Whale",
     "blue whale":                       "Blue Whale",
     "sperm whale":                      "Sperm whale",
-    "sei whale":                        "Fin Whale",
-    "north pacific right whale":        "Fin Whale",
-    "bowhead whale":                    "Fin Whale",
-    "beluga whale":                     "Orca",
-    "dall's porpoise":                  "Orca",
-    "harbour porpoise":                 "Orca",
-    "pacific white-sided dolphin":      "Orca",
 }
 
 
@@ -1416,39 +1475,31 @@ def parse_acartia_api(cfg: Dict[str, Any], session: requests.Session, tz_name: s
     filter_source = (cfg.get("data_source_name") or "").strip().lower()
     today = now_local(tz_name)
     candidates: List[Candidate] = []
-    # A stale or wrong ACARTIA_TOKEN used to be WORSE than having no token at all:
-    # the token branch called /sightings/trusted, got 401, raise_for_status() threw,
-    # and the except below returned [] — so every Acartia source produced zero
-    # sightings while /sightings/current was serving ~100 live Salish Sea records
-    # without any auth. Now an unusable trusted response falls through to /current
-    # instead of losing the whole source.
-    used_public_feed = False
-    try:
-        resp = None
-        if token:
-            resp = session.get(
-                f"{ACARTIA_BASE}/sightings/trusted",
-                headers={"Authorization": f"Bearer {token}"},
-                timeout=30,
-            )
-            if resp.status_code >= 400:
-                print(f"[acartia_api:{source_key}] /sightings/trusted returned "
-                      f"{resp.status_code} — falling back to the public /sightings/current")
-                resp = None
-        if resp is None:
-            used_public_feed = True
-            resp = session.get(f"{ACARTIA_BASE}/sightings/current", timeout=30)
-        resp.raise_for_status()
-        records = resp.json() or []
-        print(f"[acartia_api:{source_key}] fetched {len(records)} records "
-              f"from {'public /current' if used_public_feed else '/trusted'}")
+    # Always read the public feed, and add /trusted on top when a token works.
+    # Falling back only on an HTTP error was not enough: with a token set, production
+    # published zero Acartia sightings while /current was serving 165 live ones.
+    records: List[Dict[str, Any]] = []
+    seen_ids: set = set()
+    feeds = [("current", {})]
+    if token:
+        feeds.append(("trusted", {"Authorization": f"Bearer {token}"}))
+    for feed, headers in feeds:
+        try:
+            resp = session.get(f"{ACARTIA_BASE}/sightings/{feed}", headers=headers, timeout=30)
+            resp.raise_for_status()
+            rows = resp.json()
+            rows = [x for x in rows if isinstance(x, dict)] if isinstance(rows, list) else []
+        except Exception as e:
+            print(f"[acartia_api:{source_key}] /sightings/{feed} error: {e}")
+            continue
+        print(f"[acartia_api:{source_key}] /sightings/{feed}: {len(rows)} records")
+        for x in rows:
+            rid = x.get("entry_id") or (x.get("created"), x.get("latitude"), x.get("longitude"))
+            if rid not in seen_ids:
+                seen_ids.add(rid)
+                records.append(x)
         time.sleep(0.2)
-    except Exception as e:
-        print(f"[acartia_api:{source_key}] fetch error: {e}")
-        return []
     for rec in records:
-        if len(candidates) >= max_items * 3:
-            break
         # Absence of the flag must NEVER mean "untrusted". Neither Acartia endpoint
         # reliably sets a "trusted" field, so defaulting a missing value to "0" and
         # filtering on it discarded 100% of records — first on the public feed, then
@@ -1481,7 +1532,15 @@ def parse_acartia_api(cfg: Dict[str, Any], session: requests.Session, tz_name: s
         lon = safe_float(rec.get("longitude") or rec.get("lng") or rec.get("lon"))
         if lat is None or lon is None:
             continue
+        if cfg.get("swlat") is not None and not (
+                cfg["swlat"] <= lat < cfg["nelat"] and cfg["swlng"] <= lon <= cfg["nelng"]):
+            continue
+        # The land mask is too coarse for south Puget Sound and calls the whole inlet
+        # land, which dropped a third of Acartia's reports. These are observed animal
+        # positions, so keep them as reported there.
         fixed = ensure_ocean(lat, lon)
+        if not fixed and 47.0 <= lat <= 48.0 and -123.2 <= lon <= -122.2:
+            fixed = (lat, lon)
         if not fixed:
             continue
         lat2, lon2 = fixed
@@ -1498,13 +1557,18 @@ def parse_acartia_api(cfg: Dict[str, Any], session: requests.Session, tz_name: s
             name=name,
             info=info,
             area=area_raw,
-            source="https://acartia.io",
+            # Unique per report: select_candidates dedupes on (date, species, area,
+            # source), so a shared URL collapsed each day to a single pin.
+            source=(f"https://acartia.io/#{rec['entry_id']}" if rec.get("entry_id")
+                    else "https://acartia.io"),
             latitude=float(lat2),
             longitude=float(lon2),
             behaviors=["reported"],
             source_key=source_key,
         ))
     candidates.sort(key=lambda c: c.date, reverse=True)
+    # Many people report the same pod within minutes; keep one pin per group.
+    candidates = cluster_candidates(candidates, km=3.0, hours=1.0)
     return candidates[:max_items]
 
 # -------------------------
@@ -1516,13 +1580,18 @@ def parse_acartia_api(cfg: Dict[str, Any], session: requests.Session, tz_name: s
 GBIF_BASE = "https://api.gbif.org/v1"
 
 # GBIF taxon keys for whales (stable numeric IDs from Catalogue of Life)
+# Each verified against api.gbif.org/v1/species/match Dec 2026. All six old keys were
+# wrong: "Orca" was the fin whale's key and "Humpback" the minke's.
 GBIF_TAXON_KEYS: Dict[str, int] = {
-    "Humpback":    2440728,   # Megaptera novaeangliae
-    "Orca":        2440718,   # Orcinus orca
-    "Blue Whale":  2440714,   # Balaenoptera musculus
-    "Fin Whale":   2440715,   # Balaenoptera physalus
-    "Gray Whale":  2440707,   # Eschrichtius robustus
-    "Sperm whale": 2440722,   # Physeter macrocephalus
+    "Humpback":             5220086,  # Megaptera novaeangliae
+    "Orca":                 2440483,  # Orcinus orca
+    "Blue Whale":           2440735,  # Balaenoptera musculus
+    "Fin Whale":            2440718,  # Balaenoptera physalus
+    "Gray Whale":           2440704,  # Eschrichtius robustus
+    "Sperm whale":          8123917,  # Physeter macrocephalus
+    "Southern Right Whale": 2440332,  # Eubalaena australis
+    "Bryde's Whale":        2440714,  # Balaenoptera edeni
+    NORTH_ATLANTIC_RIGHT:   2440339,  # Eubalaena glacialis
 }
 
 
@@ -1616,18 +1685,8 @@ def parse_gbif_api(cfg: Dict[str, Any], session: requests.Session,
         if is_dead_observation(blob):
             continue
 
-        gbif_key = obs.get("taxonKey") or obs.get("speciesKey")
-        species_list: List[str] = []
-        if force_species:
-            species_list = [s for s in force_species if s in ALLOWED_SPECIES]
-        elif gbif_key:
-            rev = {v: k for k, v in GBIF_TAXON_KEYS.items()}
-            sp = rev.get(int(gbif_key))
-            if sp:
-                species_list = [sp]
-        if not species_list:
-            species_list = detect_species(blob)
-        if not species_list:
+        species = species_from_scientific(sci_name, obs.get("species"))
+        if not species:
             continue
 
         locality = (obs.get("locality") or obs.get("stateProvince") or
@@ -1639,7 +1698,6 @@ def parse_gbif_api(cfg: Dict[str, Any], session: requests.Session,
         src_url  = (f"https://www.gbif.org/occurrence/{occ_key}"
                     if occ_key else "https://www.gbif.org")
 
-        species = species_list[0]
         out.append(Candidate(
             date=dt,
             species=species,
@@ -1789,11 +1847,8 @@ def parse_ala_api(cfg: Dict[str, Any], session: requests.Session,
         if is_dead_observation(blob):
             continue
 
-        if force_species:
-            species_list = [s for s in force_species if s in ALLOWED_SPECIES]
-        else:
-            species_list = detect_species(blob)
-        if not species_list:
+        species = species_from_scientific(sci)
+        if not species:
             continue
 
         locality = (obs.get("locality") or obs.get("stateProvince") or area_default).strip()
@@ -1804,7 +1859,6 @@ def parse_ala_api(cfg: Dict[str, Any], session: requests.Session,
         src_url  = (f"https://ala.org.au/occurrences/{obs_id}"
                     if obs_id else "https://ala.org.au")
 
-        species = species_list[0]
         out.append(Candidate(
             date=dt,
             species=species,
