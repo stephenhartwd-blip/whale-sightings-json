@@ -1008,9 +1008,8 @@ def parse_orcanetwork_recent_sightings(cfg: Dict[str, Any], session: requests.Se
 INAT_BASE = "https://api.inaturalist.org/v1"
 _inat_place_cache: Dict[str, Optional[int]] = {}
 
-# iNaturalist asks for about 60 requests a minute and answers 429 beyond that. There
-# are ~150 iNat sources, so without pacing everything late in sources.yml (Florida,
-# the Carolinas, North Atlantic right whales...) silently returned nothing.
+# iNaturalist asks for about 60 requests a minute (and under 10,000 a day) and answers
+# 429 beyond that. See _inat_pool for how ~150 sources stay well inside it.
 INAT_MIN_INTERVAL = 1.0
 _inat_last_request = 0.0
 
@@ -1027,6 +1026,84 @@ def _inat_get(session: requests.Session, url: str, params: Dict[str, Any]) -> re
         time.sleep(15 * (attempt + 1))
     r.raise_for_status()
     return r
+
+# iNat taxon IDs, verified against api.inaturalist.org Dec 2026.
+INAT_TAXON_IDS: Dict[str, int] = {
+    "orcinus orca":           41521,
+    "megaptera novaeangliae": 41566,
+    "physeter macrocephalus": 74890,
+    "balaenoptera musculus":  41553,
+    "eschrichtius robustus":  41478,
+    "balaenoptera physalus":  41562,
+    "eubalaena australis":    41571,
+    "eubalaena glacialis":    41570,
+    "balaenoptera edeni":     1674593,  # the edeni/brydei complex
+    "carcharodon carcharias": 50873,
+}
+_inat_pool_cache: Dict[Tuple[str, str], Optional[List[Dict[str, Any]]]] = {}
+
+def _inat_pool(session: requests.Session, base_params: Dict[str, Any]) -> Optional[List[Dict[str, Any]]]:
+    """Every recent observation of our species worldwide, downloaded once per run.
+
+    The iNat sources differ only by species and area, so they are answered by
+    filtering this list. One request per source was ~150 per run, which at a run every
+    15 minutes is over 14,000 a day. This is about ten. Returns None if the download
+    failed, and the caller then asks for its own source directly.
+    """
+    key = (base_params["d1"], base_params["d2"])
+    if key in _inat_pool_cache:
+        return _inat_pool_cache[key]
+    pool: Optional[List[Dict[str, Any]]] = []
+    try:
+        for page in range(1, 51):          # iNat serves at most 10,000 results
+            data = _inat_get(session, f"{INAT_BASE}/observations", {
+                **base_params,
+                "taxon_id": ",".join(str(i) for i in INAT_TAXON_IDS.values()),
+                "per_page": 200,
+                "page": page,
+            }).json() or {}
+            rows = data.get("results") or []
+            pool.extend(rows)
+            if len(rows) < 200 or len(pool) >= int(data.get("total_results") or 0):
+                break
+        print(f"[inat] shared pool: {len(pool)} observations in {page} request(s)")
+    except Exception as e:
+        print(f"[inat] shared pool failed, asking per source instead: {e}")
+        pool = None
+    _inat_pool_cache[key] = pool
+    return pool
+
+def _inat_pool_filter(pool: List[Dict[str, Any]], taxon_id: int, params: Dict[str, Any]) -> List[Dict[str, Any]]:
+    """The observations a direct request with these params would have returned."""
+    out: List[Dict[str, Any]] = []
+    place = params.get("place_id")
+    for obs in pool:
+        taxon = obs.get("taxon") or {}
+        if taxon.get("id") != taxon_id and taxon_id not in (taxon.get("ancestor_ids") or []):
+            continue
+        if "swlat" in params:
+            ll = _inat_obs_latlon(obs)
+            if not ll or not (params["swlat"] <= ll[0] <= params["nelat"]):
+                continue
+            w, e = params["swlng"], params["nelng"]
+            if not ((w <= ll[1] <= e) if w <= e else (ll[1] >= w or ll[1] <= e)):
+                continue
+        elif place and place not in (obs.get("place_ids") or []):
+            continue
+        out.append(obs)
+    return out[:int(params["per_page"])]
+
+def _load_inat_places() -> Dict[str, int]:
+    """Place name -> iNat place ID, saved so the lookups are not repeated every run."""
+    path = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+                        "config", "inat_places.json")
+    try:
+        with open(path, "r", encoding="utf-8") as f:
+            return json.load(f)
+    except (FileNotFoundError, json.JSONDecodeError):
+        return {}
+
+_inat_place_cache.update(_load_inat_places())
 
 def _inat_place_id(session: requests.Session, place_query: str) -> Optional[int]:
     place_query = (place_query or "").strip()
@@ -1136,6 +1213,9 @@ def parse_inaturalist_api(cfg: Dict[str, Any], session: requests.Session, tz_nam
     if fs:
         force_species = [str(x) for x in (fs if isinstance(fs, list) else [fs])]
 
+    if force_species and not any(sp in ALLOWED_SPECIES for sp in force_species):
+        return []                          # a species we don't publish
+
     allowed_licenses = normalize_allowed_license_set(cfg.get("allowed_photo_licenses"))
     if allowed_licenses is None:
         allowed_licenses = GLOBAL_ALLOWED_INAT_PHOTO_LICENSES
@@ -1155,6 +1235,8 @@ def parse_inaturalist_api(cfg: Dict[str, Any], session: requests.Session, tz_nam
         "per_page": 100,
     }
 
+    base_params = dict(params)
+
     if taxon_id is not None:
         params["taxon_id"] = int(taxon_id)
     elif taxon_name:
@@ -1169,11 +1251,13 @@ def parse_inaturalist_api(cfg: Dict[str, Any], session: requests.Session, tz_nam
     elif place_id:
         params["place_id"] = place_id
 
-    r = _inat_get(session, f"{INAT_BASE}/observations", params)
-    r.raise_for_status()
-    data = r.json() or {}
-    results = data.get("results") or []
-    time.sleep(0.15)
+    known_id = INAT_TAXON_IDS.get(taxon_name.lower()) if taxon_id is None else None
+    pool = _inat_pool(session, base_params) if known_id else None
+    if pool is not None:
+        results = _inat_pool_filter(pool, known_id, params)
+    else:
+        r = _inat_get(session, f"{INAT_BASE}/observations", params)
+        results = (r.json() or {}).get("results") or []
 
     out: List[Candidate] = []
     for obs in results:

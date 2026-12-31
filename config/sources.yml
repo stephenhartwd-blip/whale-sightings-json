@@ -732,7 +732,10 @@ sources:
   - key: inat_fin_whale_mediterranean
     parser: inaturalist_api
     taxon_name: "Balaenoptera physalus"
-    place_query: "Mediterranean Sea"
+    swlat: 30.0
+    swlng: -5.6
+    nelat: 46.0
+    nelng: 36.5
     area: "Mediterranean Sea (iNaturalist)"
     latitude: 40.5
     longitude: 5.0
@@ -1136,7 +1139,10 @@ sources:
   - key: inat_biggs_orca_bc
     parser: inaturalist_api
     taxon_name: "Orcinus orca"
-    place_query: "Vancouver Island"
+    swlat: 48.2
+    swlng: -129.0
+    nelat: 51.2
+    nelng: -123.0
     area: "Vancouver Island (iNaturalist — Bigg's)"
     latitude: 49.00
     longitude: -125.50
@@ -1326,7 +1332,7 @@ sources:
   - key: inat_orca_australia
     parser: inaturalist_api
     area: "Australia"
-    taxon_id: 42146
+    taxon_name: "Orcinus orca"
     place_id: 6744
     latitude: -27.00
     longitude: 153.00
@@ -1336,7 +1342,7 @@ sources:
   - key: inat_humpback_australia
     parser: inaturalist_api
     area: "Australia"
-    taxon_id: 42448
+    taxon_name: "Megaptera novaeangliae"
     place_id: 6744
     latitude: -33.00
     longitude: 151.00
@@ -1346,7 +1352,7 @@ sources:
   - key: inat_whale_western_australia
     parser: inaturalist_api
     area: "Western Australia"
-    taxon_id: 42448
+    taxon_name: "Megaptera novaeangliae"
     place_id: 7161
     latitude: -31.00
     longitude: 115.00
@@ -1356,7 +1362,7 @@ sources:
   - key: inat_sperm_whale_australia
     parser: inaturalist_api
     area: "Australia"
-    taxon_id: 42461
+    taxon_name: "Physeter macrocephalus"
     place_id: 6744
     latitude: -33.00
     longitude: 151.00
@@ -1367,7 +1373,7 @@ sources:
   - key: inat_blue_whale_australia
     parser: inaturalist_api
     area: "Australia"
-    taxon_id: 142011
+    taxon_name: "Balaenoptera musculus"
     place_id: 6744
     latitude: -38.00
     longitude: 148.00
@@ -1379,7 +1385,7 @@ sources:
   - key: inat_humpback_queensland
     parser: inaturalist_api
     area: "Queensland, Australia"
-    taxon_id: 42448
+    taxon_name: "Megaptera novaeangliae"
     place_id: 6745
     latitude: -24.00
     longitude: 152.50
@@ -1389,7 +1395,7 @@ sources:
   - key: inat_orca_queensland
     parser: inaturalist_api
     area: "Queensland, Australia"
-    taxon_id: 42146
+    taxon_name: "Orcinus orca"
     place_id: 6745
     latitude: -20.00
     longitude: 148.00
@@ -1400,7 +1406,7 @@ sources:
   - key: inat_humpback_nsw
     parser: inaturalist_api
     area: "New South Wales, Australia"
-    taxon_id: 42448
+    taxon_name: "Megaptera novaeangliae"
     place_id: 6746
     latitude: -33.50
     longitude: 151.50
@@ -1410,7 +1416,7 @@ sources:
   - key: inat_orca_nsw
     parser: inaturalist_api
     area: "New South Wales, Australia"
-    taxon_id: 42146
+    taxon_name: "Orcinus orca"
     place_id: 6746
     latitude: -34.00
     longitude: 151.20
@@ -1421,7 +1427,7 @@ sources:
   - key: inat_humpback_victoria
     parser: inaturalist_api
     area: "Victoria, Australia"
-    taxon_id: 42448
+    taxon_name: "Megaptera novaeangliae"
     place_id: 6741
     latitude: -38.50
     longitude: 145.50
@@ -1491,7 +1497,7 @@ sources:
   - key: inat_orca_nz
     parser: inaturalist_api
     area: "New Zealand"
-    taxon_id: 42146
+    taxon_name: "Orcinus orca"
     place_id: 7085
     latitude: -41.00
     longitude: 174.00
@@ -1501,7 +1507,7 @@ sources:
   - key: inat_humpback_nz
     parser: inaturalist_api
     area: "New Zealand"
-    taxon_id: 42448
+    taxon_name: "Megaptera novaeangliae"
     place_id: 7085
     latitude: -37.00
     longitude: 175.00
@@ -1511,7 +1517,7 @@ sources:
   - key: inat_sperm_whale_nz
     parser: inaturalist_api
     area: "New Zealand (Kaikoura)"
-    taxon_id: 42461
+    taxon_name: "Physeter macrocephalus"
     place_id: 7085
     latitude: -42.40
     longitude: 173.70
@@ -1536,7 +1542,7 @@ sources:
   - key: inat_humpback_nz_south_island
     parser: inaturalist_api
     area: "South Island, New Zealand"
-    taxon_id: 42448
+    taxon_name: "Megaptera novaeangliae"
     place_query: "Canterbury, New Zealand"
     latitude: -43.50
     longitude: 172.50
@@ -1546,7 +1552,7 @@ sources:
   - key: inat_orca_nz_south_island
     parser: inaturalist_api
     area: "South Island, New Zealand"
-    taxon_id: 42146
+    taxon_name: "Orcinus orca"
     place_query: "Fiordland, New Zealand"
     latitude: -45.00
     longitude: 167.50
@@ -1984,7 +1990,10 @@ sources:
   - key: inat_humpback_norway_south
     parser: inaturalist_api
     taxon_name: "Megaptera novaeangliae"
-    place_query: "Vestland"
+    swlat: 59.4
+    swlng: 3.0
+    nelat: 62.4
+    nelng: 7.5
     area: "Vestland, Norway (offshore)"
     latitude: 60.8
     longitude: 4.5
