@@ -10,6 +10,11 @@ allowed_inat_photo_licenses:
   - cc-by-nc-sa
 # 30-day window — enough for GBIF/OBIS (1–3 week reporting lag) to contribute
 max_days: 30
+# Busy areas get a shorter window (Dec 2026): the Salish Sea reports within minutes and
+# old pins only bury new ones. Do NOT shorten max_days for everywhere: at 5 days the
+# whole of Australia and New Zealand drops from 59 pins to 1.
+regional_max_days:
+  - { area: "Salish Sea and Puget Sound", swlat: 47.0, swlng: -126.0, nelat: 50.5, nelng: -121.5, max_days: 5 }
 min_recent_days: 30
 min_recent_fraction: 0.0
 # 500 -> 1000 -> 600 (Aug 2026).

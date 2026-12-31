@@ -1604,6 +1604,50 @@ def _infer_acartia_region(lat: float, lon: float) -> str:
     return f"Ocean ({lat:.1f}, {lon:.1f})"
 
 
+# A travelling pod is reported every few minutes by people along the shore. On
+# Dec 30 2026 J and K pods alone produced 15 pins down Admiralty Inlet.
+GROUP_MAX_GAP_HOURS = 4.0   # longer without a report: treat as a new sighting
+GROUP_SPEED_KMH = 12.0      # sustained orca travel
+GROUP_SPREAD_KM = 3.0       # pods spread out, and positions are estimates
+RESIDENT_SPREAD_KM = 8.0    # resident pods: "leaders here, trailers passing Bush Point"
+
+
+def _orca_kind(raw_type: str, comment: str) -> str:
+    """'resident', 'biggs' or '' (not stated). The first two never travel together."""
+    if "southern resident" in raw_type or re.search(r"\bSRKWs?\b|\b[JKL]s?[ -]?pods?\b", comment, re.IGNORECASE):
+        return "resident"
+    if "bigg" in raw_type or "transient" in raw_type or re.search(r"\bbigg.?s\b|\btransients?\b|\bT\d{2,3}", comment, re.IGNORECASE):
+        return "biggs"
+    return ""
+
+
+def latest_per_group(reports: List[Tuple["Candidate", str]]) -> List["Candidate"]:
+    """Follow each group from report to report and keep only where it was last seen."""
+    groups: List[Dict[str, Any]] = []
+    for c, kind in sorted(reports, key=lambda r: r[0].date):
+        best = None
+        for g in groups:
+            last = g["last"]
+            if last.species != c.species or (kind and g["kind"] and kind != g["kind"]):
+                continue
+            hours = (c.date - last.date).total_seconds() / 3600.0
+            if hours > GROUP_MAX_GAP_HOURS:
+                continue
+            km = haversine_km(last.latitude, last.longitude, c.latitude, c.longitude)
+            spread = RESIDENT_SPREAD_KM if kind == g["kind"] == "resident" else GROUP_SPREAD_KM
+            if km <= spread + GROUP_SPEED_KMH * hours and (best is None or km < best[0]):
+                best = (km, g)
+        if best:
+            g = best[1]
+            g["last"], g["count"], g["kind"] = c, g["count"] + 1, g["kind"] or kind
+        else:
+            groups.append({"last": c, "count": 1, "kind": kind})
+    for g in groups:
+        if g["count"] > 1:
+            g["last"].info += f" Latest of {g['count']} reports of this group."
+    return [g["last"] for g in groups]
+
+
 def parse_acartia_api(cfg: Dict[str, Any], session: requests.Session, tz_name: str, source_key: str) -> List[Candidate]:
     """Pull trusted whale sightings from the Acartia data cooperative."""
     import os as _os
@@ -1613,6 +1657,7 @@ def parse_acartia_api(cfg: Dict[str, Any], session: requests.Session, tz_name: s
     filter_source = (cfg.get("data_source_name") or "").strip().lower()
     today = now_local(tz_name)
     candidates: List[Candidate] = []
+    kinds: List[str] = []
     # Always read the public feed, and add /trusted on top when a token works.
     # Falling back only on an HTTP error was not enough: with a token set, production
     # published zero Acartia sightings while /current was serving 165 live ones.
@@ -1689,8 +1734,10 @@ def parse_acartia_api(cfg: Dict[str, Any], session: requests.Session, tz_name: s
         count_note = f" ({no_sighted} sighted)" if no_sighted else ""
         info = f"Acartia cooperative sighting{count_note}. Source: {rec.get('data_source_name', 'acartia.io')}."
         name = f"{species} sighting ({area_raw})"
+        kinds.append(_orca_kind(raw_species, str(rec.get("data_source_comments") or "")) if species == "Orca" else "")
         candidates.append(Candidate(
             date=dt,
+            observed_at=dt,
             species=species,
             name=name,
             info=info,
@@ -1704,9 +1751,8 @@ def parse_acartia_api(cfg: Dict[str, Any], session: requests.Session, tz_name: s
             behaviors=["reported"],
             source_key=source_key,
         ))
+    candidates = latest_per_group(list(zip(candidates, kinds)))
     candidates.sort(key=lambda c: c.date, reverse=True)
-    # Many people report the same pod within minutes; keep one pin per group.
-    candidates = cluster_candidates(candidates, km=3.0, hours=1.0)
     return candidates[:max_items]
 
 # -------------------------
@@ -2264,6 +2310,8 @@ def annotate_movement(entries: List[Dict[str, Any]]) -> int:
         ts = e.get("observedAt")
         if not ts:
             continue                      # need a real timestamp, not just a date
+        if "acartia.io" in str(e.get("source", "")):
+            continue                      # already one pin per group: two pins are two groups
         try:
             dt = datetime.fromisoformat(str(ts).replace("Z", "+00:00"))
         except Exception:
@@ -2435,6 +2483,14 @@ def merge_existing_trails(
 # Config + main
 # -------------------------
 
+def max_days_at(cfg: Dict[str, Any], lat: float, lon: float, default: int) -> int:
+    """How long a pin stays on the map at this position."""
+    for r in cfg.get("regional_max_days") or []:
+        if r["swlat"] <= lat <= r["nelat"] and r["swlng"] <= lon <= r["nelng"]:
+            return min(default, int(r["max_days"]))
+    return default
+
+
 def is_website_source(cfg: Dict[str, Any]) -> bool:
     return PARSERS.get(cfg.get("parser")) in (parse_generic_html, parse_rss_feed)
 
@@ -2533,7 +2589,8 @@ def main() -> None:
                 all_candidates.extend(kept)
                 print(f"KEEP: {source_key} -> {len(kept)} from the last map")
 
-    filtered = [c for c in all_candidates if within_window(c.date, now_dt, max_days)]
+    filtered = [c for c in all_candidates
+                if within_window(c.date, now_dt, max_days_at(cfg, c.latitude, c.longitude, max_days))]
     # select_candidates deduplicates via (date, species, area, source) key —
     # iNat observations have unique source URLs so no extra geographic clustering needed.
     selected = select_candidates(cfg, filtered, tz_name)
