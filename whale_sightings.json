@@ -35,7 +35,43 @@
     "seasonalStatus": "Norwegian herring season orcas"
   },
   {
-    "id": "2026-12-30-bremer-canyon-orca-02",
+    "id": "2026-12-30-sydney-humpback-02",
+    "name": "Humpback sighting (Sydney (offshore), NSW, Australia)",
+    "species": "Humpback",
+    "info": "Parsed from whale_watching_sydney_sightings on 2026-12-30.",
+    "date": "2026-12-30",
+    "latitude": -33.86,
+    "longitude": 151.57000000000002,
+    "area": "Sydney (offshore), NSW, Australia",
+    "source": "https://www.whalewatchingsydney.com.au/whale-sightings/",
+    "behaviors": [
+      "reported",
+      "feeding",
+      "breaching",
+      "traveling"
+    ],
+    "notable": true
+  },
+  {
+    "id": "2026-12-30-sydney-orca-02",
+    "name": "Orca sighting (Sydney (offshore), NSW, Australia)",
+    "species": "Orca",
+    "info": "Parsed from whale_watching_sydney_sightings on 2026-12-30.",
+    "date": "2026-12-30",
+    "latitude": -33.86,
+    "longitude": 151.57000000000002,
+    "area": "Sydney (offshore), NSW, Australia",
+    "source": "https://www.whalewatchingsydney.com.au/whale-sightings/",
+    "behaviors": [
+      "reported",
+      "feeding",
+      "breaching",
+      "traveling"
+    ],
+    "notable": true
+  },
+  {
+    "id": "2026-12-30-bremer-canyon-orca-03",
     "name": "Orca sighting (Bremer Canyon (offshore), WA, Australia)",
     "species": "Orca",
     "info": "Parsed from whale_watch_wa on 2026-12-30.",
@@ -69,7 +105,7 @@
     "notable": true
   },
   {
-    "id": "2026-12-30-faxafloi-bay-humpback-02",
+    "id": "2026-12-30-faxafloi-bay-humpback-03",
     "name": "Humpback sighting (Faxafloi Bay (offshore), Reykjavik, Iceland)",
     "species": "Humpback",
     "info": "Parsed from elding_diary on 2026-12-30.",
@@ -87,7 +123,7 @@
     ]
   },
   {
-    "id": "2026-12-30-bay-of-fundy-humpback-03",
+    "id": "2026-12-30-bay-of-fundy-humpback-04",
     "name": "Humpback sighting (Bay of Fundy (offshore), NS, Canada)",
     "species": "Humpback",
     "info": "Parsed from brier_island_whale_sightings on 2026-12-30.",
@@ -103,7 +139,7 @@
     ]
   },
   {
-    "id": "2026-12-30-bay-of-fundy-orca-03",
+    "id": "2026-12-30-bay-of-fundy-orca-04",
     "name": "Orca sighting (Bay of Fundy (offshore), NS, Canada)",
     "species": "Orca",
     "info": "Parsed from brier_island_whale_sightings on 2026-12-30.",
@@ -120,7 +156,7 @@
     "notable": true
   },
   {
-    "id": "2026-12-30-san-juan-islands-humpback-04",
+    "id": "2026-12-30-san-juan-islands-humpback-05",
     "name": "Humpback sighting (San Juan Islands (offshore), WA, USA)",
     "species": "Humpback",
     "info": "Parsed from sanjuan_safaris_whale_report on 2026-12-30.",
@@ -139,7 +175,7 @@
     "notable": true
   },
   {
-    "id": "2026-12-30-san-juan-islands-orca-04",
+    "id": "2026-12-30-san-juan-islands-orca-05",
     "name": "Orca sighting (San Juan Islands (offshore), WA, USA)",
     "species": "Orca",
     "info": "Parsed from sanjuan_safaris_whale_report on 2026-12-30.",
@@ -158,7 +194,161 @@
     "seasonalStatus": "Salish Sea (SRKW range)"
   },
   {
-    "id": "2026-12-30-hi-us-humpback-05",
+    "id": "2026-12-30-maui-county-us-hi-us-humpback-06",
+    "name": "Humpback sighting (Maui County, US-HI, US)",
+    "species": "Humpback",
+    "info": "iNaturalist observation by mwood08.",
+    "date": "2026-12-30",
+    "latitude": 20.7178083333,
+    "longitude": -156.46687,
+    "area": "Maui County, US-HI, US",
+    "source": "https://www.inaturalist.org/observations/422741664",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2026-12-31T04:02:51Z",
+    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/779724402/medium.jpg",
+    "photoLicense": "cc-by-nc",
+    "photoAttribution": "(c) Margaret Wood, some rights reserved (CC BY-NC)",
+    "seasonalStatus": "Hawaii breeding season"
+  },
+  {
+    "id": "2026-12-30-salish-sea-orca-06",
+    "name": "Orca sighting (Salish Sea (offshore), BC/WA)",
+    "species": "Orca",
+    "info": "Acartia cooperative sighting (43 sighted). Source: Spotter-API.",
+    "date": "2026-12-30",
+    "latitude": 47.85007,
+    "longitude": -122.43198,
+    "area": "Salish Sea (offshore), BC/WA",
+    "source": "https://acartia.io/#0af65fed-8757-4967-b56f-80faaa75dd61",
+    "behaviors": [
+      "reported"
+    ],
+    "seasonalStatus": "Salish Sea (SRKW range)"
+  },
+  {
+    "id": "2026-12-30-salish-sea-orca-07",
+    "name": "Orca sighting (Salish Sea (offshore), BC/WA)",
+    "species": "Orca",
+    "info": "Acartia cooperative sighting (43 sighted). Source: Spotter-API.",
+    "date": "2026-12-30",
+    "latitude": 47.86619,
+    "longitude": -122.39868,
+    "area": "Salish Sea (offshore), BC/WA",
+    "source": "https://acartia.io/#2bbb5b01-8a91-4d93-9d4e-3b953bae7b49",
+    "behaviors": [
+      "reported"
+    ],
+    "seasonalStatus": "Salish Sea (SRKW range)"
+  },
+  {
+    "id": "2026-12-30-salish-sea-orca-08",
+    "name": "Orca sighting (Salish Sea (offshore), BC/WA)",
+    "species": "Orca",
+    "info": "Acartia cooperative sighting (5 sighted). Source: Spotter-API.",
+    "date": "2026-12-30",
+    "latitude": 47.27624,
+    "longitude": -122.84259,
+    "area": "Salish Sea (offshore), BC/WA",
+    "source": "https://acartia.io/#1313113e-73c3-404e-b07d-295a6afcfcf9",
+    "behaviors": [
+      "reported"
+    ],
+    "seasonalStatus": "Salish Sea (SRKW range)"
+  },
+  {
+    "id": "2026-12-30-salish-sea-orca-09",
+    "name": "Orca sighting (Salish Sea (offshore), BC/WA)",
+    "species": "Orca",
+    "info": "Acartia cooperative sighting (43 sighted). Source: Spotter-API.",
+    "date": "2026-12-30",
+    "latitude": 47.86642,
+    "longitude": -122.45069,
+    "area": "Salish Sea (offshore), BC/WA",
+    "source": "https://acartia.io/#a587aea7-06d1-41c6-82cf-db1cf022583e",
+    "behaviors": [
+      "reported"
+    ],
+    "seasonalStatus": "Salish Sea (SRKW range)"
+  },
+  {
+    "id": "2026-12-30-salish-sea-orca-10",
+    "name": "Orca sighting (Salish Sea (offshore), BC/WA)",
+    "species": "Orca",
+    "info": "Acartia cooperative sighting (28 sighted). Source: Spotter-API.",
+    "date": "2026-12-30",
+    "latitude": 47.8807,
+    "longitude": -122.49292,
+    "area": "Salish Sea (offshore), BC/WA",
+    "source": "https://acartia.io/#cf821d2f-2f3f-4391-af89-b452ab8d2d91",
+    "behaviors": [
+      "reported"
+    ],
+    "seasonalStatus": "Salish Sea (SRKW range)"
+  },
+  {
+    "id": "2026-12-30-salish-sea-orca-11",
+    "name": "Orca sighting (Salish Sea (offshore), BC/WA)",
+    "species": "Orca",
+    "info": "Acartia cooperative sighting (28 sighted). Source: Spotter-API.",
+    "date": "2026-12-30",
+    "latitude": 47.89497,
+    "longitude": -122.45326,
+    "area": "Salish Sea (offshore), BC/WA",
+    "source": "https://acartia.io/#cf807d4c-dde8-479a-bfae-c1f3493c0dbb",
+    "behaviors": [
+      "reported"
+    ],
+    "seasonalStatus": "Salish Sea (SRKW range)"
+  },
+  {
+    "id": "2026-12-30-salish-sea-orca-12",
+    "name": "Orca sighting (Salish Sea (offshore), BC/WA)",
+    "species": "Orca",
+    "info": "Acartia cooperative sighting (28 sighted). Source: Spotter-API.",
+    "date": "2026-12-30",
+    "latitude": 47.91339,
+    "longitude": -122.5209,
+    "area": "Salish Sea (offshore), BC/WA",
+    "source": "https://acartia.io/#c26d1565-768d-44a5-8a3c-424ef5b60e95",
+    "behaviors": [
+      "reported"
+    ],
+    "seasonalStatus": "Salish Sea (SRKW range)"
+  },
+  {
+    "id": "2026-12-30-salish-sea-orca-13",
+    "name": "Orca sighting (Salish Sea (offshore), BC/WA)",
+    "species": "Orca",
+    "info": "Acartia cooperative sighting (5 sighted). Source: Spotter-API.",
+    "date": "2026-12-30",
+    "latitude": 47.17983,
+    "longitude": -122.78251,
+    "area": "Salish Sea (offshore), BC/WA",
+    "source": "https://acartia.io/#a3d7dfff-1de7-44f6-9da7-e8eaf665cc6e",
+    "behaviors": [
+      "reported"
+    ],
+    "seasonalStatus": "Salish Sea (SRKW range)"
+  },
+  {
+    "id": "2026-12-30-salish-sea-gray-01",
+    "name": "Gray Whale sighting (Salish Sea (offshore), BC/WA)",
+    "species": "Gray Whale",
+    "info": "Acartia cooperative sighting (1 sighted). Source: Spotter-API.",
+    "date": "2026-12-30",
+    "latitude": 48.14774,
+    "longitude": -122.56493,
+    "area": "Salish Sea (offshore), BC/WA",
+    "source": "https://acartia.io/#f074a177-a4fa-48ad-ae41-13a74c74a750",
+    "behaviors": [
+      "reported"
+    ],
+    "seasonalStatus": "California migration corridor"
+  },
+  {
+    "id": "2026-12-30-hi-us-humpback-07",
     "name": "Humpback sighting (HI, US)",
     "species": "Humpback",
     "info": "iNaturalist observation by abeb_leu.",
@@ -175,6 +365,236 @@
     "photoLicense": "cc-by-nc",
     "photoAttribution": "(c) abeb_leu, some rights reserved (CC BY-NC)",
     "seasonalStatus": "Hawaii breeding season"
+  },
+  {
+    "id": "2026-12-30-salish-sea-orca-14",
+    "name": "Orca sighting (Salish Sea (offshore), BC/WA)",
+    "species": "Orca",
+    "info": "Acartia cooperative sighting (28 sighted). Source: Spotter-API.",
+    "date": "2026-12-30",
+    "latitude": 47.93904,
+    "longitude": -122.53772,
+    "area": "Salish Sea (offshore), BC/WA",
+    "source": "https://acartia.io/#60e45318-0788-4206-a7d1-c1471818ad9c",
+    "behaviors": [
+      "reported"
+    ],
+    "seasonalStatus": "Salish Sea (SRKW range)"
+  },
+  {
+    "id": "2026-12-30-salish-sea-orca-15",
+    "name": "Orca sighting (Salish Sea (offshore), BC/WA)",
+    "species": "Orca",
+    "info": "Acartia cooperative sighting (5 sighted). Source: Spotter-API.",
+    "date": "2026-12-30",
+    "latitude": 47.18986,
+    "longitude": -122.69136,
+    "area": "Salish Sea (offshore), BC/WA",
+    "source": "https://acartia.io/#d3245c31-caf1-4376-9545-0272c98c0f6a",
+    "behaviors": [
+      "reported"
+    ],
+    "seasonalStatus": "Salish Sea (SRKW range)"
+  },
+  {
+    "id": "2026-12-30-salish-sea-orca-16",
+    "name": "Orca sighting (Salish Sea (offshore), BC/WA)",
+    "species": "Orca",
+    "info": "Acartia cooperative sighting (5 sighted). Source: Spotter-API.",
+    "date": "2026-12-30",
+    "latitude": 48.09767,
+    "longitude": -122.54055,
+    "area": "Salish Sea (offshore), BC/WA",
+    "source": "https://acartia.io/#97a146c9-1716-4ad5-a335-2b0cfaaeb918",
+    "behaviors": [
+      "reported"
+    ],
+    "seasonalStatus": "Salish Sea (SRKW range)"
+  },
+  {
+    "id": "2026-12-30-salish-sea-orca-17",
+    "name": "Orca sighting (Salish Sea (offshore), BC/WA)",
+    "species": "Orca",
+    "info": "Acartia cooperative sighting (5 sighted). Source: Spotter-API.",
+    "date": "2026-12-30",
+    "latitude": 47.16401,
+    "longitude": -122.6657,
+    "area": "Salish Sea (offshore), BC/WA",
+    "source": "https://acartia.io/#a68bd389-7e5a-44e0-9496-cc298c508398",
+    "behaviors": [
+      "reported"
+    ],
+    "seasonalStatus": "Salish Sea (SRKW range)"
+  },
+  {
+    "id": "2026-12-30-salish-sea-orca-18",
+    "name": "Orca sighting (Salish Sea (offshore), BC/WA)",
+    "species": "Orca",
+    "info": "Acartia cooperative sighting (28 sighted). Source: Spotter-API.",
+    "date": "2026-12-30",
+    "latitude": 47.96446,
+    "longitude": -122.57832,
+    "area": "Salish Sea (offshore), BC/WA",
+    "source": "https://acartia.io/#f343c7a6-9c62-49eb-b93f-3a62db779eaa",
+    "behaviors": [
+      "reported"
+    ],
+    "seasonalStatus": "Salish Sea (SRKW range)"
+  },
+  {
+    "id": "2026-12-30-salish-sea-orca-19",
+    "name": "Orca sighting (Salish Sea (offshore), BC/WA)",
+    "species": "Orca",
+    "info": "Acartia cooperative sighting (28 sighted). Source: Spotter-API.",
+    "date": "2026-12-30",
+    "latitude": 47.97814,
+    "longitude": -122.61746,
+    "area": "Salish Sea (offshore), BC/WA",
+    "source": "https://acartia.io/#a0440e4e-0cfa-4b53-8840-3b57e8155ca9",
+    "behaviors": [
+      "reported"
+    ],
+    "seasonalStatus": "Salish Sea (SRKW range)"
+  },
+  {
+    "id": "2026-12-30-salish-sea-gray-02",
+    "name": "Gray Whale sighting (Salish Sea (offshore), BC/WA)",
+    "species": "Gray Whale",
+    "info": "Acartia cooperative sighting (1 sighted). Source: Spotter-API.",
+    "date": "2026-12-30",
+    "latitude": 48.149260000000005,
+    "longitude": -122.5615,
+    "area": "Salish Sea (offshore), BC/WA",
+    "source": "https://acartia.io/#29efb9ce-ad86-47f0-9897-9aa33805dbee",
+    "behaviors": [
+      "reported"
+    ],
+    "seasonalStatus": "California migration corridor"
+  },
+  {
+    "id": "2026-12-30-salish-sea-orca-20",
+    "name": "Orca sighting (Salish Sea (offshore), BC/WA)",
+    "species": "Orca",
+    "info": "Acartia cooperative sighting (28 sighted). Source: Spotter-API.",
+    "date": "2026-12-30",
+    "latitude": 48.0039,
+    "longitude": -122.62398,
+    "area": "Salish Sea (offshore), BC/WA",
+    "source": "https://acartia.io/#dd54d13f-68fb-41c6-9c50-aa12be021123",
+    "behaviors": [
+      "reported"
+    ],
+    "seasonalStatus": "Salish Sea (SRKW range)"
+  },
+  {
+    "id": "2026-12-30-salish-sea-orca-21",
+    "name": "Orca sighting (Salish Sea (offshore), BC/WA)",
+    "species": "Orca",
+    "info": "Acartia cooperative sighting (5 sighted). Source: Spotter-API.",
+    "date": "2026-12-30",
+    "latitude": 47.14778,
+    "longitude": -122.62828,
+    "area": "Salish Sea (offshore), BC/WA",
+    "source": "https://acartia.io/#ecf81fff-268d-4ffa-82ea-7b4fc944e298",
+    "behaviors": [
+      "reported"
+    ],
+    "seasonalStatus": "Salish Sea (SRKW range)"
+  },
+  {
+    "id": "2026-12-30-san-diego-county-ca--humpback-08",
+    "name": "Humpback sighting (San Diego County, CA, USA)",
+    "species": "Humpback",
+    "info": "iNaturalist observation by stin_pics.",
+    "date": "2026-12-30",
+    "latitude": 32.8718927317,
+    "longitude": -117.2623573506,
+    "area": "San Diego County, CA, USA",
+    "source": "https://www.inaturalist.org/observations/422688013",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2026-12-30T19:23:00Z",
+    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/779611569/medium.jpg",
+    "photoLicense": "cc-by-nc",
+    "photoAttribution": "(c) Austin Benham, some rights reserved (CC BY-NC)",
+    "notable": true
+  },
+  {
+    "id": "2026-12-30-seadrift-rd-stinson--gray-03",
+    "name": "Gray Whale sighting (Seadrift Rd, Stinson Beach, CA, US)",
+    "species": "Gray Whale",
+    "info": "iNaturalist observation by gallimimus.",
+    "date": "2026-12-30",
+    "latitude": 37.8855616667,
+    "longitude": -122.6627633333,
+    "area": "Seadrift Rd, Stinson Beach, CA, US",
+    "source": "https://www.inaturalist.org/observations/422674134",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2026-12-30T19:08:58Z",
+    "seasonalStatus": "California migration corridor"
+  },
+  {
+    "id": "2026-12-30-salish-sea-gray-04",
+    "name": "Gray Whale sighting (Salish Sea (offshore), BC/WA)",
+    "species": "Gray Whale",
+    "info": "Acartia cooperative sighting (2 sighted). Source: Spotter-API.",
+    "date": "2026-12-30",
+    "latitude": 48.28019,
+    "longitude": -122.52288,
+    "area": "Salish Sea (offshore), BC/WA",
+    "source": "https://acartia.io/#af4eb0c9-3346-4d06-a374-e50d84f6c123",
+    "behaviors": [
+      "reported"
+    ],
+    "seasonalStatus": "California migration corridor"
+  },
+  {
+    "id": "2026-12-30-salish-sea-orca-22",
+    "name": "Orca sighting (Salish Sea (offshore), BC/WA)",
+    "species": "Orca",
+    "info": "Acartia cooperative sighting (6 sighted). Source: Spotter-API.",
+    "date": "2026-12-30",
+    "latitude": 47.91562,
+    "longitude": -122.481,
+    "area": "Salish Sea (offshore), BC/WA",
+    "source": "https://acartia.io/#2dbcaeb6-8538-42f7-9142-ebe6477426e1",
+    "behaviors": [
+      "reported"
+    ],
+    "seasonalStatus": "Salish Sea (SRKW range)"
+  },
+  {
+    "id": "2026-12-30-salish-sea-orca-23",
+    "name": "Orca sighting (Salish Sea (offshore), BC/WA)",
+    "species": "Orca",
+    "info": "Acartia cooperative sighting (10 sighted). Source: Spotter-API.",
+    "date": "2026-12-30",
+    "latitude": 48.05808,
+    "longitude": -122.62982,
+    "area": "Salish Sea (offshore), BC/WA",
+    "source": "https://acartia.io/#adb5997f-fed0-40ea-96c6-342c3c0742ea",
+    "behaviors": [
+      "reported"
+    ],
+    "seasonalStatus": "Salish Sea (SRKW range)"
+  },
+  {
+    "id": "2026-12-30-salish-sea-orca-24",
+    "name": "Orca sighting (Salish Sea (offshore), BC/WA)",
+    "species": "Orca",
+    "info": "Acartia cooperative sighting (10 sighted). Source: Spotter-API.",
+    "date": "2026-12-30",
+    "latitude": 48.09358,
+    "longitude": -122.64937,
+    "area": "Salish Sea (offshore), BC/WA",
+    "source": "https://acartia.io/#a185c12a-b00d-4a97-aaa0-e6500f6b6d4f",
+    "behaviors": [
+      "reported"
+    ],
+    "seasonalStatus": "Salish Sea (SRKW range)"
   },
   {
     "id": "2026-12-29-avoca-beach-nsw-au-great-white-shark-01",
@@ -196,7 +616,67 @@
     "notable": true
   },
   {
-    "id": "2026-12-29-discovery-passage-st-orca-01",
+    "id": "2026-12-29-salish-sea-gray-01",
+    "name": "Gray Whale sighting (Salish Sea (offshore), BC/WA)",
+    "species": "Gray Whale",
+    "info": "Acartia cooperative sighting (1 sighted). Source: Spotter-API.",
+    "date": "2026-12-29",
+    "latitude": 48.12856,
+    "longitude": -122.54076,
+    "area": "Salish Sea (offshore), BC/WA",
+    "source": "https://acartia.io/#46f8dd95-d67d-426d-b109-db6d814ccb77",
+    "behaviors": [
+      "reported"
+    ],
+    "seasonalStatus": "California migration corridor"
+  },
+  {
+    "id": "2026-12-29-salish-sea-orca-01",
+    "name": "Orca sighting (Salish Sea (offshore), BC/WA)",
+    "species": "Orca",
+    "info": "Acartia cooperative sighting (6 sighted). Source: Spotter-API.",
+    "date": "2026-12-29",
+    "latitude": 48.09383,
+    "longitude": -122.55741,
+    "area": "Salish Sea (offshore), BC/WA",
+    "source": "https://acartia.io/#44767851-d607-45dd-ba6f-cbdc18aee1b1",
+    "behaviors": [
+      "reported"
+    ],
+    "seasonalStatus": "Salish Sea (SRKW range)"
+  },
+  {
+    "id": "2026-12-29-salish-sea-orca-02",
+    "name": "Orca sighting (Salish Sea (offshore), BC/WA)",
+    "species": "Orca",
+    "info": "Acartia cooperative sighting (5 sighted). Source: Spotter-API.",
+    "date": "2026-12-29",
+    "latitude": 48.12787,
+    "longitude": -122.55638,
+    "area": "Salish Sea (offshore), BC/WA",
+    "source": "https://acartia.io/#7ffc1cc2-f91c-42fe-b54d-c9580db801bb",
+    "behaviors": [
+      "reported"
+    ],
+    "seasonalStatus": "Salish Sea (SRKW range)"
+  },
+  {
+    "id": "2026-12-29-salish-sea-gray-02",
+    "name": "Gray Whale sighting (Salish Sea (offshore), BC/WA)",
+    "species": "Gray Whale",
+    "info": "Acartia cooperative sighting (2 sighted). Source: Spotter-API.",
+    "date": "2026-12-29",
+    "latitude": 48.12644,
+    "longitude": -122.55806,
+    "area": "Salish Sea (offshore), BC/WA",
+    "source": "https://acartia.io/#064d9eeb-b5ff-47e6-987d-813922e5d423",
+    "behaviors": [
+      "reported"
+    ],
+    "seasonalStatus": "California migration corridor"
+  },
+  {
+    "id": "2026-12-29-discovery-passage-st-orca-03",
     "name": "Orca sighting (Discovery Passage, Strathcona, BC, CA)",
     "species": "Orca",
     "info": "iNaturalist observation by kelpadelpian.",
@@ -216,6 +696,21 @@
     "photoAttribution": "(c) kelpadelpian, some rights reserved (CC BY-NC)",
     "individualId": "orca_biggs_t046b2",
     "individualName": "ORCA BIGGS T046B2",
+    "seasonalStatus": "Salish Sea (SRKW range)"
+  },
+  {
+    "id": "2026-12-29-salish-sea-orca-04",
+    "name": "Orca sighting (Salish Sea (offshore), BC/WA)",
+    "species": "Orca",
+    "info": "Acartia cooperative sighting (5 sighted). Source: Spotter-API.",
+    "date": "2026-12-29",
+    "latitude": 48.23743,
+    "longitude": -122.63864000000001,
+    "area": "Salish Sea (offshore), BC/WA",
+    "source": "https://acartia.io/#370ce461-3f6a-41a3-9804-9c4577afdd68",
+    "behaviors": [
+      "reported"
+    ],
     "seasonalStatus": "Salish Sea (SRKW range)"
   },
   {
@@ -252,6 +747,21 @@
     "photoLicense": "cc-by-nc",
     "photoAttribution": "(c) Andrew Stevoff, some rights reserved (CC BY-NC)",
     "seasonalStatus": "Hawaii breeding season"
+  },
+  {
+    "id": "2026-12-29-salish-sea-orca-05",
+    "name": "Orca sighting (Salish Sea (offshore), BC/WA)",
+    "species": "Orca",
+    "info": "Acartia cooperative sighting (1 sighted). Source: Spotter-API.",
+    "date": "2026-12-29",
+    "latitude": 48.50476,
+    "longitude": -123.15037,
+    "area": "Salish Sea (offshore), BC/WA",
+    "source": "https://acartia.io/#2c0bbf96-4c3d-4929-bbae-3dcd892a551c",
+    "behaviors": [
+      "reported"
+    ],
+    "seasonalStatus": "Salish Sea (SRKW range)"
   },
   {
     "id": "2026-12-29-puerto-vallarta-mx-j-humpback-03",
@@ -302,6 +812,59 @@
     "seasonalStatus": "Mexican Pacific breeding season"
   },
   {
+    "id": "2026-12-29-salish-sea-orca-06",
+    "name": "Orca sighting (Salish Sea (offshore), BC/WA)",
+    "species": "Orca",
+    "info": "Acartia cooperative sighting (3 sighted). Source: Spotter-API.",
+    "date": "2026-12-29",
+    "latitude": 48.2566,
+    "longitude": -122.54292,
+    "area": "Salish Sea (offshore), BC/WA",
+    "source": "https://acartia.io/#e552f1b0-b791-4411-a5ef-0723dbe49ee5",
+    "behaviors": [
+      "reported"
+    ],
+    "seasonalStatus": "Salish Sea (SRKW range)"
+  },
+  {
+    "id": "2026-12-29-dominica-caribbean-sperm-01",
+    "name": "Sperm whale sighting (Dominica, Caribbean (iNaturalist))",
+    "species": "Sperm whale",
+    "info": "iNaturalist observation by birdnerdjosh.",
+    "date": "2026-12-29",
+    "latitude": 15.5801137768,
+    "longitude": -61.471869737700004,
+    "area": "Dominica, Caribbean (iNaturalist)",
+    "source": "https://www.inaturalist.org/observations/422613324",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2026-12-29T14:37:47Z",
+    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/779468465/medium.jpg",
+    "photoLicense": "cc-by-nc",
+    "photoAttribution": "(c) Josh Cantor, some rights reserved (CC BY-NC)",
+    "notable": true
+  },
+  {
+    "id": "2026-12-29-caribbean-sea-sperm-02",
+    "name": "Sperm whale sighting (Caribbean Sea (offshore))",
+    "species": "Sperm whale",
+    "info": "iNaturalist observation by birdnerdjosh.",
+    "date": "2026-12-29",
+    "latitude": 15.5801137768,
+    "longitude": -61.471869737700004,
+    "area": "Caribbean Sea (offshore)",
+    "source": "https://www.inaturalist.org/observations/422613324",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2026-12-29T14:37:47Z",
+    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/779468465/medium.jpg",
+    "photoLicense": "cc-by-nc",
+    "photoAttribution": "(c) Josh Cantor, some rights reserved (CC BY-NC)",
+    "notable": true
+  },
+  {
     "id": "2026-12-29-eyjafjordur-humpback-06",
     "name": "Humpback sighting (Eyjafjordur (offshore), Akureyri, Iceland)",
     "species": "Humpback",
@@ -316,7 +879,26 @@
     ]
   },
   {
-    "id": "2026-12-28-hi-us-humpback-01",
+    "id": "2026-12-28-ca-us-humpback-01",
+    "name": "Humpback sighting (CA, US)",
+    "species": "Humpback",
+    "info": "iNaturalist observation by ev3olution.",
+    "date": "2026-12-28",
+    "latitude": 33.4797048094,
+    "longitude": -117.7680243301,
+    "area": "CA, US",
+    "source": "https://www.inaturalist.org/observations/422395013",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2026-12-29T05:27:03Z",
+    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/779031176/medium.jpg",
+    "photoLicense": "cc-by-nc",
+    "photoAttribution": "(c) ev3olution, some rights reserved (CC BY-NC)",
+    "notable": true
+  },
+  {
+    "id": "2026-12-28-hi-us-humpback-02",
     "name": "Humpback sighting (HI, US)",
     "species": "Humpback",
     "info": "iNaturalist observation by chesapeakeobserver.",
@@ -335,7 +917,79 @@
     "seasonalStatus": "Hawaii breeding season"
   },
   {
-    "id": "2026-12-28-maui-county-hi-usa-humpback-02",
+    "id": "2026-12-28-rancho-palos-verdes--humpback-03",
+    "name": "Humpback sighting (Rancho Palos Verdes, CA, USA)",
+    "species": "Humpback",
+    "info": "iNaturalist observation by waltn.",
+    "date": "2026-12-28",
+    "latitude": 33.7424116901,
+    "longitude": -118.4185284816,
+    "area": "Rancho Palos Verdes, CA, USA",
+    "source": "https://www.inaturalist.org/observations/422397295",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2026-12-28T22:52:00Z",
+    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/779034163/medium.jpg",
+    "photoLicense": "cc-by-nc",
+    "photoAttribution": "(c) waltn, some rights reserved (CC BY-NC)",
+    "notable": true
+  },
+  {
+    "id": "2026-12-28-salish-sea-gray-01",
+    "name": "Gray Whale sighting (Salish Sea (offshore), BC/WA)",
+    "species": "Gray Whale",
+    "info": "Acartia cooperative sighting (1 sighted). Source: Spotter-API.",
+    "date": "2026-12-28",
+    "latitude": 48.11096,
+    "longitude": -122.5082,
+    "area": "Salish Sea (offshore), BC/WA",
+    "source": "https://acartia.io/#29692816-f6e7-45b2-8f6b-d9f2ca9b9916",
+    "behaviors": [
+      "reported"
+    ],
+    "seasonalStatus": "California migration corridor"
+  },
+  {
+    "id": "2026-12-28-nanaimo-bc-canada-humpback-04",
+    "name": "Humpback sighting (Nanaimo, BC, Canada)",
+    "species": "Humpback",
+    "info": "iNaturalist observation by szhang.",
+    "date": "2026-12-28",
+    "latitude": 49.1637566417,
+    "longitude": -123.8779290262,
+    "area": "Nanaimo, BC, Canada",
+    "source": "https://www.inaturalist.org/observations/422375294",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2026-12-28T21:56:00Z",
+    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/778990374/medium.jpg",
+    "photoLicense": "cc0",
+    "photoAttribution": "no rights reserved",
+    "notable": true
+  },
+  {
+    "id": "2026-12-28-capital-regional-dis-humpback-05",
+    "name": "Humpback sighting (Capital Regional District, BC, Canada)",
+    "species": "Humpback",
+    "info": "iNaturalist observation by c_dawg.",
+    "date": "2026-12-28",
+    "latitude": 48.7487083585,
+    "longitude": -123.3284663782,
+    "area": "Capital Regional District, BC, Canada",
+    "source": "https://www.inaturalist.org/observations/422328793",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2026-12-28T20:39:24Z",
+    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/779023948/medium.jpg",
+    "photoLicense": "cc-by-nc",
+    "photoAttribution": "(c) Codey Nacke, some rights reserved (CC BY-NC)",
+    "notable": true
+  },
+  {
+    "id": "2026-12-28-maui-county-hi-usa-humpback-06",
     "name": "Humpback sighting (Maui County, HI, USA)",
     "species": "Humpback",
     "info": "iNaturalist observation by shanafelt_ben.",
@@ -351,7 +1005,7 @@
     "seasonalStatus": "Hawaii breeding season"
   },
   {
-    "id": "2026-12-28-maui-county-hi-usa-humpback-03",
+    "id": "2026-12-28-maui-county-hi-usa-humpback-07",
     "name": "Humpback sighting (Maui County, HI, USA)",
     "species": "Humpback",
     "info": "iNaturalist observation by shanafelt_ben.",
@@ -367,7 +1021,7 @@
     "seasonalStatus": "Hawaii breeding season"
   },
   {
-    "id": "2026-12-28-mx-humpback-04",
+    "id": "2026-12-28-mx-humpback-08",
     "name": "Humpback sighting (MX)",
     "species": "Humpback",
     "info": "iNaturalist observation by ut_waspsguy.",
@@ -386,7 +1040,7 @@
     "seasonalStatus": "Mexican Pacific breeding season"
   },
   {
-    "id": "2026-12-28-knysna-western-cape--humpback-05",
+    "id": "2026-12-28-knysna-western-cape--humpback-09",
     "name": "Humpback sighting (Knysna, Western Cape, ZA)",
     "species": "Humpback",
     "info": "iNaturalist observation by pablo692.",
@@ -402,7 +1056,7 @@
     "notable": true
   },
   {
-    "id": "2026-12-28-nayarit-mx-humpback-06",
+    "id": "2026-12-28-nayarit-mx-humpback-10",
     "name": "Humpback sighting (Nayarit, MX)",
     "species": "Humpback",
     "info": "iNaturalist observation by tidechaser96.",
@@ -418,7 +1072,7 @@
     "seasonalStatus": "Mexican Pacific breeding season"
   },
   {
-    "id": "2026-12-28-nayarit-mx-humpback-07",
+    "id": "2026-12-28-nayarit-mx-humpback-11",
     "name": "Humpback sighting (Nayarit, MX)",
     "species": "Humpback",
     "info": "iNaturalist observation by tidechaser96.",
@@ -434,7 +1088,7 @@
     "seasonalStatus": "Mexican Pacific breeding season"
   },
   {
-    "id": "2026-12-28-hi-us-humpback-08",
+    "id": "2026-12-28-hi-us-humpback-12",
     "name": "Humpback sighting (HI, US)",
     "species": "Humpback",
     "info": "iNaturalist observation by crg1998.",
@@ -453,7 +1107,26 @@
     "seasonalStatus": "Hawaii breeding season"
   },
   {
-    "id": "2026-12-27-wa-us-gray-01",
+    "id": "2026-12-27-stinson-beach-gray-01",
+    "name": "Gray Whale sighting (Stinson Beach)",
+    "species": "Gray Whale",
+    "info": "iNaturalist observation by mwang.",
+    "date": "2026-12-27",
+    "latitude": 37.881523590099995,
+    "longitude": -122.6504135132,
+    "area": "Stinson Beach",
+    "source": "https://www.inaturalist.org/observations/422175567",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2026-12-27T23:36:40Z",
+    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/778575728/medium.jpg",
+    "photoLicense": "cc-by-nc",
+    "photoAttribution": "(c) mwang, some rights reserved (CC BY-NC)",
+    "seasonalStatus": "California migration corridor"
+  },
+  {
+    "id": "2026-12-27-wa-us-gray-02",
     "name": "Gray Whale sighting (WA, US)",
     "species": "Gray Whale",
     "info": "iNaturalist observation by jd_and_em.",
@@ -485,21 +1158,50 @@
     "seasonalStatus": "Mexican Pacific breeding season"
   },
   {
-    "id": "2026-12-27-h-fu-borgarsv-i-humpback-02",
-    "name": "Humpback sighting (Höfuðborgarsvæðið)",
+    "id": "2026-12-27-long-beach-ca-us-humpback-02",
+    "name": "Humpback sighting (Long Beach, CA, US)",
     "species": "Humpback",
-    "info": "GBIF record from GBIF. Observed 2026-12-27.",
+    "info": "iNaturalist observation by iheartranchdressing.",
     "date": "2026-12-27",
-    "latitude": 64.17922,
-    "longitude": -21.94444,
-    "area": "Höfuðborgarsvæðið",
-    "source": "https://www.gbif.org/occurrence/6966489303",
+    "latitude": 33.6945,
+    "longitude": -118.2141,
+    "area": "Long Beach, CA, US",
+    "source": "https://www.inaturalist.org/observations/422205049",
     "behaviors": [
       "reported"
-    ]
+    ],
+    "observedAt": "2026-12-27T20:01:05Z",
+    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/778640200/medium.jpg",
+    "photoLicense": "cc-by-nc",
+    "photoAttribution": "(c) iheartranchdressing, some rights reserved (CC BY-NC)",
+    "notable": true,
+    "headingDegrees": 98.3,
+    "headingCardinal": "E",
+    "movedKm": 10.8,
+    "speedKmh": 9.4,
+    "headingFromId": "2026-12-27-shoreline-village-humpback-03"
   },
   {
-    "id": "2026-12-27-mx-humpback-03",
+    "id": "2026-12-27-shoreline-village-humpback-03",
+    "name": "Humpback sighting (Shoreline Village)",
+    "species": "Humpback",
+    "info": "iNaturalist observation by boazsolorio.",
+    "date": "2026-12-27",
+    "latitude": 33.708523484,
+    "longitude": -118.3291295171,
+    "area": "Shoreline Village",
+    "source": "https://www.inaturalist.org/observations/422515407",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2026-12-27T18:52:14Z",
+    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/779265634/medium.jpg",
+    "photoLicense": "cc-by-nc",
+    "photoAttribution": "(c) boazsolorio, some rights reserved (CC BY-NC)",
+    "notable": true
+  },
+  {
+    "id": "2026-12-27-mx-humpback-04",
     "name": "Humpback sighting (MX)",
     "species": "Humpback",
     "info": "iNaturalist observation by whitneybrook.",
@@ -515,6 +1217,25 @@
     "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/778529872/medium.jpg",
     "photoLicense": "cc-by",
     "photoAttribution": "(c) Whitney Brook Matson, some rights reserved (CC BY)",
+    "notable": true
+  },
+  {
+    "id": "2026-12-27-palos-verdes-barkent-humpback-05",
+    "name": "Humpback sighting (Palos Verdes / Barkentine, Rancho Palos Verdes, CA 90275, USA)",
+    "species": "Humpback",
+    "info": "iNaturalist observation by boazsolorio.",
+    "date": "2026-12-27",
+    "latitude": 33.7015257093,
+    "longitude": -118.3418954909,
+    "area": "Palos Verdes / Barkentine, Rancho Palos Verdes, CA 90275, USA",
+    "source": "https://www.inaturalist.org/observations/422512532",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2026-12-27T18:22:00Z",
+    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/779259674/medium.jpg",
+    "photoLicense": "cc-by-nc",
+    "photoAttribution": "(c) boazsolorio, some rights reserved (CC BY-NC)",
     "notable": true
   },
   {
@@ -534,7 +1255,7 @@
     "seasonalStatus": "Salish Sea (SRKW range)"
   },
   {
-    "id": "2026-12-27-hamneidet-troms-no-humpback-04",
+    "id": "2026-12-27-hamneidet-troms-no-humpback-06",
     "name": "Humpback sighting (Hamneidet, Troms, NO)",
     "species": "Humpback",
     "info": "iNaturalist observation by jonhale.",
@@ -549,7 +1270,7 @@
     "observedAt": "2026-12-27T11:41:57Z"
   },
   {
-    "id": "2026-12-27-hamneidet-troms-no-humpback-05",
+    "id": "2026-12-27-hamneidet-troms-no-humpback-07",
     "name": "Humpback sighting (Hamneidet, Troms, NO)",
     "species": "Humpback",
     "info": "iNaturalist observation by jonhale.",
@@ -564,7 +1285,7 @@
     "observedAt": "2026-12-27T11:39:35Z"
   },
   {
-    "id": "2026-12-27-hamneidet-troms-no-humpback-06",
+    "id": "2026-12-27-hamneidet-troms-no-humpback-08",
     "name": "Humpback sighting (Hamneidet, Troms, NO)",
     "species": "Humpback",
     "info": "iNaturalist observation by jonhale.",
@@ -579,7 +1300,7 @@
     "observedAt": "2026-12-27T11:37:58Z"
   },
   {
-    "id": "2026-12-27-hamneidet-troms-no-humpback-07",
+    "id": "2026-12-27-hamneidet-troms-no-humpback-09",
     "name": "Humpback sighting (Hamneidet, Troms, NO)",
     "species": "Humpback",
     "info": "iNaturalist observation by jonhale.",
@@ -594,7 +1315,7 @@
     "observedAt": "2026-12-27T11:37:57Z"
   },
   {
-    "id": "2026-12-27-hamneidet-troms-no-humpback-08",
+    "id": "2026-12-27-hamneidet-troms-no-humpback-10",
     "name": "Humpback sighting (Hamneidet, Troms, NO)",
     "species": "Humpback",
     "info": "iNaturalist observation by jonhale.",
@@ -609,7 +1330,7 @@
     "observedAt": "2026-12-27T11:37:56Z"
   },
   {
-    "id": "2026-12-27-hamneidet-troms-no-humpback-09",
+    "id": "2026-12-27-hamneidet-troms-no-humpback-11",
     "name": "Humpback sighting (Hamneidet, Troms, NO)",
     "species": "Humpback",
     "info": "iNaturalist observation by jonhale.",
@@ -624,7 +1345,7 @@
     "observedAt": "2026-12-27T11:37:55Z"
   },
   {
-    "id": "2026-12-27-hamneidet-troms-no-humpback-10",
+    "id": "2026-12-27-hamneidet-troms-no-humpback-12",
     "name": "Humpback sighting (Hamneidet, Troms, NO)",
     "species": "Humpback",
     "info": "iNaturalist observation by jonhale.",
@@ -639,7 +1360,7 @@
     "observedAt": "2026-12-27T11:37:51Z"
   },
   {
-    "id": "2026-12-27-hamneidet-troms-no-humpback-11",
+    "id": "2026-12-27-hamneidet-troms-no-humpback-13",
     "name": "Humpback sighting (Hamneidet, Troms, NO)",
     "species": "Humpback",
     "info": "iNaturalist observation by jonhale.",
@@ -654,7 +1375,7 @@
     "observedAt": "2026-12-27T11:37:44Z"
   },
   {
-    "id": "2026-12-27-hamneidet-troms-no-humpback-12",
+    "id": "2026-12-27-hamneidet-troms-no-humpback-14",
     "name": "Humpback sighting (Hamneidet, Troms, NO)",
     "species": "Humpback",
     "info": "iNaturalist observation by jonhale.",
@@ -669,7 +1390,7 @@
     "observedAt": "2026-12-27T11:37:35Z"
   },
   {
-    "id": "2026-12-27-hamneidet-troms-no-humpback-13",
+    "id": "2026-12-27-hamneidet-troms-no-humpback-15",
     "name": "Humpback sighting (Hamneidet, Troms, NO)",
     "species": "Humpback",
     "info": "iNaturalist observation by jonhale.",
@@ -684,7 +1405,7 @@
     "observedAt": "2026-12-27T11:37:28Z"
   },
   {
-    "id": "2026-12-27-hamneidet-troms-no-humpback-14",
+    "id": "2026-12-27-hamneidet-troms-no-humpback-16",
     "name": "Humpback sighting (Hamneidet, Troms, NO)",
     "species": "Humpback",
     "info": "iNaturalist observation by jonhale.",
@@ -699,7 +1420,7 @@
     "observedAt": "2026-12-27T11:37:26Z"
   },
   {
-    "id": "2026-12-27-hamneidet-troms-no-humpback-15",
+    "id": "2026-12-27-hamneidet-troms-no-humpback-17",
     "name": "Humpback sighting (Hamneidet, Troms, NO)",
     "species": "Humpback",
     "info": "iNaturalist observation by jonhale.",
@@ -714,7 +1435,7 @@
     "observedAt": "2026-12-27T11:37:21Z"
   },
   {
-    "id": "2026-12-27-hamneidet-troms-no-humpback-16",
+    "id": "2026-12-27-hamneidet-troms-no-humpback-18",
     "name": "Humpback sighting (Hamneidet, Troms, NO)",
     "species": "Humpback",
     "info": "iNaturalist observation by jonhale.",
@@ -731,10 +1452,10 @@
     "headingCardinal": "WSW",
     "movedKm": 2.5,
     "speedKmh": 3.4,
-    "headingFromId": "2026-12-27-hamneidet-troms-no-humpback-17"
+    "headingFromId": "2026-12-27-hamneidet-troms-no-humpback-19"
   },
   {
-    "id": "2026-12-27-hamneidet-troms-no-humpback-17",
+    "id": "2026-12-27-hamneidet-troms-no-humpback-19",
     "name": "Humpback sighting (Hamneidet, Troms, NO)",
     "species": "Humpback",
     "info": "iNaturalist observation by jonhale.",
@@ -749,7 +1470,7 @@
     "observedAt": "2026-12-27T10:54:14Z"
   },
   {
-    "id": "2026-12-27-hamneidet-troms-no-humpback-18",
+    "id": "2026-12-27-hamneidet-troms-no-humpback-20",
     "name": "Humpback sighting (Hamneidet, Troms, NO)",
     "species": "Humpback",
     "info": "iNaturalist observation by jonhale.",
@@ -764,7 +1485,7 @@
     "observedAt": "2026-12-27T10:54:12Z"
   },
   {
-    "id": "2026-12-27-eyjafjordur-humpback-19",
+    "id": "2026-12-27-eyjafjordur-humpback-21",
     "name": "Humpback sighting (Eyjafjordur (offshore), Akureyri, Iceland)",
     "species": "Humpback",
     "info": "Parsed from akureyri_blog on 2026-12-27.",
@@ -795,6 +1516,82 @@
     "photoLicense": "cc0",
     "photoAttribution": "no rights reserved",
     "seasonalStatus": "Hawaii breeding season"
+  },
+  {
+    "id": "2026-12-26-ca-us-humpback-02",
+    "name": "Humpback sighting (CA, US)",
+    "species": "Humpback",
+    "info": "iNaturalist observation by dominick46770.",
+    "date": "2026-12-26",
+    "latitude": 34.0500195,
+    "longitude": -119.48893,
+    "area": "CA, US",
+    "source": "https://www.inaturalist.org/observations/422014623",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2026-12-26T20:20:05Z",
+    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/778251881/medium.jpg",
+    "photoLicense": "cc-by-nc",
+    "photoAttribution": "(c) Dominick Mcgrath, some rights reserved (CC BY-NC)",
+    "notable": true,
+    "headingDegrees": 137.9,
+    "headingCardinal": "SE",
+    "movedKm": 0.7,
+    "speedKmh": 7.8,
+    "headingFromId": "2026-12-26-ca-us-humpback-03"
+  },
+  {
+    "id": "2026-12-26-ca-us-humpback-03",
+    "name": "Humpback sighting (CA, US)",
+    "species": "Humpback",
+    "info": "iNaturalist observation by hope55249.",
+    "date": "2026-12-26",
+    "latitude": 34.0548055,
+    "longitude": -119.4941466667,
+    "area": "CA, US",
+    "source": "https://www.inaturalist.org/observations/422014509",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2026-12-26T20:14:35Z",
+    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/778251654/medium.jpg",
+    "photoLicense": "cc-by-nc",
+    "photoAttribution": "(c) Hope Hespenheide, some rights reserved (CC BY-NC)",
+    "notable": true
+  },
+  {
+    "id": "2026-12-26-altafjorden-alta-fi-humpback-04",
+    "name": "Humpback sighting (Altafjorden, Alta, Fi)",
+    "species": "Humpback",
+    "info": "GBIF record from GBIF. Observed 2026-12-26.",
+    "date": "2026-12-26",
+    "latitude": 70.045662,
+    "longitude": 23.135257,
+    "area": "Altafjorden, Alta, Fi",
+    "source": "https://www.gbif.org/occurrence/6963759303",
+    "behaviors": [
+      "reported"
+    ]
+  },
+  {
+    "id": "2026-12-26-metro-vancouver-bc-c-humpback-05",
+    "name": "Humpback sighting (Metro Vancouver, BC, Canada)",
+    "species": "Humpback",
+    "info": "iNaturalist observation by hazeldehaas.",
+    "date": "2026-12-26",
+    "latitude": 49.3371201346,
+    "longitude": -123.4430307046,
+    "area": "Metro Vancouver, BC, Canada",
+    "source": "https://www.inaturalist.org/observations/421954507",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2026-12-26T18:56:00Z",
+    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/778123453/medium.jpg",
+    "photoLicense": "cc-by-nc",
+    "photoAttribution": "(c) Hazel, some rights reserved (CC BY-NC)",
+    "notable": true
   },
   {
     "id": "2026-12-26-capital-regional-dis-orca-01",
@@ -836,7 +1633,7 @@
     "seasonalStatus": "Salish Sea (SRKW range)"
   },
   {
-    "id": "2026-12-26-hoone-rd-po-ip-hi-us-humpback-02",
+    "id": "2026-12-26-hoone-rd-po-ip-hi-us-humpback-06",
     "name": "Humpback sighting (Hoone Rd, Poʻipū, HI, US)",
     "species": "Humpback",
     "info": "iNaturalist observation by rosstodd.",
@@ -852,7 +1649,26 @@
     "seasonalStatus": "Hawaii breeding season"
   },
   {
-    "id": "2026-12-26-mx-humpback-03",
+    "id": "2026-12-26-caribbean-sea-sperm-01",
+    "name": "Sperm whale sighting (Caribbean Sea (offshore))",
+    "species": "Sperm whale",
+    "info": "iNaturalist observation by jenarricale.",
+    "date": "2026-12-26",
+    "latitude": 15.2899075947,
+    "longitude": -61.5571360665,
+    "area": "Caribbean Sea (offshore)",
+    "source": "https://www.inaturalist.org/observations/422318834",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2026-12-26T15:46:42Z",
+    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/778872870/medium.jpg",
+    "photoLicense": "cc-by-nc",
+    "photoAttribution": "(c) jenarricale, some rights reserved (CC BY-NC)",
+    "notable": true
+  },
+  {
+    "id": "2026-12-26-mx-humpback-07",
     "name": "Humpback sighting (MX)",
     "species": "Humpback",
     "info": "iNaturalist observation by nebrooks.",
@@ -1021,7 +1837,27 @@
     "seasonalStatus": "Hawaii breeding season"
   },
   {
-    "id": "2026-12-24-1st-avenue-st-helena-humpback-01",
+    "id": "2026-12-24-cowichan-valley-bc-c-humpback-01",
+    "name": "Humpback sighting (Cowichan Valley, BC, Canada)",
+    "species": "Humpback",
+    "info": "iNaturalist observation by guylmonty.",
+    "date": "2026-12-24",
+    "latitude": 49.0999192621,
+    "longitude": -123.6372344884,
+    "area": "Cowichan Valley, BC, Canada",
+    "source": "https://www.inaturalist.org/observations/421754105",
+    "behaviors": [
+      "reported",
+      "feeding"
+    ],
+    "observedAt": "2026-12-24T23:21:00Z",
+    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/777715776/medium.jpg",
+    "photoLicense": "cc-by-nc",
+    "photoAttribution": "(c) Guy L. Monty, some rights reserved (CC BY-NC)",
+    "notable": true
+  },
+  {
+    "id": "2026-12-24-1st-avenue-st-helena-humpback-02",
     "name": "Humpback sighting (1st Avenue, St Helena Bay, Western Cape, ZA)",
     "species": "Humpback",
     "info": "iNaturalist observation by elreza.",
@@ -1040,7 +1876,45 @@
     "notable": true
   },
   {
-    "id": "2026-12-24-eyjafjordur-humpback-02",
+    "id": "2026-12-24-california-us-humpback-03",
+    "name": "Humpback sighting (California, US)",
+    "species": "Humpback",
+    "info": "iNaturalist observation by zottophotography.",
+    "date": "2026-12-24",
+    "latitude": 33.4513909248,
+    "longitude": -117.72088233390001,
+    "area": "California, US",
+    "source": "https://www.inaturalist.org/observations/421711401",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2026-12-24T19:20:31Z",
+    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/777630349/medium.jpg",
+    "photoLicense": "cc-by-nc",
+    "photoAttribution": "(c) zottophotography, some rights reserved (CC BY-NC)",
+    "notable": true
+  },
+  {
+    "id": "2026-12-24-brazil-atlantic-coas-humpback-04",
+    "name": "Humpback sighting (Brazil Atlantic Coast (offshore))",
+    "species": "Humpback",
+    "info": "iNaturalist observation by joaolucasfalcao.",
+    "date": "2026-12-24",
+    "latitude": -14.936667104,
+    "longitude": -35.1999102636,
+    "area": "Brazil Atlantic Coast (offshore)",
+    "source": "https://www.inaturalist.org/observations/421822043",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2026-12-24T18:54:16Z",
+    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/777860786/medium.jpg",
+    "photoLicense": "cc-by-nc",
+    "photoAttribution": "(c) joaolucasfalcao, some rights reserved (CC BY-NC)",
+    "notable": true
+  },
+  {
+    "id": "2026-12-24-eyjafjordur-humpback-05",
     "name": "Humpback sighting (Eyjafjordur (offshore), Akureyri, Iceland)",
     "species": "Humpback",
     "info": "Parsed from akureyri_blog on 2026-12-24.",
@@ -1068,6 +1942,30 @@
     ],
     "observedAt": "2026-12-24T02:26:56Z",
     "seasonalStatus": "Hawaii breeding season"
+  },
+  {
+    "id": "2026-12-23-ca-us-gray-01",
+    "name": "Gray Whale sighting (CA, US)",
+    "species": "Gray Whale",
+    "info": "iNaturalist observation by scurryingcreature16.",
+    "date": "2026-12-23",
+    "latitude": 36.8540159644,
+    "longitude": -121.9677016785,
+    "area": "CA, US",
+    "source": "https://www.inaturalist.org/observations/421554224",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2026-12-24T00:48:49Z",
+    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/777311384/medium.jpg",
+    "photoLicense": "cc-by-nc",
+    "photoAttribution": "(c) scurryingcreature16, some rights reserved (CC BY-NC)",
+    "seasonalStatus": "California migration corridor",
+    "headingDegrees": 164.8,
+    "headingCardinal": "SSE",
+    "movedKm": 1.0,
+    "speedKmh": 0.2,
+    "headingFromId": "2026-12-23-ca-us-gray-02"
   },
   {
     "id": "2026-12-23-mx-humpback-02",
@@ -1129,67 +2027,26 @@
     "notable": true
   },
   {
-    "id": "2026-12-23-elephant-island-orca-01",
-    "name": "Orca sighting (Elephant Island)",
-    "species": "Orca",
-    "info": "GBIF record from GBIF. Observed 2026-12-23.",
+    "id": "2026-12-23-ca-us-gray-02",
+    "name": "Gray Whale sighting (CA, US)",
+    "species": "Gray Whale",
+    "info": "iNaturalist observation by scurryingcreature16.",
     "date": "2026-12-23",
-    "latitude": -60.991819,
-    "longitude": -54.564119,
-    "area": "Elephant Island",
-    "source": "https://www.gbif.org/occurrence/6965765526",
+    "latitude": 36.8626984934,
+    "longitude": -121.9706428355,
+    "area": "CA, US",
+    "source": "https://www.inaturalist.org/observations/421554133",
     "behaviors": [
       "reported"
     ],
-    "notable": true
+    "observedAt": "2026-12-23T18:57:43Z",
+    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/777311163/medium.jpg",
+    "photoLicense": "cc-by-nc",
+    "photoAttribution": "(c) scurryingcreature16, some rights reserved (CC BY-NC)",
+    "seasonalStatus": "California migration corridor"
   },
   {
-    "id": "2026-12-23-elephant-island-orca-02",
-    "name": "Orca sighting (Elephant Island)",
-    "species": "Orca",
-    "info": "GBIF record from GBIF. Observed 2026-12-23.",
-    "date": "2026-12-23",
-    "latitude": -61.000141,
-    "longitude": -54.589989,
-    "area": "Elephant Island",
-    "source": "https://www.gbif.org/occurrence/6966132406",
-    "behaviors": [
-      "reported"
-    ],
-    "notable": true
-  },
-  {
-    "id": "2026-12-23-elephant-island-orca-03",
-    "name": "Orca sighting (Elephant Island)",
-    "species": "Orca",
-    "info": "GBIF record from GBIF. Observed 2026-12-23.",
-    "date": "2026-12-23",
-    "latitude": -61.002804,
-    "longitude": -54.598183,
-    "area": "Elephant Island",
-    "source": "https://www.gbif.org/occurrence/6966408479",
-    "behaviors": [
-      "reported"
-    ],
-    "notable": true
-  },
-  {
-    "id": "2026-12-23-elephant-island-orca-04",
-    "name": "Orca sighting (Elephant Island)",
-    "species": "Orca",
-    "info": "GBIF record from GBIF. Observed 2026-12-23.",
-    "date": "2026-12-23",
-    "latitude": -61.002281,
-    "longitude": -54.596609,
-    "area": "Elephant Island",
-    "source": "https://www.gbif.org/occurrence/6966853412",
-    "behaviors": [
-      "reported"
-    ],
-    "notable": true
-  },
-  {
-    "id": "2026-12-23-9582-nuvsv-g-norway-orca-05",
+    "id": "2026-12-23-9582-nuvsv-g-norway-orca-01",
     "name": "Orca sighting (9582 Nuvsvåg, Norway)",
     "species": "Orca",
     "info": "iNaturalist observation by yellokit.",
@@ -1259,22 +2116,6 @@
     "seasonalStatus": "Mexican Pacific breeding season"
   },
   {
-    "id": "2026-12-22-waikoloa-beach-resor-humpback-04",
-    "name": "Humpback sighting (Waikoloa Beach Resort, HI, USA)",
-    "species": "Humpback",
-    "info": "iNaturalist observation by konshau.",
-    "date": "2026-12-22",
-    "latitude": 19.9218466667,
-    "longitude": -155.8988233333,
-    "area": "Waikoloa Beach Resort, HI, USA",
-    "source": "https://www.inaturalist.org/observations/421682614",
-    "behaviors": [
-      "reported"
-    ],
-    "observedAt": "2026-12-23T00:11:39Z",
-    "seasonalStatus": "Hawaii breeding season"
-  },
-  {
     "id": "2026-12-22-putauaki-3192-new-ze-orca-01",
     "name": "Orca sighting (Putauaki 3192, New Zealand)",
     "species": "Orca",
@@ -1294,7 +2135,50 @@
     "notable": true
   },
   {
-    "id": "2026-12-22-united-states-humpback-05",
+    "id": "2026-12-22-macquarie-island-au--orca-02",
+    "name": "Orca sighting (Macquarie Island, AU-TS, AU)",
+    "species": "Orca",
+    "info": "iNaturalist observation by stellafish.",
+    "date": "2026-12-22",
+    "latitude": -54.6272804383,
+    "longitude": 158.8071391485,
+    "area": "Macquarie Island, AU-TS, AU",
+    "source": "https://www.inaturalist.org/observations/421863349",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2026-12-22T21:59:00Z",
+    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/777943337/medium.jpg",
+    "photoLicense": "cc-by",
+    "photoAttribution": "(c) Stella Fish, some rights reserved (CC BY)",
+    "notable": true,
+    "headingDegrees": 181.3,
+    "headingCardinal": "S",
+    "movedKm": 0.7,
+    "speedKmh": 6.9,
+    "headingFromId": "2026-12-22-macquarie-island-aus-orca-03"
+  },
+  {
+    "id": "2026-12-22-macquarie-island-aus-orca-03",
+    "name": "Orca sighting (Macquarie Island, Australia)",
+    "species": "Orca",
+    "info": "iNaturalist observation by stellafish.",
+    "date": "2026-12-22",
+    "latitude": -54.6210719336,
+    "longitude": 158.8073905371,
+    "area": "Macquarie Island, Australia",
+    "source": "https://www.inaturalist.org/observations/421863347",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2026-12-22T21:53:00Z",
+    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/777943339/medium.jpg",
+    "photoLicense": "cc-by",
+    "photoAttribution": "(c) Stella Fish, some rights reserved (CC BY)",
+    "notable": true
+  },
+  {
+    "id": "2026-12-22-united-states-humpback-04",
     "name": "Humpback sighting (United States)",
     "species": "Humpback",
     "info": "iNaturalist observation by kylejones.",
@@ -1310,6 +2194,59 @@
     "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/777013235/medium.jpg",
     "photoLicense": "cc-by-nc",
     "photoAttribution": "(c) Kyle Jones, some rights reserved (CC BY-NC)"
+  },
+  {
+    "id": "2026-12-22-marin-county-ca-usa-humpback-05",
+    "name": "Humpback sighting (Marin County, CA, USA)",
+    "species": "Humpback",
+    "info": "iNaturalist observation by benjaminblonder.",
+    "date": "2026-12-22",
+    "latitude": 38.1184673019,
+    "longitude": -122.97792339739999,
+    "area": "Marin County, CA, USA",
+    "source": "https://www.inaturalist.org/observations/421405557",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2026-12-22T19:11:00Z",
+    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/777001868/medium.jpg",
+    "photoLicense": "cc-by-nc",
+    "photoAttribution": "(c) Benjamin Wong Blonder, some rights reserved (CC BY-NC)",
+    "notable": true
+  },
+  {
+    "id": "2026-12-22-north-carolina-us-north-atlantic-right-whale-01",
+    "name": "North Atlantic Right Whale sighting (North Carolina, US)",
+    "species": "North Atlantic Right Whale",
+    "info": "iNaturalist observation by ashkat66. Approximate location. Critically endangered: US law requires staying at least 500 yards away.",
+    "date": "2026-12-22",
+    "latitude": 35.0036413922,
+    "longitude": -75.8194741444,
+    "area": "North Carolina, US",
+    "source": "https://www.inaturalist.org/observations/421382867",
+    "behaviors": [
+      "reported"
+    ],
+    "seasonalStatus": "Southeast US calving season"
+  },
+  {
+    "id": "2026-12-22-north-carolina-us-north-atlantic-right-whale-02",
+    "name": "North Atlantic Right Whale sighting (North Carolina, US)",
+    "species": "North Atlantic Right Whale",
+    "info": "iNaturalist observation by mjanson. Approximate location. Critically endangered: US law requires staying at least 500 yards away.",
+    "date": "2026-12-22",
+    "latitude": 35.0657811633,
+    "longitude": -75.9343093583,
+    "area": "North Carolina, US",
+    "source": "https://www.inaturalist.org/observations/421351730",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2026-12-22T17:48:39Z",
+    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/776891361/medium.jpg",
+    "photoLicense": "cc-by-nc",
+    "photoAttribution": "(c) mjanson, some rights reserved (CC BY-NC)",
+    "seasonalStatus": "Southeast US calving season"
   },
   {
     "id": "2026-12-22-nayarit-mx-humpback-06",
@@ -1347,7 +2284,7 @@
     "seasonalStatus": "Mexican Pacific breeding season"
   },
   {
-    "id": "2026-12-22-altafjorden-kviby-fi-orca-02",
+    "id": "2026-12-22-altafjorden-kviby-fi-orca-04",
     "name": "Orca sighting (Altafjorden, Kviby, Finnmark, NO)",
     "species": "Orca",
     "info": "iNaturalist observation by violet_evergarden.",
@@ -1365,10 +2302,10 @@
     "headingCardinal": "NNE",
     "movedKm": 1.4,
     "speedKmh": 6.2,
-    "headingFromId": "2026-12-22-altafjorden-talvik-f-orca-03"
+    "headingFromId": "2026-12-22-altafjorden-talvik-f-orca-05"
   },
   {
-    "id": "2026-12-22-altafjorden-talvik-f-orca-03",
+    "id": "2026-12-22-altafjorden-talvik-f-orca-05",
     "name": "Orca sighting (Altafjorden, Talvik, Finnmark, NO)",
     "species": "Orca",
     "info": "iNaturalist observation by violet_evergarden.",
@@ -1386,10 +2323,10 @@
     "headingCardinal": "WNW",
     "movedKm": 2.2,
     "speedKmh": 1.3,
-    "headingFromId": "2026-12-22-altafjorden-kviby-fi-orca-04"
+    "headingFromId": "2026-12-22-altafjorden-kviby-fi-orca-06"
   },
   {
-    "id": "2026-12-22-altafjorden-kviby-fi-orca-04",
+    "id": "2026-12-22-altafjorden-kviby-fi-orca-06",
     "name": "Orca sighting (Altafjorden, Kviby, Finnmark, NO)",
     "species": "Orca",
     "info": "iNaturalist observation by violet_evergarden.",
@@ -1405,23 +2342,23 @@
     "notable": true
   },
   {
-    "id": "2026-12-21-north-pacific-ocean--humpback-01",
-    "name": "Humpback sighting (North Pacific Ocean, MX)",
+    "id": "2026-12-21-la-jolla-cove-humpback-01",
+    "name": "Humpback sighting (La Jolla Cove)",
     "species": "Humpback",
-    "info": "iNaturalist observation by steinm.",
+    "info": "iNaturalist observation by jonnysperling.",
     "date": "2026-12-21",
-    "latitude": 22.860655,
-    "longitude": -109.92942,
-    "area": "North Pacific Ocean, MX",
-    "source": "https://www.inaturalist.org/observations/421497288",
+    "latitude": 32.8675263936,
+    "longitude": -117.2779597825,
+    "area": "La Jolla Cove",
+    "source": "https://www.inaturalist.org/observations/421596721",
     "behaviors": [
       "reported"
     ],
-    "observedAt": "2026-12-21T20:38:47Z",
-    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/777192450/medium.jpg",
+    "observedAt": "2026-12-21T20:45:00Z",
+    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/777394304/medium.jpg",
     "photoLicense": "cc-by-nc",
-    "photoAttribution": "(c) Michael Stein, some rights reserved (CC BY-NC)",
-    "seasonalStatus": "Mexican Pacific breeding season"
+    "photoAttribution": "(c) Jonny Sperling, some rights reserved (CC BY-NC)",
+    "notable": true
   },
   {
     "id": "2026-12-20-canterbury-region-ne-humpback-01",
@@ -1440,67 +2377,15 @@
     "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/776466364/medium.jpg",
     "photoLicense": "cc-by",
     "photoAttribution": "(c) Michael Berardozzi, some rights reserved (CC BY)",
-    "notable": true
+    "notable": true,
+    "headingDegrees": 193.1,
+    "headingCardinal": "SSW",
+    "movedKm": 3.3,
+    "speedKmh": 0.8,
+    "headingFromId": "2026-12-20-canterbury-region-ne-humpback-02"
   },
   {
-    "id": "2026-12-20-la-paz-b-c-s-mx-humpback-02",
-    "name": "Humpback sighting (La Paz, B.C.S., MX)",
-    "species": "Humpback",
-    "info": "iNaturalist observation by emilydahlen.",
-    "date": "2026-12-20",
-    "latitude": 23.421741255,
-    "longitude": -110.2415315742,
-    "area": "La Paz, B.C.S., MX",
-    "source": "https://www.inaturalist.org/observations/421700087",
-    "behaviors": [
-      "reported"
-    ],
-    "observedAt": "2026-12-20T23:27:38Z",
-    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/777606614/medium.jpg",
-    "photoLicense": "cc-by-nc",
-    "photoAttribution": "(c) Emily Dahlen, some rights reserved (CC BY-NC)",
-    "notable": true
-  },
-  {
-    "id": "2026-12-20-la-paz-b-c-s-mx-humpback-03",
-    "name": "Humpback sighting (La Paz, B.C.S., MX)",
-    "species": "Humpback",
-    "info": "iNaturalist observation by emilydahlen.",
-    "date": "2026-12-20",
-    "latitude": 23.4215244315,
-    "longitude": -110.2414291398,
-    "area": "La Paz, B.C.S., MX",
-    "source": "https://www.inaturalist.org/observations/421700136",
-    "behaviors": [
-      "reported"
-    ],
-    "observedAt": "2026-12-20T23:14:31Z",
-    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/777606710/medium.jpg",
-    "photoLicense": "cc-by-nc",
-    "photoAttribution": "(c) Emily Dahlen, some rights reserved (CC BY-NC)",
-    "notable": true
-  },
-  {
-    "id": "2026-12-20-los-cabos-mx-bs-mx-humpback-04",
-    "name": "Humpback sighting (Los Cabos, MX-BS, MX)",
-    "species": "Humpback",
-    "info": "iNaturalist observation by dingoqueen.",
-    "date": "2026-12-20",
-    "latitude": 22.8590459868,
-    "longitude": -109.9836393423,
-    "area": "Los Cabos, MX-BS, MX",
-    "source": "https://www.inaturalist.org/observations/421399418",
-    "behaviors": [
-      "reported"
-    ],
-    "observedAt": "2026-12-20T23:10:00Z",
-    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/776989733/medium.jpg",
-    "photoLicense": "cc-by-nc",
-    "photoAttribution": "(c) dingoqueen, some rights reserved (CC BY-NC)",
-    "seasonalStatus": "Mexican Pacific breeding season"
-  },
-  {
-    "id": "2026-12-20-canterbury-region-ne-humpback-05",
+    "id": "2026-12-20-canterbury-region-ne-humpback-02",
     "name": "Humpback sighting (Canterbury Region, New Zealand)",
     "species": "Humpback",
     "info": "iNaturalist observation by jmaughn.",
@@ -1519,26 +2404,225 @@
     "notable": true
   },
   {
-    "id": "2026-12-20-mx-humpback-06",
-    "name": "Humpback sighting (MX)",
+    "id": "2026-12-20-sunshine-coast-bc-ca-humpback-03",
+    "name": "Humpback sighting (Sunshine Coast, BC, CA)",
     "species": "Humpback",
-    "info": "iNaturalist observation by whitneybrook.",
+    "info": "iNaturalist observation by morgandubois.",
     "date": "2026-12-20",
-    "latitude": 24.2850789807,
-    "longitude": -110.3474467566,
-    "area": "MX",
-    "source": "https://www.inaturalist.org/observations/421117560",
+    "latitude": 49.4375029506,
+    "longitude": -123.2993647019,
+    "area": "Sunshine Coast, BC, CA",
+    "source": "https://www.inaturalist.org/observations/421104646",
     "behaviors": [
       "reported"
     ],
-    "observedAt": "2026-12-20T17:04:49Z",
-    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/776400701/medium.jpg",
-    "photoLicense": "cc-by",
-    "photoAttribution": "(c) Whitney Brook Matson, some rights reserved (CC BY)",
+    "observedAt": "2026-12-20T19:46:20Z",
+    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/776372913/medium.jpg",
+    "photoLicense": "cc-by-nc",
+    "photoAttribution": "(c) Morgan Dubois, some rights reserved (CC BY-NC)",
     "notable": true
   },
   {
-    "id": "2026-12-20-eyjafjordur-humpback-07",
+    "id": "2026-12-20-orange-county-ca-usa-humpback-04",
+    "name": "Humpback sighting (Orange County, CA, USA)",
+    "species": "Humpback",
+    "info": "iNaturalist observation by wilsonyau62.",
+    "date": "2026-12-20",
+    "latitude": 33.4055315,
+    "longitude": -117.6926722,
+    "area": "Orange County, CA, USA",
+    "source": "https://www.inaturalist.org/observations/421128011",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2026-12-20T19:18:00Z",
+    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/776421242/medium.jpg",
+    "photoLicense": "cc-by-nc",
+    "photoAttribution": "(c) Wilson Yau, some rights reserved (CC BY-NC)",
+    "notable": true,
+    "headingDegrees": 141.7,
+    "headingCardinal": "SE",
+    "movedKm": 0.5,
+    "speedKmh": 4.7,
+    "headingFromId": "2026-12-20-orange-county-ca-usa-humpback-05"
+  },
+  {
+    "id": "2026-12-20-orange-county-ca-usa-humpback-05",
+    "name": "Humpback sighting (Orange County, CA, USA)",
+    "species": "Humpback",
+    "info": "iNaturalist observation by wilsonyau62.",
+    "date": "2026-12-20",
+    "latitude": 33.40888248,
+    "longitude": -117.69584318,
+    "area": "Orange County, CA, USA",
+    "source": "https://www.inaturalist.org/observations/421128010",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2026-12-20T19:12:00Z",
+    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/776421230/medium.jpg",
+    "photoLicense": "cc-by-nc",
+    "photoAttribution": "(c) Wilson Yau, some rights reserved (CC BY-NC)",
+    "notable": true,
+    "headingDegrees": 133.7,
+    "headingCardinal": "SE",
+    "movedKm": 0.6,
+    "speedKmh": 5.5,
+    "headingFromId": "2026-12-20-orange-county-ca-usa-humpback-06"
+  },
+  {
+    "id": "2026-12-20-orange-county-ca-usa-humpback-06",
+    "name": "Humpback sighting (Orange County, CA, USA)",
+    "species": "Humpback",
+    "info": "iNaturalist observation by wilsonyau62.",
+    "date": "2026-12-20",
+    "latitude": 33.41232824,
+    "longitude": -117.700164895,
+    "area": "Orange County, CA, USA",
+    "source": "https://www.inaturalist.org/observations/421128007",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2026-12-20T19:06:00Z",
+    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/776421203/medium.jpg",
+    "photoLicense": "cc-by-nc",
+    "photoAttribution": "(c) Wilson Yau, some rights reserved (CC BY-NC)",
+    "notable": true,
+    "headingDegrees": 134.5,
+    "headingCardinal": "SE",
+    "movedKm": 0.7,
+    "speedKmh": 4.6,
+    "headingFromId": "2026-12-20-orange-county-ca-usa-humpback-13"
+  },
+  {
+    "id": "2026-12-20-south-georgia-st-and-humpback-07",
+    "name": "Humpback sighting (South Georgia - St. Andrews Bay)",
+    "species": "Humpback",
+    "info": "GBIF record from GBIF. Observed 2026-12-20.",
+    "date": "2026-12-20",
+    "latitude": -54.440675,
+    "longitude": -36.081193,
+    "area": "South Georgia - St. Andrews Bay",
+    "source": "https://www.gbif.org/occurrence/6958049446",
+    "behaviors": [
+      "reported"
+    ],
+    "notable": true
+  },
+  {
+    "id": "2026-12-20-south-georgia-st-and-humpback-08",
+    "name": "Humpback sighting (South Georgia - St. Andrews Bay)",
+    "species": "Humpback",
+    "info": "GBIF record from GBIF. Observed 2026-12-20.",
+    "date": "2026-12-20",
+    "latitude": -54.438255,
+    "longitude": -36.107585,
+    "area": "South Georgia - St. Andrews Bay",
+    "source": "https://www.gbif.org/occurrence/6958165482",
+    "behaviors": [
+      "reported"
+    ],
+    "notable": true
+  },
+  {
+    "id": "2026-12-20-south-georgia-st-and-humpback-09",
+    "name": "Humpback sighting (South Georgia - St. Andrews Bay)",
+    "species": "Humpback",
+    "info": "GBIF record from GBIF. Observed 2026-12-20.",
+    "date": "2026-12-20",
+    "latitude": -54.43827,
+    "longitude": -36.105512,
+    "area": "South Georgia - St. Andrews Bay",
+    "source": "https://www.gbif.org/occurrence/6958250323",
+    "behaviors": [
+      "reported"
+    ],
+    "notable": true
+  },
+  {
+    "id": "2026-12-20-south-georgia-st-and-humpback-10",
+    "name": "Humpback sighting (South Georgia - St. Andrews Bay)",
+    "species": "Humpback",
+    "info": "GBIF record from GBIF. Observed 2026-12-20.",
+    "date": "2026-12-20",
+    "latitude": -54.435963,
+    "longitude": -36.124604,
+    "area": "South Georgia - St. Andrews Bay",
+    "source": "https://www.gbif.org/occurrence/6958262429",
+    "behaviors": [
+      "reported"
+    ],
+    "notable": true
+  },
+  {
+    "id": "2026-12-20-south-georgia-st-and-humpback-11",
+    "name": "Humpback sighting (South Georgia - St. Andrews Bay)",
+    "species": "Humpback",
+    "info": "GBIF record from GBIF. Observed 2026-12-20.",
+    "date": "2026-12-20",
+    "latitude": -54.438675,
+    "longitude": -36.100441,
+    "area": "South Georgia - St. Andrews Bay",
+    "source": "https://www.gbif.org/occurrence/6958966316",
+    "behaviors": [
+      "reported"
+    ],
+    "notable": true
+  },
+  {
+    "id": "2026-12-20-langnesholmskj-ret-a-humpback-12",
+    "name": "Humpback sighting (Langnesholmskjæret, Alta, Fi)",
+    "species": "Humpback",
+    "info": "GBIF record from GBIF. Observed 2026-12-20.",
+    "date": "2026-12-20",
+    "latitude": 70.146099,
+    "longitude": 23.033002,
+    "area": "Langnesholmskjæret, Alta, Fi",
+    "source": "https://www.gbif.org/occurrence/6963725515",
+    "behaviors": [
+      "reported"
+    ]
+  },
+  {
+    "id": "2026-12-20-orange-county-ca-usa-humpback-13",
+    "name": "Humpback sighting (Orange County, CA, USA)",
+    "species": "Humpback",
+    "info": "iNaturalist observation by wilsonyau62.",
+    "date": "2026-12-20",
+    "latitude": 33.4166491967,
+    "longitude": -117.7054243167,
+    "area": "Orange County, CA, USA",
+    "source": "https://www.inaturalist.org/observations/421128006",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2026-12-20T18:57:00Z",
+    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/776421150/medium.jpg",
+    "photoLicense": "cc-by-nc",
+    "photoAttribution": "(c) Wilson Yau, some rights reserved (CC BY-NC)",
+    "notable": true
+  },
+  {
+    "id": "2026-12-20-sunshine-coast-ca-bc-humpback-14",
+    "name": "Humpback sighting (Sunshine Coast, CA-BC, CA)",
+    "species": "Humpback",
+    "info": "iNaturalist observation by derekinthemud.",
+    "date": "2026-12-20",
+    "latitude": 49.7589147853,
+    "longitude": -124.1669561668,
+    "area": "Sunshine Coast, CA-BC, CA",
+    "source": "https://www.inaturalist.org/observations/422554166",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2026-12-20T18:47:47Z",
+    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/779349366/medium.jpg",
+    "photoLicense": "cc-by-nc",
+    "photoAttribution": "(c) Derek Moore, some rights reserved (CC BY-NC)",
+    "notable": true
+  },
+  {
+    "id": "2026-12-20-eyjafjordur-humpback-15",
     "name": "Humpback sighting (Eyjafjordur (offshore), Akureyri, Iceland)",
     "species": "Humpback",
     "info": "Parsed from akureyri_blog on 2026-12-20.",
@@ -1706,42 +2790,32 @@
     "seasonalStatus": "Salish Sea (SRKW range)"
   },
   {
-    "id": "2026-12-19-north-pacific-ocean--humpback-01",
-    "name": "Humpback sighting (North Pacific Ocean, MX)",
+    "id": "2026-12-19-fornes-alta-fi-humpback-01",
+    "name": "Humpback sighting (Fornes, Alta, Fi)",
     "species": "Humpback",
-    "info": "iNaturalist observation by steinm.",
+    "info": "GBIF record from GBIF. Observed 2026-12-19.",
     "date": "2026-12-19",
-    "latitude": 22.8747083333,
-    "longitude": -109.8870466667,
-    "area": "North Pacific Ocean, MX",
-    "source": "https://www.inaturalist.org/observations/420949235",
+    "latitude": 70.058115,
+    "longitude": 23.00148,
+    "area": "Fornes, Alta, Fi",
+    "source": "https://www.gbif.org/occurrence/6963647521",
     "behaviors": [
       "reported"
-    ],
-    "observedAt": "2026-12-19T20:32:48Z",
-    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/776050942/medium.jpg",
-    "photoLicense": "cc-by-nc",
-    "photoAttribution": "(c) Michael Stein, some rights reserved (CC BY-NC)",
-    "seasonalStatus": "Mexican Pacific breeding season"
+    ]
   },
   {
-    "id": "2026-12-19-wejulia-beach-cabo-s-humpback-02",
-    "name": "Humpback sighting (Wejulia Beach, Cabo San Lucas, B.C.S., MX)",
+    "id": "2026-12-19-altafjorden-alta-fi-humpback-02",
+    "name": "Humpback sighting (Altafjorden, Alta, Fi)",
     "species": "Humpback",
-    "info": "iNaturalist observation by tightontanago.",
+    "info": "GBIF record from GBIF. Observed 2026-12-19.",
     "date": "2026-12-19",
-    "latitude": 22.8543383333,
-    "longitude": -109.9088366667,
-    "area": "Wejulia Beach, Cabo San Lucas, B.C.S., MX",
-    "source": "https://www.inaturalist.org/observations/420925305",
+    "latitude": 70.045662,
+    "longitude": 23.135257,
+    "area": "Altafjorden, Alta, Fi",
+    "source": "https://www.gbif.org/occurrence/6963770410",
     "behaviors": [
       "reported"
-    ],
-    "observedAt": "2026-12-19T20:27:15Z",
-    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/776005370/medium.jpg",
-    "photoLicense": "cc-by-nc",
-    "photoAttribution": "(c) tightontanago, some rights reserved (CC BY-NC)",
-    "seasonalStatus": "Mexican Pacific breeding season"
+    ]
   },
   {
     "id": "2026-12-19-washington-us-orca-06",
@@ -1810,6 +2884,25 @@
     "seasonalStatus": "Salish Sea (SRKW range)"
   },
   {
+    "id": "2026-12-19-south-america-pacifi-sperm-01",
+    "name": "Sperm whale sighting (South America Pacific (offshore))",
+    "species": "Sperm whale",
+    "info": "iNaturalist observation by juanmauriciocontreras.",
+    "date": "2026-12-19",
+    "latitude": -23.5832768394,
+    "longitude": -70.999002889,
+    "area": "South America Pacific (offshore)",
+    "source": "https://www.inaturalist.org/observations/420958453",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2026-12-19T16:11:00Z",
+    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/776069661/medium.jpg",
+    "photoLicense": "cc0",
+    "photoAttribution": "no rights reserved",
+    "notable": true
+  },
+  {
     "id": "2026-12-19-dassen-island-south--humpback-03",
     "name": "Humpback sighting (Dassen Island, South Africa)",
     "species": "Humpback",
@@ -1843,7 +2936,97 @@
     ]
   },
   {
-    "id": "2026-12-18-eyjafjordur-humpback-01",
+    "id": "2026-12-18-south-georgia-group-humpback-01",
+    "name": "Humpback sighting (South Georgia group)",
+    "species": "Humpback",
+    "info": "GBIF record from GBIF. Observed 2026-12-18.",
+    "date": "2026-12-18",
+    "latitude": -54.117365,
+    "longitude": -36.615291,
+    "area": "South Georgia group",
+    "source": "https://www.gbif.org/occurrence/6958187304",
+    "behaviors": [
+      "reported"
+    ],
+    "notable": true
+  },
+  {
+    "id": "2026-12-18-south-georgia-group-humpback-02",
+    "name": "Humpback sighting (South Georgia group)",
+    "species": "Humpback",
+    "info": "GBIF record from GBIF. Observed 2026-12-18.",
+    "date": "2026-12-18",
+    "latitude": -54.105803,
+    "longitude": -36.637296,
+    "area": "South Georgia group",
+    "source": "https://www.gbif.org/occurrence/6958424452",
+    "behaviors": [
+      "reported"
+    ],
+    "notable": true
+  },
+  {
+    "id": "2026-12-18-south-georgia-group-humpback-03",
+    "name": "Humpback sighting (South Georgia group)",
+    "species": "Humpback",
+    "info": "GBIF record from GBIF. Observed 2026-12-18.",
+    "date": "2026-12-18",
+    "latitude": -54.105654,
+    "longitude": -36.637927,
+    "area": "South Georgia group",
+    "source": "https://www.gbif.org/occurrence/6958809365",
+    "behaviors": [
+      "reported"
+    ],
+    "notable": true
+  },
+  {
+    "id": "2026-12-18-south-georgia-group-humpback-04",
+    "name": "Humpback sighting (South Georgia group)",
+    "species": "Humpback",
+    "info": "GBIF record from GBIF. Observed 2026-12-18.",
+    "date": "2026-12-18",
+    "latitude": -54.100249,
+    "longitude": -36.656231,
+    "area": "South Georgia group",
+    "source": "https://www.gbif.org/occurrence/6959087422",
+    "behaviors": [
+      "reported"
+    ],
+    "notable": true
+  },
+  {
+    "id": "2026-12-18-south-georgia-group-humpback-05",
+    "name": "Humpback sighting (South Georgia group)",
+    "species": "Humpback",
+    "info": "GBIF record from GBIF. Observed 2026-12-18.",
+    "date": "2026-12-18",
+    "latitude": -54.104316,
+    "longitude": -36.643791,
+    "area": "South Georgia group",
+    "source": "https://www.gbif.org/occurrence/6959096364",
+    "behaviors": [
+      "reported"
+    ],
+    "notable": true
+  },
+  {
+    "id": "2026-12-18-south-georgia-group-humpback-06",
+    "name": "Humpback sighting (South Georgia group)",
+    "species": "Humpback",
+    "info": "GBIF record from GBIF. Observed 2026-12-18.",
+    "date": "2026-12-18",
+    "latitude": -54.103893,
+    "longitude": -36.645535,
+    "area": "South Georgia group",
+    "source": "https://www.gbif.org/occurrence/6965837425",
+    "behaviors": [
+      "reported"
+    ],
+    "notable": true
+  },
+  {
+    "id": "2026-12-18-eyjafjordur-humpback-07",
     "name": "Humpback sighting (Eyjafjordur (offshore), Akureyri, Iceland)",
     "species": "Humpback",
     "info": "Parsed from akureyri_blog on 2026-12-18.",
@@ -2033,6 +3216,25 @@
     "seasonalStatus": "California migration corridor"
   },
   {
+    "id": "2026-12-17-monterey-bay-moss-la-gray-02",
+    "name": "Gray Whale sighting (Monterey Bay, Moss Landing, CA, US)",
+    "species": "Gray Whale",
+    "info": "iNaturalist observation by pachyrhinosaurus.",
+    "date": "2026-12-17",
+    "latitude": 36.8057177716,
+    "longitude": -121.8094436744,
+    "area": "Monterey Bay, Moss Landing, CA, US",
+    "source": "https://www.inaturalist.org/observations/420645618",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2026-12-17T17:09:14Z",
+    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/775434061/medium.jpg",
+    "photoLicense": "cc-by-nc",
+    "photoAttribution": "(c) Aaron Runkle, some rights reserved (CC BY-NC)",
+    "seasonalStatus": "California migration corridor"
+  },
+  {
     "id": "2026-12-17-eyjafjordur-humpback-01",
     "name": "Humpback sighting (Eyjafjordur (offshore), Akureyri, Iceland)",
     "species": "Humpback",
@@ -2086,7 +3288,67 @@
     "notable": true
   },
   {
-    "id": "2026-12-16-eyjafjordur-humpback-01",
+    "id": "2026-12-16-south-georgia-and-th-humpback-01",
+    "name": "Humpback sighting (South Georgia and the South Sandwich Islands)",
+    "species": "Humpback",
+    "info": "GBIF record from GBIF. Observed 2026-12-16.",
+    "date": "2026-12-16",
+    "latitude": -53.204657,
+    "longitude": -42.344869,
+    "area": "South Georgia and the South Sandwich Islands",
+    "source": "https://www.gbif.org/occurrence/6958590342",
+    "behaviors": [
+      "reported"
+    ],
+    "notable": true
+  },
+  {
+    "id": "2026-12-16-south-georgia-and-th-humpback-02",
+    "name": "Humpback sighting (South Georgia and the South Sandwich Islands)",
+    "species": "Humpback",
+    "info": "GBIF record from GBIF. Observed 2026-12-16.",
+    "date": "2026-12-16",
+    "latitude": -53.203711,
+    "longitude": -42.350539,
+    "area": "South Georgia and the South Sandwich Islands",
+    "source": "https://www.gbif.org/occurrence/6958768413",
+    "behaviors": [
+      "reported"
+    ],
+    "notable": true
+  },
+  {
+    "id": "2026-12-16-south-georgia-shag-r-humpback-03",
+    "name": "Humpback sighting (South Georgia - Shag Rocks)",
+    "species": "Humpback",
+    "info": "GBIF record from GBIF. Observed 2026-12-16.",
+    "date": "2026-12-16",
+    "latitude": -53.192972,
+    "longitude": -42.429753,
+    "area": "South Georgia - Shag Rocks",
+    "source": "https://www.gbif.org/occurrence/6958800444",
+    "behaviors": [
+      "reported"
+    ],
+    "notable": true
+  },
+  {
+    "id": "2026-12-16-south-georgia-and-th-humpback-04",
+    "name": "Humpback sighting (South Georgia and the South Sandwich Islands)",
+    "species": "Humpback",
+    "info": "GBIF record from GBIF. Observed 2026-12-16.",
+    "date": "2026-12-16",
+    "latitude": -53.214799,
+    "longitude": -42.28297,
+    "area": "South Georgia and the South Sandwich Islands",
+    "source": "https://www.gbif.org/occurrence/6959070323",
+    "behaviors": [
+      "reported"
+    ],
+    "notable": true
+  },
+  {
+    "id": "2026-12-16-eyjafjordur-humpback-05",
     "name": "Humpback sighting (Eyjafjordur (offshore), Akureyri, Iceland)",
     "species": "Humpback",
     "info": "Parsed from akureyri_blog on 2026-12-16.",
@@ -2119,7 +3381,25 @@
     "seasonalStatus": "Salish Sea (SRKW range)"
   },
   {
-    "id": "2026-12-15-eyjafjordur-humpback-01",
+    "id": "2026-12-15-provincetown-humpback-01",
+    "name": "Humpback sighting (Provincetown)",
+    "species": "Humpback",
+    "info": "iNaturalist observation by e0r1.",
+    "date": "2026-12-15",
+    "latitude": 42.0795626831,
+    "longitude": -70.23387146,
+    "area": "Provincetown",
+    "source": "https://www.inaturalist.org/observations/420338898",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2026-12-15T16:30:35Z",
+    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/774828423/medium.jpg",
+    "photoLicense": "cc-by-nc",
+    "photoAttribution": "(c) Liz, some rights reserved (CC BY-NC)"
+  },
+  {
+    "id": "2026-12-15-eyjafjordur-humpback-02",
     "name": "Humpback sighting (Eyjafjordur (offshore), Akureyri, Iceland)",
     "species": "Humpback",
     "info": "Parsed from akureyri_blog on 2026-12-15.",
@@ -2133,20 +3413,38 @@
     ]
   },
   {
-    "id": "2026-12-14-mexico-humpback-01",
-    "name": "Humpback sighting (Mexico)",
-    "species": "Humpback",
-    "info": "iNaturalist observation by italobalbozecca.",
+    "id": "2026-12-14-vancouver-island-orca-01",
+    "name": "Orca sighting (Vancouver Island (iNaturalist — Bigg's))",
+    "species": "Orca",
+    "info": "iNaturalist observation by fishyfishie.",
     "date": "2026-12-14",
-    "latitude": 22.8503868424,
-    "longitude": -109.9012764171,
-    "area": "Mexico",
-    "source": "https://www.inaturalist.org/observations/420517809",
+    "latitude": 49.1421538568,
+    "longitude": -123.3462109901,
+    "area": "Vancouver Island (iNaturalist — Bigg's)",
+    "source": "https://www.inaturalist.org/observations/420284450",
     "behaviors": [
       "reported"
     ],
-    "observedAt": "2026-12-14T15:27:14Z",
-    "seasonalStatus": "Mexican Pacific breeding season"
+    "observedAt": "2026-12-15T00:49:54Z",
+    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/774719340/medium.jpg",
+    "photoLicense": "cc-by-nc",
+    "photoAttribution": "(c) fishyfishie, some rights reserved (CC BY-NC)",
+    "seasonalStatus": "Salish Sea (SRKW range)"
+  },
+  {
+    "id": "2026-12-14-black-river-sperm-01",
+    "name": "Sperm whale sighting (Black River)",
+    "species": "Sperm whale",
+    "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-14.",
+    "date": "2026-12-14",
+    "latitude": -20.299123,
+    "longitude": 57.304306,
+    "area": "Black River",
+    "source": "https://www.gbif.org/occurrence/6953731067",
+    "behaviors": [
+      "reported"
+    ],
+    "notable": true
   },
   {
     "id": "2026-12-13-saanich-bc-ca-gray-01",
@@ -2187,7 +3485,112 @@
     "seasonalStatus": "Patagonian orca"
   },
   {
-    "id": "2026-12-13-eyjafjordur-humpback-01",
+    "id": "2026-12-13-chubut-orca-02",
+    "name": "Orca sighting (Chubut)",
+    "species": "Orca",
+    "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-13.",
+    "date": "2026-12-13",
+    "latitude": -42.2724,
+    "longitude": -63.61154,
+    "area": "Chubut",
+    "source": "https://www.gbif.org/occurrence/6952230178",
+    "behaviors": [
+      "reported"
+    ],
+    "seasonalStatus": "Patagonian orca"
+  },
+  {
+    "id": "2026-12-13-southland-humpback-01",
+    "name": "Humpback sighting (Southland)",
+    "species": "Humpback",
+    "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-13.",
+    "date": "2026-12-13",
+    "latitude": -46.274937,
+    "longitude": 167.709455,
+    "area": "Southland",
+    "source": "https://www.gbif.org/occurrence/6953937664",
+    "behaviors": [
+      "reported"
+    ],
+    "notable": true
+  },
+  {
+    "id": "2026-12-13-global-sperm-01",
+    "name": "Sperm whale sighting (Global (GBIF))",
+    "species": "Sperm whale",
+    "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-13.",
+    "date": "2026-12-13",
+    "latitude": -42.731565,
+    "longitude": 173.723881,
+    "area": "Global (GBIF)",
+    "source": "https://www.gbif.org/occurrence/6954072335",
+    "behaviors": [
+      "reported"
+    ],
+    "notable": true
+  },
+  {
+    "id": "2026-12-13-kaikoura-new-zealand-sperm-02",
+    "name": "Sperm whale sighting (Kaikoura, New Zealand)",
+    "species": "Sperm whale",
+    "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-13.",
+    "date": "2026-12-13",
+    "latitude": -42.731565,
+    "longitude": 173.723881,
+    "area": "Kaikoura, New Zealand",
+    "source": "https://www.gbif.org/occurrence/6954072335",
+    "behaviors": [
+      "reported"
+    ],
+    "notable": true
+  },
+  {
+    "id": "2026-12-13-british-columbia-gray-02",
+    "name": "Gray Whale sighting (British Columbia)",
+    "species": "Gray Whale",
+    "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-13.",
+    "date": "2026-12-13",
+    "latitude": 48.493233000000004,
+    "longitude": -123.289184,
+    "area": "British Columbia",
+    "source": "https://www.gbif.org/occurrence/6953848369",
+    "behaviors": [
+      "reported"
+    ],
+    "seasonalStatus": "California migration corridor"
+  },
+  {
+    "id": "2026-12-13-global-blue-01",
+    "name": "Blue Whale sighting (Global (GBIF))",
+    "species": "Blue Whale",
+    "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-13.",
+    "date": "2026-12-13",
+    "latitude": -38.679636,
+    "longitude": 141.434557,
+    "area": "Global (GBIF)",
+    "source": "https://www.gbif.org/occurrence/6952503736",
+    "behaviors": [
+      "reported"
+    ],
+    "notable": true
+  },
+  {
+    "id": "2026-12-13-australia-blue-02",
+    "name": "Blue Whale sighting (Australia)",
+    "species": "Blue Whale",
+    "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-13.",
+    "date": "2026-12-13",
+    "latitude": -38.679636,
+    "longitude": 141.434557,
+    "area": "Australia",
+    "source": "https://www.gbif.org/occurrence/6952503736",
+    "behaviors": [
+      "reported"
+    ],
+    "notable": true
+  },
+  {
+    "id": "2026-12-13-eyjafjordur-humpback-02",
     "name": "Humpback sighting (Eyjafjordur (offshore), Akureyri, Iceland)",
     "species": "Humpback",
     "info": "Parsed from akureyri_blog on 2026-12-13.",
@@ -2242,22 +3645,35 @@
     "seasonalStatus": "Salish Sea (SRKW range)"
   },
   {
-    "id": "2026-12-12-atlantic-ocean-argen-orca-02",
-    "name": "Orca sighting (Atlantic Ocean - Argentina EEZ)",
-    "species": "Orca",
+    "id": "2026-12-12-talvik-alta-fi-humpback-02",
+    "name": "Humpback sighting (Talvik, Alta, Fi)",
+    "species": "Humpback",
     "info": "GBIF record from GBIF. Observed 2026-12-12.",
     "date": "2026-12-12",
-    "latitude": -53.600422,
-    "longitude": -63.607921,
-    "area": "Atlantic Ocean - Argentina EEZ",
-    "source": "https://www.gbif.org/occurrence/6948428313",
+    "latitude": 70.039671,
+    "longitude": 22.983927,
+    "area": "Talvik, Alta, Fi",
+    "source": "https://www.gbif.org/occurrence/6963642352",
     "behaviors": [
       "reported"
-    ],
-    "notable": true
+    ]
   },
   {
-    "id": "2026-12-12-eyjafjordur-humpback-02",
+    "id": "2026-12-12-altafjorden-alta-fi-humpback-03",
+    "name": "Humpback sighting (Altafjorden, Alta, Fi)",
+    "species": "Humpback",
+    "info": "GBIF record from GBIF. Observed 2026-12-12.",
+    "date": "2026-12-12",
+    "latitude": 70.045662,
+    "longitude": 23.135257,
+    "area": "Altafjorden, Alta, Fi",
+    "source": "https://www.gbif.org/occurrence/6963696523",
+    "behaviors": [
+      "reported"
+    ]
+  },
+  {
+    "id": "2026-12-12-eyjafjordur-humpback-04",
     "name": "Humpback sighting (Eyjafjordur (offshore), Akureyri, Iceland)",
     "species": "Humpback",
     "info": "Parsed from akureyri_blog on 2026-12-12.",
@@ -2290,7 +3706,45 @@
     "seasonalStatus": "Salish Sea (SRKW range)"
   },
   {
-    "id": "2026-12-11-freeland-wa-us-gray-01",
+    "id": "2026-12-11-fairfield-victoria-b-humpback-01",
+    "name": "Humpback sighting (Fairfield, Victoria, BC, Canada)",
+    "species": "Humpback",
+    "info": "iNaturalist observation by faolan_c.",
+    "date": "2026-12-11",
+    "latitude": 48.4075106007,
+    "longitude": -123.3598786763,
+    "area": "Fairfield, Victoria, BC, Canada",
+    "source": "https://www.inaturalist.org/observations/419789893",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2026-12-11T22:58:00Z",
+    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/773703041/medium.jpg",
+    "photoLicense": "cc-by-nc",
+    "photoAttribution": "(c) faolan_c, some rights reserved (CC BY-NC)",
+    "notable": true
+  },
+  {
+    "id": "2026-12-11-santa-cruz-ca-us-gray-01",
+    "name": "Gray Whale sighting (Santa Cruz, CA, US)",
+    "species": "Gray Whale",
+    "info": "iNaturalist observation by fexcad.",
+    "date": "2026-12-11",
+    "latitude": 36.9487197735,
+    "longitude": -122.0267480459,
+    "area": "Santa Cruz, CA, US",
+    "source": "https://www.inaturalist.org/observations/419759646",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2026-12-11T21:52:39Z",
+    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/773642481/medium.jpg",
+    "photoLicense": "cc-by-nc",
+    "photoAttribution": "(c) fexcad, some rights reserved (CC BY-NC)",
+    "seasonalStatus": "California migration corridor"
+  },
+  {
+    "id": "2026-12-11-freeland-wa-us-gray-02",
     "name": "Gray Whale sighting (Freeland, WA, US)",
     "species": "Gray Whale",
     "info": "iNaturalist observation by shaunacausey.",
@@ -2309,37 +3763,250 @@
     "seasonalStatus": "California migration corridor"
   },
   {
-    "id": "2026-12-10-oregon-orca-01",
-    "name": "Orca sighting (Oregon)",
-    "species": "Orca",
-    "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-10.",
-    "date": "2026-12-10",
-    "latitude": 44.470724000000004,
-    "longitude": -124.092052,
-    "area": "Oregon",
-    "source": "https://www.gbif.org/occurrence/6953011862",
+    "id": "2026-12-11-british-columbia-humpback-02",
+    "name": "Humpback sighting (British Columbia)",
+    "species": "Humpback",
+    "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-11.",
+    "date": "2026-12-11",
+    "latitude": 48.407511,
+    "longitude": -123.359879,
+    "area": "British Columbia",
+    "source": "https://www.gbif.org/occurrence/6953181874",
     "behaviors": [
       "reported"
     ],
     "notable": true
   },
   {
-    "id": "2026-12-09-antarctica-southern--orca-01",
+    "id": "2026-12-11-british-columbia-orca-02",
+    "name": "Orca sighting (British Columbia)",
+    "species": "Orca",
+    "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-11.",
+    "date": "2026-12-11",
+    "latitude": 50.068669,
+    "longitude": -125.247623,
+    "area": "British Columbia",
+    "source": "https://www.gbif.org/occurrence/6952618397",
+    "behaviors": [
+      "reported"
+    ],
+    "seasonalStatus": "Salish Sea (SRKW range)"
+  },
+  {
+    "id": "2026-12-11-antarctica-southern--orca-03",
     "name": "Orca sighting (Antarctica / Southern Ocean (GBIF))",
+    "species": "Orca",
+    "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-11.",
+    "date": "2026-12-11",
+    "latitude": -61.118648,
+    "longitude": -54.564907,
+    "area": "Antarctica / Southern Ocean (GBIF)",
+    "source": "https://www.gbif.org/occurrence/6952069285",
+    "behaviors": [
+      "reported"
+    ],
+    "notable": true
+  },
+  {
+    "id": "2026-12-11-antarctica-southern--orca-04",
+    "name": "Orca sighting (Antarctica / Southern Ocean (GBIF))",
+    "species": "Orca",
+    "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-11.",
+    "date": "2026-12-11",
+    "latitude": -61.054394,
+    "longitude": -54.749455,
+    "area": "Antarctica / Southern Ocean (GBIF)",
+    "source": "https://www.gbif.org/occurrence/6952226012",
+    "behaviors": [
+      "reported"
+    ],
+    "notable": true
+  },
+  {
+    "id": "2026-12-11-antarctica-southern--orca-05",
+    "name": "Orca sighting (Antarctica / Southern Ocean (GBIF))",
+    "species": "Orca",
+    "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-11.",
+    "date": "2026-12-11",
+    "latitude": -61.066477,
+    "longitude": -54.758101,
+    "area": "Antarctica / Southern Ocean (GBIF)",
+    "source": "https://www.gbif.org/occurrence/6952460374",
+    "behaviors": [
+      "reported"
+    ],
+    "notable": true
+  },
+  {
+    "id": "2026-12-11-antarctica-southern--orca-06",
+    "name": "Orca sighting (Antarctica / Southern Ocean (GBIF))",
+    "species": "Orca",
+    "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-11.",
+    "date": "2026-12-11",
+    "latitude": -61.061416,
+    "longitude": -54.708959,
+    "area": "Antarctica / Southern Ocean (GBIF)",
+    "source": "https://www.gbif.org/occurrence/6953444592",
+    "behaviors": [
+      "reported"
+    ],
+    "notable": true
+  },
+  {
+    "id": "2026-12-11-antarctica-southern--orca-07",
+    "name": "Orca sighting (Antarctica / Southern Ocean (GBIF))",
+    "species": "Orca",
+    "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-11.",
+    "date": "2026-12-11",
+    "latitude": -61.049347,
+    "longitude": -54.764043,
+    "area": "Antarctica / Southern Ocean (GBIF)",
+    "source": "https://www.gbif.org/occurrence/6953605738",
+    "behaviors": [
+      "reported"
+    ],
+    "notable": true
+  },
+  {
+    "id": "2026-12-11-antarctica-southern--orca-08",
+    "name": "Orca sighting (Antarctica / Southern Ocean (GBIF))",
+    "species": "Orca",
+    "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-11.",
+    "date": "2026-12-11",
+    "latitude": -61.057249,
+    "longitude": -54.762246,
+    "area": "Antarctica / Southern Ocean (GBIF)",
+    "source": "https://www.gbif.org/occurrence/6953860883",
+    "behaviors": [
+      "reported"
+    ],
+    "notable": true
+  },
+  {
+    "id": "2026-12-11-washington-gray-03",
+    "name": "Gray Whale sighting (Washington)",
+    "species": "Gray Whale",
+    "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-11.",
+    "date": "2026-12-11",
+    "latitude": 47.992703,
+    "longitude": -122.547081,
+    "area": "Washington",
+    "source": "https://www.gbif.org/occurrence/6952231654",
+    "behaviors": [
+      "reported"
+    ],
+    "seasonalStatus": "California migration corridor"
+  },
+  {
+    "id": "2026-12-10-north-coast-bc-canad-humpback-01",
+    "name": "Humpback sighting (North Coast, BC, Canada)",
+    "species": "Humpback",
+    "info": "iNaturalist observation by crismn.",
+    "date": "2026-12-10",
+    "latitude": 54.3302667007,
+    "longitude": -130.321565643,
+    "area": "North Coast, BC, Canada",
+    "source": "https://www.inaturalist.org/observations/419625090",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2026-12-10T21:25:33Z",
+    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/773368421/medium.jpg",
+    "photoLicense": "cc-by-nc",
+    "photoAttribution": "(c) crismn, some rights reserved (CC BY-NC)",
+    "notable": true
+  },
+  {
+    "id": "2026-12-10-pacific-ocean-humpback-02",
+    "name": "Humpback sighting (Pacific Ocean (GBIF))",
+    "species": "Humpback",
+    "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-10.",
+    "date": "2026-12-10",
+    "latitude": 20.6744,
+    "longitude": -105.4461,
+    "area": "Pacific Ocean (GBIF)",
+    "source": "https://www.gbif.org/occurrence/6952186302",
+    "behaviors": [
+      "reported"
+    ],
+    "seasonalStatus": "Mexican Pacific breeding season"
+  },
+  {
+    "id": "2026-12-09-troms-humpback-01",
+    "name": "Humpback sighting (Troms)",
+    "species": "Humpback",
+    "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-09.",
+    "date": "2026-12-09",
+    "latitude": 70.017449,
+    "longitude": 21.103212,
+    "area": "Troms",
+    "source": "https://www.gbif.org/occurrence/6953240135",
+    "behaviors": [
+      "reported"
+    ]
+  },
+  {
+    "id": "2026-12-09-troms-orca-01",
+    "name": "Orca sighting (Troms)",
     "species": "Orca",
     "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-09.",
     "date": "2026-12-09",
-    "latitude": -58.111071,
-    "longitude": -63.747288,
-    "area": "Antarctica / Southern Ocean (GBIF)",
-    "source": "https://www.gbif.org/occurrence/6953344302",
+    "latitude": 70.008498,
+    "longitude": 21.071695,
+    "area": "Troms",
+    "source": "https://www.gbif.org/occurrence/6951944719",
     "behaviors": [
       "reported"
     ],
     "notable": true
   },
   {
-    "id": "2026-12-09-skjerv-y-troms-no-orca-02",
+    "id": "2026-12-09-bay-of-plenty-orca-02",
+    "name": "Orca sighting (Bay of Plenty)",
+    "species": "Orca",
+    "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-09.",
+    "date": "2026-12-09",
+    "latitude": -37.628137,
+    "longitude": 176.209887,
+    "area": "Bay of Plenty",
+    "source": "https://www.gbif.org/occurrence/6951965793",
+    "behaviors": [
+      "reported"
+    ],
+    "notable": true
+  },
+  {
+    "id": "2026-12-09-global-sperm-01",
+    "name": "Sperm whale sighting (Global (GBIF))",
+    "species": "Sperm whale",
+    "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-09.",
+    "date": "2026-12-09",
+    "latitude": -34.781868,
+    "longitude": 119.705974,
+    "area": "Global (GBIF)",
+    "source": "https://www.gbif.org/occurrence/6953807815",
+    "behaviors": [
+      "reported"
+    ],
+    "notable": true
+  },
+  {
+    "id": "2026-12-09-australia-sperm-02",
+    "name": "Sperm whale sighting (Australia)",
+    "species": "Sperm whale",
+    "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-09.",
+    "date": "2026-12-09",
+    "latitude": -34.781868,
+    "longitude": 119.705974,
+    "area": "Australia",
+    "source": "https://www.gbif.org/occurrence/6953807815",
+    "behaviors": [
+      "reported"
+    ],
+    "notable": true
+  },
+  {
+    "id": "2026-12-09-skjerv-y-troms-no-orca-03",
     "name": "Orca sighting (Skjervøy, Troms, NO)",
     "species": "Orca",
     "info": "iNaturalist observation by olliesea123.",
@@ -2356,6 +4023,25 @@
     "photoLicense": "cc-by-nc",
     "photoAttribution": "(c) olliesea123, some rights reserved (CC BY-NC)",
     "notable": true
+  },
+  {
+    "id": "2026-12-08-palos-verdes-estates-gray-01",
+    "name": "Gray Whale sighting (Palos Verdes Estates, CA, US)",
+    "species": "Gray Whale",
+    "info": "iNaturalist observation by jpwilliams.",
+    "date": "2026-12-08",
+    "latitude": 33.7659910426,
+    "longitude": -118.4308491987,
+    "area": "Palos Verdes Estates, CA, US",
+    "source": "https://www.inaturalist.org/observations/419428421",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2026-12-09T02:10:43Z",
+    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/772966301/medium.jpg",
+    "photoLicense": "cc-by-nc",
+    "photoAttribution": "(c) Jonathan Williams, some rights reserved (CC BY-NC)",
+    "seasonalStatus": "California migration corridor"
   },
   {
     "id": "2026-12-08-west-vancouver-bc-ca-orca-01",
@@ -2520,6 +4206,83 @@
     "notable": true
   },
   {
+    "id": "2026-12-08-south-georgia-southe-humpback-02",
+    "name": "Humpback sighting (South Georgia / Southern Ocean (GBIF))",
+    "species": "Humpback",
+    "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-08.",
+    "date": "2026-12-08",
+    "latitude": -54.626397,
+    "longitude": -35.920453,
+    "area": "South Georgia / Southern Ocean (GBIF)",
+    "source": "https://www.gbif.org/occurrence/6953761380",
+    "behaviors": [
+      "reported"
+    ],
+    "notable": true
+  },
+  {
+    "id": "2026-12-08-south-atlantic-ocean-humpback-03",
+    "name": "Humpback sighting (South Atlantic Ocean (GBIF))",
+    "species": "Humpback",
+    "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-08.",
+    "date": "2026-12-08",
+    "latitude": -54.626397,
+    "longitude": -35.920453,
+    "area": "South Atlantic Ocean (GBIF)",
+    "source": "https://www.gbif.org/occurrence/6953761380",
+    "behaviors": [
+      "reported"
+    ],
+    "notable": true
+  },
+  {
+    "id": "2026-12-08-australia-orca-08",
+    "name": "Orca sighting (Australia)",
+    "species": "Orca",
+    "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-08.",
+    "date": "2026-12-08",
+    "latitude": -34.778598,
+    "longitude": 119.597397,
+    "area": "Australia",
+    "source": "https://www.gbif.org/occurrence/6953911332",
+    "behaviors": [
+      "reported",
+      "vocalizing"
+    ],
+    "seasonalStatus": "Bremer Canyon, Australia"
+  },
+  {
+    "id": "2026-12-08-california-gray-02",
+    "name": "Gray Whale sighting (California)",
+    "species": "Gray Whale",
+    "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-08.",
+    "date": "2026-12-08",
+    "latitude": 33.765991,
+    "longitude": -118.430849,
+    "area": "California",
+    "source": "https://www.gbif.org/occurrence/6951897385",
+    "behaviors": [
+      "reported"
+    ],
+    "seasonalStatus": "California migration corridor"
+  },
+  {
+    "id": "2026-12-08-mexico-pacific-gulf-sperm-01",
+    "name": "Sperm whale sighting (Mexico Pacific & Gulf (offshore))",
+    "species": "Sperm whale",
+    "info": "iNaturalist observation by ricky1212.",
+    "date": "2026-12-08",
+    "latitude": 17.5565473934,
+    "longitude": -87.6636284698,
+    "area": "Mexico Pacific & Gulf (offshore)",
+    "source": "https://www.inaturalist.org/observations/419926590",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2026-12-08T17:47:59Z",
+    "notable": true
+  },
+  {
     "id": "2026-12-07-bremer-canyon-wa-orca-01",
     "name": "Orca sighting (Bremer Canyon, WA (offshore))",
     "species": "Orca",
@@ -2576,7 +4339,105 @@
     "seasonalStatus": "Salish Sea (SRKW range)"
   },
   {
-    "id": "2026-12-07-thames-coromandel-di-humpback-01",
+    "id": "2026-12-07-waikato-humpback-01",
+    "name": "Humpback sighting (Waikato)",
+    "species": "Humpback",
+    "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-07.",
+    "date": "2026-12-07",
+    "latitude": -36.659319,
+    "longitude": 175.847686,
+    "area": "Waikato",
+    "source": "https://www.gbif.org/occurrence/6952878420",
+    "behaviors": [
+      "reported"
+    ],
+    "notable": true
+  },
+  {
+    "id": "2026-12-07-pacific-ocean-humpback-02",
+    "name": "Humpback sighting (Pacific Ocean (GBIF))",
+    "species": "Humpback",
+    "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-07.",
+    "date": "2026-12-07",
+    "latitude": 32.5804,
+    "longitude": -117.2703,
+    "area": "Pacific Ocean (GBIF)",
+    "source": "https://www.gbif.org/occurrence/6952471375",
+    "behaviors": [
+      "reported"
+    ],
+    "notable": true
+  },
+  {
+    "id": "2026-12-07-washington-orca-04",
+    "name": "Orca sighting (Washington)",
+    "species": "Orca",
+    "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-07.",
+    "date": "2026-12-07",
+    "latitude": 47.303933,
+    "longitude": -122.497113,
+    "area": "Washington",
+    "source": "https://www.gbif.org/occurrence/6952948068",
+    "behaviors": [
+      "reported"
+    ],
+    "seasonalStatus": "Salish Sea (SRKW range)"
+  },
+  {
+    "id": "2026-12-07-victoria-sperm-01",
+    "name": "Sperm whale sighting (Victoria)",
+    "species": "Sperm whale",
+    "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-07.",
+    "date": "2026-12-07",
+    "latitude": -38.351317,
+    "longitude": 142.064954,
+    "area": "Victoria",
+    "source": "https://www.gbif.org/occurrence/6952240687",
+    "behaviors": [
+      "reported"
+    ],
+    "notable": true
+  },
+  {
+    "id": "2026-12-07-australia-orca-05",
+    "name": "Orca sighting (Australia)",
+    "species": "Orca",
+    "info": "iNaturalist observation by genevieveearly.",
+    "date": "2026-12-07",
+    "latitude": -54.4827847403,
+    "longitude": 158.9406797896,
+    "area": "Australia",
+    "source": "https://www.inaturalist.org/observations/419940435",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2026-12-07T18:52:00Z",
+    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/774012195/medium.jpg",
+    "photoLicense": "cc-by",
+    "photoAttribution": "(c) Genevieve Early, some rights reserved (CC BY)",
+    "notable": true
+  },
+  {
+    "id": "2026-12-07-united-states-north-atlantic-right-whale-01",
+    "name": "North Atlantic Right Whale sighting (United States)",
+    "species": "North Atlantic Right Whale",
+    "info": "iNaturalist observation by carlym. Approximate location. Critically endangered: US law requires staying at least 500 yards away.",
+    "date": "2026-12-07",
+    "latitude": 35.9434876239,
+    "longitude": -75.5792852646,
+    "area": "United States",
+    "source": "https://www.inaturalist.org/observations/419191165",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2026-12-07T13:12:00Z",
+    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/772476683/medium.jpg",
+    "photoLicense": "cc-by-nc",
+    "photoAttribution": "(c) carlym, some rights reserved (CC BY-NC)",
+    "seasonalStatus": "Southeast US calving season"
+  },
+  {
+    "id": "2026-12-07-thames-coromandel-di-humpback-03",
     "name": "Humpback sighting (Thames-Coromandel District, Waikato Region, New Zealand)",
     "species": "Humpback",
     "info": "iNaturalist observation by shaun-lee.",
@@ -2595,22 +4456,124 @@
     "notable": true
   },
   {
-    "id": "2026-12-06-la-paz-baja-californ-humpback-01",
-    "name": "Humpback sighting (La Paz, Baja California Sur, México)",
-    "species": "Humpback",
-    "info": "iNaturalist observation by edgarbecerril.",
+    "id": "2026-12-06-australia-sperm-01",
+    "name": "Sperm whale sighting (Australia)",
+    "species": "Sperm whale",
+    "info": "iNaturalist observation by grubsg.",
     "date": "2026-12-06",
-    "latitude": 23.4420151519,
-    "longitude": -110.255226135,
-    "area": "La Paz, Baja California Sur, México",
-    "source": "https://www.inaturalist.org/observations/419138017",
+    "latitude": -38.351316906,
+    "longitude": 142.0649536327,
+    "area": "Australia",
+    "source": "https://www.inaturalist.org/observations/419032402",
     "behaviors": [
       "reported"
     ],
-    "observedAt": "2026-12-06T22:44:07Z",
-    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/772368021/medium.jpg",
+    "observedAt": "2026-12-07T00:44:36Z",
+    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/772144068/medium.jpg",
     "photoLicense": "cc-by-nc",
-    "photoAttribution": "(c) Edgar Eduardo Becerril-García, some rights reserved (CC BY-NC)",
+    "photoAttribution": "(c) izzy, some rights reserved (CC BY-NC)",
+    "notable": true
+  },
+  {
+    "id": "2026-12-06-capital-regional-dis-humpback-01",
+    "name": "Humpback sighting (Capital Regional District, BC, Canada)",
+    "species": "Humpback",
+    "info": "iNaturalist observation by steveansell.",
+    "date": "2026-12-06",
+    "latitude": 48.7562632591,
+    "longitude": -123.3447014155,
+    "area": "Capital Regional District, BC, Canada",
+    "source": "https://www.inaturalist.org/observations/419063107",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2026-12-06T23:25:00Z",
+    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/772210991/medium.jpg",
+    "photoLicense": "cc-by-nc",
+    "photoAttribution": "(c) Steve Ansell, some rights reserved (CC BY-NC)",
+    "notable": true
+  },
+  {
+    "id": "2026-12-06-south-america-pacifi-sperm-02",
+    "name": "Sperm whale sighting (South America Pacific (offshore))",
+    "species": "Sperm whale",
+    "info": "iNaturalist observation by claudioveliz.",
+    "date": "2026-12-06",
+    "latitude": -33.1262757005,
+    "longitude": -74.5732902512,
+    "area": "South America Pacific (offshore)",
+    "source": "https://www.inaturalist.org/observations/419294401",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2026-12-06T19:42:00Z",
+    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/772692048/medium.jpg",
+    "photoLicense": "cc-by-nc",
+    "photoAttribution": "(c) claudioveliz, some rights reserved (CC BY-NC)",
+    "notable": true
+  },
+  {
+    "id": "2026-12-06-south-america-pacifi-sperm-03",
+    "name": "Sperm whale sighting (South America Pacific (offshore))",
+    "species": "Sperm whale",
+    "info": "iNaturalist observation by claudioveliz.",
+    "date": "2026-12-06",
+    "latitude": -33.1322209053,
+    "longitude": -74.3858700006,
+    "area": "South America Pacific (offshore)",
+    "source": "https://www.inaturalist.org/observations/419294266",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2026-12-06T19:40:00Z",
+    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/772691692/medium.jpg",
+    "photoLicense": "cc-by-nc",
+    "photoAttribution": "(c) claudioveliz, some rights reserved (CC BY-NC)",
+    "notable": true
+  },
+  {
+    "id": "2026-12-06-global-sperm-04",
+    "name": "Sperm whale sighting (Global (GBIF))",
+    "species": "Sperm whale",
+    "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-06.",
+    "date": "2026-12-06",
+    "latitude": -33.132221,
+    "longitude": -74.38587,
+    "area": "Global (GBIF)",
+    "source": "https://www.gbif.org/occurrence/6952972943",
+    "behaviors": [
+      "reported"
+    ],
+    "notable": true
+  },
+  {
+    "id": "2026-12-06-global-sperm-05",
+    "name": "Sperm whale sighting (Global (GBIF))",
+    "species": "Sperm whale",
+    "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-06.",
+    "date": "2026-12-06",
+    "latitude": -33.126276,
+    "longitude": -74.57329,
+    "area": "Global (GBIF)",
+    "source": "https://www.gbif.org/occurrence/6953599320",
+    "behaviors": [
+      "reported"
+    ],
+    "notable": true
+  },
+  {
+    "id": "2026-12-06-global-blue-01",
+    "name": "Blue Whale sighting (Global (GBIF))",
+    "species": "Blue Whale",
+    "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-06.",
+    "date": "2026-12-06",
+    "latitude": -32.892957,
+    "longitude": -74.390002,
+    "area": "Global (GBIF)",
+    "source": "https://www.gbif.org/occurrence/6953258689",
+    "behaviors": [
+      "reported"
+    ],
     "notable": true
   },
   {
@@ -2644,187 +4607,407 @@
     "notable": true
   },
   {
-    "id": "2026-12-06-oregon-orca-01",
-    "name": "Orca sighting (Oregon)",
+    "id": "2026-12-06-monterey-bay-humpback-04",
+    "name": "Humpback sighting (Monterey Bay (CA))",
+    "species": "Humpback",
+    "info": "GBIF record from GBIF. Observed 2026-12-06.",
+    "date": "2026-12-06",
+    "latitude": 36.676085,
+    "longitude": -121.952126,
+    "area": "Monterey Bay (CA)",
+    "source": "https://www.gbif.org/occurrence/6939962425",
+    "behaviors": [
+      "reported"
+    ],
+    "notable": true
+  },
+  {
+    "id": "2026-12-06-california-humpback-05",
+    "name": "Humpback sighting (California)",
+    "species": "Humpback",
+    "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-06.",
+    "date": "2026-12-06",
+    "latitude": 33.861246,
+    "longitude": -118.406578,
+    "area": "California",
+    "source": "https://www.gbif.org/occurrence/6951860522",
+    "behaviors": [
+      "reported"
+    ],
+    "notable": true
+  },
+  {
+    "id": "2026-12-06-pacific-ocean-humpback-06",
+    "name": "Humpback sighting (Pacific Ocean (GBIF))",
+    "species": "Humpback",
+    "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-06.",
+    "date": "2026-12-06",
+    "latitude": 33.54015,
+    "longitude": -118.507903,
+    "area": "Pacific Ocean (GBIF)",
+    "source": "https://www.gbif.org/occurrence/6952243651",
+    "behaviors": [
+      "reported"
+    ],
+    "notable": true
+  },
+  {
+    "id": "2026-12-06-baja-california-sur-humpback-07",
+    "name": "Humpback sighting (Baja California Sur)",
+    "species": "Humpback",
+    "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-06.",
+    "date": "2026-12-06",
+    "latitude": 23.442015,
+    "longitude": -110.255226,
+    "area": "Baja California Sur",
+    "source": "https://www.gbif.org/occurrence/6953043346",
+    "behaviors": [
+      "reported"
+    ],
+    "notable": true
+  },
+  {
+    "id": "2026-12-06-antarctica-southern--orca-01",
+    "name": "Orca sighting (Antarctica / Southern Ocean (GBIF))",
     "species": "Orca",
     "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-06.",
     "date": "2026-12-06",
-    "latitude": 44.507778,
-    "longitude": -124.089956,
-    "area": "Oregon",
-    "source": "https://www.gbif.org/occurrence/6951973434",
+    "latitude": -63.696,
+    "longitude": -56.959,
+    "area": "Antarctica / Southern Ocean (GBIF)",
+    "source": "https://www.gbif.org/occurrence/6951868586",
     "behaviors": [
       "reported"
     ],
     "notable": true
   },
   {
-    "id": "2026-12-05-oregon-orca-01",
-    "name": "Orca sighting (Oregon)",
+    "id": "2026-12-06-antarctica-southern--orca-02",
+    "name": "Orca sighting (Antarctica / Southern Ocean (GBIF))",
+    "species": "Orca",
+    "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-06.",
+    "date": "2026-12-06",
+    "latitude": -63.696,
+    "longitude": -56.959,
+    "area": "Antarctica / Southern Ocean (GBIF)",
+    "source": "https://www.gbif.org/occurrence/6951919578",
+    "behaviors": [
+      "reported"
+    ],
+    "notable": true
+  },
+  {
+    "id": "2026-12-06-antarctica-southern--orca-03",
+    "name": "Orca sighting (Antarctica / Southern Ocean (GBIF))",
+    "species": "Orca",
+    "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-06.",
+    "date": "2026-12-06",
+    "latitude": -63.696,
+    "longitude": -56.959,
+    "area": "Antarctica / Southern Ocean (GBIF)",
+    "source": "https://www.gbif.org/occurrence/6952481125",
+    "behaviors": [
+      "reported"
+    ],
+    "notable": true
+  },
+  {
+    "id": "2026-12-06-antarctica-southern--orca-04",
+    "name": "Orca sighting (Antarctica / Southern Ocean (GBIF))",
+    "species": "Orca",
+    "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-06.",
+    "date": "2026-12-06",
+    "latitude": -63.696,
+    "longitude": -56.959,
+    "area": "Antarctica / Southern Ocean (GBIF)",
+    "source": "https://www.gbif.org/occurrence/6953095431",
+    "behaviors": [
+      "reported"
+    ],
+    "notable": true
+  },
+  {
+    "id": "2026-12-06-victoria-sperm-06",
+    "name": "Sperm whale sighting (Victoria)",
+    "species": "Sperm whale",
+    "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-06.",
+    "date": "2026-12-06",
+    "latitude": -38.407652999999996,
+    "longitude": 142.189454,
+    "area": "Victoria",
+    "source": "https://www.gbif.org/occurrence/6953205142",
+    "behaviors": [
+      "reported"
+    ],
+    "notable": true
+  },
+  {
+    "id": "2026-12-06-victoria-au-sperm-07",
+    "name": "Sperm whale sighting (Victoria, AU)",
+    "species": "Sperm whale",
+    "info": "iNaturalist observation by ttsquid.",
+    "date": "2026-12-06",
+    "latitude": -38.4076530751,
+    "longitude": 142.1894540502,
+    "area": "Victoria, AU",
+    "source": "https://www.inaturalist.org/observations/418909389",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2026-12-06T08:36:44Z",
+    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/771893508/medium.jpg",
+    "photoLicense": "cc-by",
+    "photoAttribution": "(c) ttsquid, some rights reserved (CC BY)",
+    "notable": true
+  },
+  {
+    "id": "2026-12-05-juan-de-fuca-strait--humpback-01",
+    "name": "Humpback sighting (Juan de Fuca Strait, Capital, BC, CA)",
+    "species": "Humpback",
+    "info": "iNaturalist observation by underthecedar.",
+    "date": "2026-12-05",
+    "latitude": 48.3307511906,
+    "longitude": -123.8284323621,
+    "area": "Juan de Fuca Strait, Capital, BC, CA",
+    "source": "https://www.inaturalist.org/observations/418837509",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2026-12-05T23:27:00Z",
+    "notable": true
+  },
+  {
+    "id": "2026-12-05-south-america-pacifi-sperm-01",
+    "name": "Sperm whale sighting (South America Pacific (offshore))",
+    "species": "Sperm whale",
+    "info": "iNaturalist observation by claudioveliz.",
+    "date": "2026-12-05",
+    "latitude": -33.3855828057,
+    "longitude": -74.5513836193,
+    "area": "South America Pacific (offshore)",
+    "source": "https://www.inaturalist.org/observations/419294181",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2026-12-05T19:39:00Z",
+    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/772691491/medium.jpg",
+    "photoLicense": "cc-by-nc",
+    "photoAttribution": "(c) claudioveliz, some rights reserved (CC BY-NC)",
+    "notable": true
+  },
+  {
+    "id": "2026-12-05-global-sperm-02",
+    "name": "Sperm whale sighting (Global (GBIF))",
+    "species": "Sperm whale",
+    "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-05.",
+    "date": "2026-12-05",
+    "latitude": -33.385583,
+    "longitude": -74.551384,
+    "area": "Global (GBIF)",
+    "source": "https://www.gbif.org/occurrence/6954012357",
+    "behaviors": [
+      "reported"
+    ],
+    "notable": true
+  },
+  {
+    "id": "2026-12-05-global-blue-01",
+    "name": "Blue Whale sighting (Global (GBIF))",
+    "species": "Blue Whale",
+    "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-05.",
+    "date": "2026-12-05",
+    "latitude": -33.403496,
+    "longitude": -74.377703,
+    "area": "Global (GBIF)",
+    "source": "https://www.gbif.org/occurrence/6952033370",
+    "behaviors": [
+      "reported"
+    ],
+    "notable": true
+  },
+  {
+    "id": "2026-12-05-canterbury-humpback-02",
+    "name": "Humpback sighting (Canterbury)",
+    "species": "Humpback",
+    "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-05.",
+    "date": "2026-12-05",
+    "latitude": -42.480579,
+    "longitude": 173.671578,
+    "area": "Canterbury",
+    "source": "https://www.gbif.org/occurrence/6952913714",
+    "behaviors": [
+      "reported"
+    ],
+    "notable": true
+  },
+  {
+    "id": "2026-12-05-pacific-ocean-humpback-03",
+    "name": "Humpback sighting (Pacific Ocean (GBIF))",
+    "species": "Humpback",
+    "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-05.",
+    "date": "2026-12-05",
+    "latitude": 33.614622,
+    "longitude": -118.207051,
+    "area": "Pacific Ocean (GBIF)",
+    "source": "https://www.gbif.org/occurrence/6952098464",
+    "behaviors": [
+      "reported"
+    ],
+    "notable": true
+  },
+  {
+    "id": "2026-12-05-california-humpback-04",
+    "name": "Humpback sighting (California)",
+    "species": "Humpback",
+    "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-05.",
+    "date": "2026-12-05",
+    "latitude": 32.850962,
+    "longitude": -117.273425,
+    "area": "California",
+    "source": "https://www.gbif.org/occurrence/6952347664",
+    "behaviors": [
+      "reported"
+    ],
+    "notable": true
+  },
+  {
+    "id": "2026-12-05-california-humpback-05",
+    "name": "Humpback sighting (California)",
+    "species": "Humpback",
+    "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-05.",
+    "date": "2026-12-05",
+    "latitude": 36.863776,
+    "longitude": -121.952664,
+    "area": "California",
+    "source": "https://www.gbif.org/occurrence/6953028352",
+    "behaviors": [
+      "reported"
+    ],
+    "notable": true
+  },
+  {
+    "id": "2026-12-05-washington-orca-01",
+    "name": "Orca sighting (Washington)",
     "species": "Orca",
     "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-05.",
     "date": "2026-12-05",
-    "latitude": 44.523681,
-    "longitude": -124.09087199999999,
-    "area": "Oregon",
-    "source": "https://www.gbif.org/occurrence/6951982618",
+    "latitude": 48.41022,
+    "longitude": -123.201501,
+    "area": "Washington",
+    "source": "https://www.gbif.org/occurrence/6951861746",
     "behaviors": [
       "reported"
     ],
-    "notable": true
+    "seasonalStatus": "Salish Sea (SRKW range)"
   },
   {
-    "id": "2026-12-05-oregon-orca-02",
-    "name": "Orca sighting (Oregon)",
+    "id": "2026-12-05-california-orca-02",
+    "name": "Orca sighting (California)",
     "species": "Orca",
     "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-05.",
     "date": "2026-12-05",
-    "latitude": 44.498505,
-    "longitude": -124.092138,
-    "area": "Oregon",
-    "source": "https://www.gbif.org/occurrence/6952057666",
+    "latitude": 36.857183,
+    "longitude": -121.959646,
+    "area": "California",
+    "source": "https://www.gbif.org/occurrence/6952263410",
     "behaviors": [
       "reported"
     ],
     "notable": true
   },
   {
-    "id": "2026-12-05-oregon-orca-03",
-    "name": "Orca sighting (Oregon)",
+    "id": "2026-12-05-antarctic-200nm-zone-orca-03",
+    "name": "Orca sighting (Antarctic 200NM zone beyond the coastline)",
+    "species": "Orca",
+    "info": "GBIF record from GBIF. Observed 2026-12-05.",
+    "date": "2026-12-05",
+    "latitude": -61.67748,
+    "longitude": -59.50833,
+    "area": "Antarctic 200NM zone beyond the coastline",
+    "source": "https://www.gbif.org/occurrence/6939697455",
+    "behaviors": [
+      "reported",
+      "hunting"
+    ],
+    "notable": true
+  },
+  {
+    "id": "2026-12-05-antarctica-southern--orca-04",
+    "name": "Orca sighting (Antarctica / Southern Ocean (GBIF))",
     "species": "Orca",
     "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-05.",
     "date": "2026-12-05",
-    "latitude": 44.554588,
-    "longitude": -124.175357,
-    "area": "Oregon",
-    "source": "https://www.gbif.org/occurrence/6952064680",
+    "latitude": -64.207052,
+    "longitude": -61.364633,
+    "area": "Antarctica / Southern Ocean (GBIF)",
+    "source": "https://www.gbif.org/occurrence/6952042256",
     "behaviors": [
       "reported"
     ],
     "notable": true
   },
   {
-    "id": "2026-12-05-oregon-orca-04",
-    "name": "Orca sighting (Oregon)",
+    "id": "2026-12-05-antarctica-southern--orca-05",
+    "name": "Orca sighting (Antarctica / Southern Ocean (GBIF))",
     "species": "Orca",
     "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-05.",
     "date": "2026-12-05",
-    "latitude": 44.452058,
-    "longitude": -124.08641899999999,
-    "area": "Oregon",
-    "source": "https://www.gbif.org/occurrence/6952213694",
+    "latitude": -62.495,
+    "longitude": -59.508,
+    "area": "Antarctica / Southern Ocean (GBIF)",
+    "source": "https://www.gbif.org/occurrence/6952479229",
     "behaviors": [
       "reported"
     ],
     "notable": true
   },
   {
-    "id": "2026-12-05-oregon-orca-05",
-    "name": "Orca sighting (Oregon)",
+    "id": "2026-12-05-antarctica-southern--orca-06",
+    "name": "Orca sighting (Antarctica / Southern Ocean (GBIF))",
     "species": "Orca",
     "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-05.",
     "date": "2026-12-05",
-    "latitude": 44.530067,
-    "longitude": -124.081859,
-    "area": "Oregon",
-    "source": "https://www.gbif.org/occurrence/6952240623",
+    "latitude": -64.698327,
+    "longitude": -63.055536,
+    "area": "Antarctica / Southern Ocean (GBIF)",
+    "source": "https://www.gbif.org/occurrence/6953012127",
     "behaviors": [
       "reported"
     ],
     "notable": true
   },
   {
-    "id": "2026-12-05-oregon-orca-06",
-    "name": "Orca sighting (Oregon)",
-    "species": "Orca",
+    "id": "2026-12-05-global-sperm-03",
+    "name": "Sperm whale sighting (Global (GBIF))",
+    "species": "Sperm whale",
     "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-05.",
     "date": "2026-12-05",
-    "latitude": 44.475786,
-    "longitude": -124.094022,
-    "area": "Oregon",
-    "source": "https://www.gbif.org/occurrence/6952291440",
+    "latitude": -42.496977,
+    "longitude": 173.605077,
+    "area": "Global (GBIF)",
+    "source": "https://www.gbif.org/occurrence/6953805261",
     "behaviors": [
       "reported"
     ],
     "notable": true
   },
   {
-    "id": "2026-12-05-oregon-orca-07",
-    "name": "Orca sighting (Oregon)",
-    "species": "Orca",
+    "id": "2026-12-05-kaikoura-new-zealand-sperm-04",
+    "name": "Sperm whale sighting (Kaikoura, New Zealand)",
+    "species": "Sperm whale",
     "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-05.",
     "date": "2026-12-05",
-    "latitude": 44.460291,
-    "longitude": -124.112416,
-    "area": "Oregon",
-    "source": "https://www.gbif.org/occurrence/6952321823",
+    "latitude": -42.496977,
+    "longitude": 173.605077,
+    "area": "Kaikoura, New Zealand",
+    "source": "https://www.gbif.org/occurrence/6953805261",
     "behaviors": [
       "reported"
     ],
     "notable": true
   },
   {
-    "id": "2026-12-05-oregon-orca-08",
-    "name": "Orca sighting (Oregon)",
-    "species": "Orca",
-    "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-05.",
-    "date": "2026-12-05",
-    "latitude": 44.424714,
-    "longitude": -124.194344,
-    "area": "Oregon",
-    "source": "https://www.gbif.org/occurrence/6952428928",
-    "behaviors": [
-      "reported"
-    ],
-    "notable": true
-  },
-  {
-    "id": "2026-12-05-oregon-orca-09",
-    "name": "Orca sighting (Oregon)",
-    "species": "Orca",
-    "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-05.",
-    "date": "2026-12-05",
-    "latitude": 44.539741,
-    "longitude": -124.115805,
-    "area": "Oregon",
-    "source": "https://www.gbif.org/occurrence/6952475515",
-    "behaviors": [
-      "reported"
-    ],
-    "notable": true
-  },
-  {
-    "id": "2026-12-05-oregon-orca-10",
-    "name": "Orca sighting (Oregon)",
-    "species": "Orca",
-    "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-05.",
-    "date": "2026-12-05",
-    "latitude": 44.602720000000005,
-    "longitude": -124.068577,
-    "area": "Oregon",
-    "source": "https://www.gbif.org/occurrence/6952703908",
-    "behaviors": [
-      "reported"
-    ],
-    "notable": true
-  },
-  {
-    "id": "2026-12-05-oregon-orca-11",
-    "name": "Orca sighting (Oregon)",
-    "species": "Orca",
-    "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-05.",
-    "date": "2026-12-05",
-    "latitude": 44.518877,
-    "longitude": -124.08398799999999,
-    "area": "Oregon",
-    "source": "https://www.gbif.org/occurrence/6952973277",
-    "behaviors": [
-      "reported"
-    ],
-    "notable": true
-  },
-  {
-    "id": "2026-12-05-washington-us-orca-12",
+    "id": "2026-12-05-washington-us-orca-07",
     "name": "Orca sighting (Washington, US)",
     "species": "Orca",
     "info": "iNaturalist observation by mduncan3000.",
@@ -2960,7 +5143,237 @@
     "seasonalStatus": "California migration corridor"
   },
   {
-    "id": "2026-12-04-simon-s-town-cape-to-humpback-02",
+    "id": "2026-12-04-western-cape-humpback-02",
+    "name": "Humpback sighting (Western Cape)",
+    "species": "Humpback",
+    "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-04.",
+    "date": "2026-12-04",
+    "latitude": -34.185266,
+    "longitude": 18.455345,
+    "area": "Western Cape",
+    "source": "https://www.gbif.org/occurrence/6952934037",
+    "behaviors": [
+      "reported"
+    ],
+    "notable": true
+  },
+  {
+    "id": "2026-12-04-global-orca-05",
+    "name": "Orca sighting (Global (GBIF))",
+    "species": "Orca",
+    "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-04.",
+    "date": "2026-12-04",
+    "latitude": 38.332931,
+    "longitude": 121.310331,
+    "area": "Global (GBIF)",
+    "source": "https://www.gbif.org/occurrence/6952997735",
+    "behaviors": [
+      "reported"
+    ],
+    "notable": true
+  },
+  {
+    "id": "2026-12-04-new-zealand-humpback-03",
+    "name": "Humpback sighting (New Zealand)",
+    "species": "Humpback",
+    "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-04.",
+    "date": "2026-12-04",
+    "latitude": -42.473691,
+    "longitude": 173.798827,
+    "area": "New Zealand",
+    "source": "https://www.gbif.org/occurrence/6952498957",
+    "behaviors": [
+      "reported"
+    ],
+    "notable": true
+  },
+  {
+    "id": "2026-12-04-canterbury-humpback-04",
+    "name": "Humpback sighting (Canterbury)",
+    "species": "Humpback",
+    "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-04.",
+    "date": "2026-12-04",
+    "latitude": -42.4734,
+    "longitude": 173.696411,
+    "area": "Canterbury",
+    "source": "https://www.gbif.org/occurrence/6953095347",
+    "behaviors": [
+      "reported"
+    ],
+    "notable": true
+  },
+  {
+    "id": "2026-12-04-canterbury-humpback-05",
+    "name": "Humpback sighting (Canterbury)",
+    "species": "Humpback",
+    "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-04.",
+    "date": "2026-12-04",
+    "latitude": -42.459885,
+    "longitude": 173.66559,
+    "area": "Canterbury",
+    "source": "https://www.gbif.org/occurrence/6953566832",
+    "behaviors": [
+      "reported"
+    ],
+    "notable": true
+  },
+  {
+    "id": "2026-12-04-pacific-ocean-humpback-06",
+    "name": "Humpback sighting (Pacific Ocean (GBIF))",
+    "species": "Humpback",
+    "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-04.",
+    "date": "2026-12-04",
+    "latitude": 24.265464,
+    "longitude": -111.617764,
+    "area": "Pacific Ocean (GBIF)",
+    "source": "https://www.gbif.org/occurrence/6951860071",
+    "behaviors": [
+      "reported"
+    ],
+    "notable": true
+  },
+  {
+    "id": "2026-12-04-british-columbia-humpback-07",
+    "name": "Humpback sighting (British Columbia)",
+    "species": "Humpback",
+    "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-04.",
+    "date": "2026-12-04",
+    "latitude": 48.390916,
+    "longitude": -123.299647,
+    "area": "British Columbia",
+    "source": "https://www.gbif.org/occurrence/6952949789",
+    "behaviors": [
+      "reported"
+    ],
+    "notable": true
+  },
+  {
+    "id": "2026-12-04-british-columbia-orca-06",
+    "name": "Orca sighting (British Columbia)",
+    "species": "Orca",
+    "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-04.",
+    "date": "2026-12-04",
+    "latitude": 48.611521,
+    "longitude": -123.262643,
+    "area": "British Columbia",
+    "source": "https://www.gbif.org/occurrence/6951833497",
+    "behaviors": [
+      "reported"
+    ],
+    "seasonalStatus": "Salish Sea (SRKW range)"
+  },
+  {
+    "id": "2026-12-04-washington-orca-07",
+    "name": "Orca sighting (Washington)",
+    "species": "Orca",
+    "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-04.",
+    "date": "2026-12-04",
+    "latitude": 48.748194,
+    "longitude": -123.041088,
+    "area": "Washington",
+    "source": "https://www.gbif.org/occurrence/6952527656",
+    "behaviors": [
+      "reported"
+    ],
+    "seasonalStatus": "Salish Sea (SRKW range)"
+  },
+  {
+    "id": "2026-12-04-washington-orca-08",
+    "name": "Orca sighting (Washington)",
+    "species": "Orca",
+    "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-04.",
+    "date": "2026-12-04",
+    "latitude": 48.716261,
+    "longitude": -123.069363,
+    "area": "Washington",
+    "source": "https://www.gbif.org/occurrence/6952961521",
+    "behaviors": [
+      "reported"
+    ],
+    "seasonalStatus": "Salish Sea (SRKW range)"
+  },
+  {
+    "id": "2026-12-04-victoria-sperm-01",
+    "name": "Sperm whale sighting (Victoria)",
+    "species": "Sperm whale",
+    "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-04.",
+    "date": "2026-12-04",
+    "latitude": -38.342555,
+    "longitude": 142.05283,
+    "area": "Victoria",
+    "source": "https://www.gbif.org/occurrence/6951841471",
+    "behaviors": [
+      "reported"
+    ],
+    "notable": true
+  },
+  {
+    "id": "2026-12-04-global-sperm-02",
+    "name": "Sperm whale sighting (Global (GBIF))",
+    "species": "Sperm whale",
+    "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-04.",
+    "date": "2026-12-04",
+    "latitude": -42.401739,
+    "longitude": 173.750233,
+    "area": "Global (GBIF)",
+    "source": "https://www.gbif.org/occurrence/6952297048",
+    "behaviors": [
+      "reported"
+    ],
+    "notable": true
+  },
+  {
+    "id": "2026-12-04-kaikoura-new-zealand-sperm-03",
+    "name": "Sperm whale sighting (Kaikoura, New Zealand)",
+    "species": "Sperm whale",
+    "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-04.",
+    "date": "2026-12-04",
+    "latitude": -42.401739,
+    "longitude": 173.750233,
+    "area": "Kaikoura, New Zealand",
+    "source": "https://www.gbif.org/occurrence/6952297048",
+    "behaviors": [
+      "reported"
+    ],
+    "notable": true
+  },
+  {
+    "id": "2026-12-04-capital-regional-dis-humpback-08",
+    "name": "Humpback sighting (Capital Regional District, BC, Canada)",
+    "species": "Humpback",
+    "info": "iNaturalist observation by bstarzomski.",
+    "date": "2026-12-04",
+    "latitude": 48.3909161274,
+    "longitude": -123.2996468896,
+    "area": "Capital Regional District, BC, Canada",
+    "source": "https://www.inaturalist.org/observations/419114789",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2026-12-04T17:13:00Z",
+    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/772318843/medium.jpg",
+    "photoLicense": "cc-by-nc",
+    "photoAttribution": "(c) Brian Starzomski, some rights reserved (CC BY-NC)",
+    "notable": true
+  },
+  {
+    "id": "2026-12-04-dare-county-nc-usa-humpback-09",
+    "name": "Humpback sighting (Dare County, NC, USA)",
+    "species": "Humpback",
+    "info": "iNaturalist observation by garryaceae.",
+    "date": "2026-12-04",
+    "latitude": 35.931433176300004,
+    "longitude": -75.5917156488,
+    "area": "Dare County, NC, USA",
+    "source": "https://www.inaturalist.org/observations/419194019",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2026-12-04T15:49:23Z",
+    "notable": true
+  },
+  {
+    "id": "2026-12-04-simon-s-town-cape-to-humpback-10",
     "name": "Humpback sighting (Simon's Town, Cape Town, 7975, South Africa)",
     "species": "Humpback",
     "info": "iNaturalist observation by slowphiebland.",
@@ -2976,6 +5389,25 @@
     "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/771233235/medium.jpg",
     "photoLicense": "cc-by-nc",
     "photoAttribution": "(c) Sophie Bland, some rights reserved (CC BY-NC)",
+    "notable": true
+  },
+  {
+    "id": "2026-12-03-yambuk-vic-3285-aust-sperm-01",
+    "name": "Sperm whale sighting (Yambuk VIC 3285, Australia)",
+    "species": "Sperm whale",
+    "info": "iNaturalist observation by gillesgundermann.",
+    "date": "2026-12-03",
+    "latitude": -38.3425546281,
+    "longitude": 142.0528298537,
+    "area": "Yambuk VIC 3285, Australia",
+    "source": "https://www.inaturalist.org/observations/419339622",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2026-12-04T00:44:00Z",
+    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/772782390/medium.jpg",
+    "photoLicense": "cc-by-nc",
+    "photoAttribution": "(c) gillesgundermann, some rights reserved (CC BY-NC)",
     "notable": true
   },
   {
@@ -3064,10 +5496,70 @@
     "headingCardinal": "ESE",
     "movedKm": 2.9,
     "speedKmh": 0.7,
-    "headingFromId": "2026-12-03-region-humpback-05"
+    "headingFromId": "2026-12-03-region-humpback-07"
   },
   {
-    "id": "2026-12-03-region-humpback-05",
+    "id": "2026-12-03-korsfjorden-alta-alt-orca-01",
+    "name": "Orca sighting (Korsfjorden, Alta, Alta, Fi)",
+    "species": "Orca",
+    "info": "GBIF record from GBIF. Observed 2026-12-03.",
+    "date": "2026-12-03",
+    "latitude": 70.234158,
+    "longitude": 23.309934,
+    "area": "Korsfjorden, Alta, Alta, Fi",
+    "source": "https://www.gbif.org/occurrence/6945337343",
+    "behaviors": [
+      "reported"
+    ],
+    "notable": true
+  },
+  {
+    "id": "2026-12-03-canterbury-humpback-05",
+    "name": "Humpback sighting (Canterbury)",
+    "species": "Humpback",
+    "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-03.",
+    "date": "2026-12-03",
+    "latitude": -42.432712,
+    "longitude": 173.677792,
+    "area": "Canterbury",
+    "source": "https://www.gbif.org/occurrence/6952338258",
+    "behaviors": [
+      "reported"
+    ],
+    "notable": true
+  },
+  {
+    "id": "2026-12-03-hawaii-humpback-06",
+    "name": "Humpback sighting (Hawaii)",
+    "species": "Humpback",
+    "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-03.",
+    "date": "2026-12-03",
+    "latitude": 21.554353,
+    "longitude": -158.259641,
+    "area": "Hawaii",
+    "source": "https://www.gbif.org/occurrence/6953207103",
+    "behaviors": [
+      "reported"
+    ],
+    "seasonalStatus": "Hawaii breeding season"
+  },
+  {
+    "id": "2026-12-03-antarctica-southern--orca-02",
+    "name": "Orca sighting (Antarctica / Southern Ocean (GBIF))",
+    "species": "Orca",
+    "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-03.",
+    "date": "2026-12-03",
+    "latitude": -63.427951,
+    "longitude": -59.93314,
+    "area": "Antarctica / Southern Ocean (GBIF)",
+    "source": "https://www.gbif.org/occurrence/6953703618",
+    "behaviors": [
+      "reported"
+    ],
+    "notable": true
+  },
+  {
+    "id": "2026-12-03-region-humpback-07",
     "name": "Humpback sighting (แคนเทอเบอรี่ นิวซีแลนด์)",
     "species": "Humpback",
     "info": "iNaturalist observation by biom.",
@@ -3086,7 +5578,7 @@
     "notable": true
   },
   {
-    "id": "2026-12-03-stellwagen-bank-humpback-06",
+    "id": "2026-12-03-stellwagen-bank-humpback-08",
     "name": "Humpback sighting (Stellwagen Bank (iNaturalist — Catalog))",
     "species": "Humpback",
     "info": "iNaturalist observation by ginnyh06.",
@@ -3104,7 +5596,7 @@
     "photoAttribution": "(c) ginnyh06, some rights reserved (CC BY-NC)"
   },
   {
-    "id": "2026-12-03-gulf-of-maine-humpback-07",
+    "id": "2026-12-03-gulf-of-maine-humpback-09",
     "name": "Humpback sighting (Gulf of Maine (iNaturalist — Catalog))",
     "species": "Humpback",
     "info": "iNaturalist observation by ginnyh06.",
@@ -3122,7 +5614,7 @@
     "photoAttribution": "(c) ginnyh06, some rights reserved (CC BY-NC)"
   },
   {
-    "id": "2026-12-03-korsfjorden-alta-nor-orca-01",
+    "id": "2026-12-03-korsfjorden-alta-nor-orca-03",
     "name": "Orca sighting (Korsfjorden, Alta, Norway)",
     "species": "Orca",
     "info": "iNaturalist observation by bierdna.",
@@ -3141,7 +5633,7 @@
     "notable": true
   },
   {
-    "id": "2026-12-03-canterbury-nz-humpback-08",
+    "id": "2026-12-03-canterbury-nz-humpback-10",
     "name": "Humpback sighting (Canterbury, NZ)",
     "species": "Humpback",
     "info": "iNaturalist observation by pauline47460.",
@@ -3159,10 +5651,10 @@
     "headingCardinal": "WSW",
     "movedKm": 7.8,
     "speedKmh": 9.1,
-    "headingFromId": "2026-12-03-canterbury-region-ne-humpback-09"
+    "headingFromId": "2026-12-03-canterbury-region-ne-humpback-11"
   },
   {
-    "id": "2026-12-03-canterbury-region-ne-humpback-09",
+    "id": "2026-12-03-canterbury-region-ne-humpback-11",
     "name": "Humpback sighting (Canterbury Region, New Zealand)",
     "species": "Humpback",
     "info": "iNaturalist observation by bradellison.",
@@ -3199,7 +5691,113 @@
     "notable": true
   },
   {
-    "id": "2026-12-02-yzerfontein-south-af-humpback-02",
+    "id": "2026-12-02-western-cape-humpback-02",
+    "name": "Humpback sighting (Western Cape)",
+    "species": "Humpback",
+    "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-02.",
+    "date": "2026-12-02",
+    "latitude": -33.361242,
+    "longitude": 18.15725,
+    "area": "Western Cape",
+    "source": "https://www.gbif.org/occurrence/6952698694",
+    "behaviors": [
+      "reported"
+    ],
+    "notable": true
+  },
+  {
+    "id": "2026-12-02-colombia-ecuador-pac-humpback-03",
+    "name": "Humpback sighting (Colombia / Ecuador Pacific (GBIF))",
+    "species": "Humpback",
+    "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-02.",
+    "date": "2026-12-02",
+    "latitude": 8.577981,
+    "longitude": -83.790927,
+    "area": "Colombia / Ecuador Pacific (GBIF)",
+    "source": "https://www.gbif.org/occurrence/6952363488",
+    "behaviors": [
+      "reported"
+    ],
+    "notable": true
+  },
+  {
+    "id": "2026-12-02-korsfjorden-alta-alt-humpback-04",
+    "name": "Humpback sighting (Korsfjorden, Alta, Alta, Fi)",
+    "species": "Humpback",
+    "info": "GBIF record from GBIF. Observed 2026-12-02.",
+    "date": "2026-12-02",
+    "latitude": 70.227155,
+    "longitude": 23.301244,
+    "area": "Korsfjorden, Alta, Alta, Fi",
+    "source": "https://www.gbif.org/occurrence/6945304343",
+    "behaviors": [
+      "reported"
+    ]
+  },
+  {
+    "id": "2026-12-02-finnmark-humpback-05",
+    "name": "Humpback sighting (Finnmark)",
+    "species": "Humpback",
+    "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-02.",
+    "date": "2026-12-02",
+    "latitude": 70.229966,
+    "longitude": 23.295212,
+    "area": "Finnmark",
+    "source": "https://www.gbif.org/occurrence/6951924641",
+    "behaviors": [
+      "reported"
+    ]
+  },
+  {
+    "id": "2026-12-02-troms-humpback-06",
+    "name": "Humpback sighting (Troms)",
+    "species": "Humpback",
+    "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-02.",
+    "date": "2026-12-02",
+    "latitude": 70.108892,
+    "longitude": 20.967616,
+    "area": "Troms",
+    "source": "https://www.gbif.org/occurrence/6953434058",
+    "behaviors": [
+      "reported"
+    ]
+  },
+  {
+    "id": "2026-12-02-indre-kjerringdal-sj-orca-01",
+    "name": "Orca sighting (Indre Kjerringdal sjø, Alta, Fi)",
+    "species": "Orca",
+    "info": "GBIF record from GBIF. Observed 2026-12-02.",
+    "date": "2026-12-02",
+    "latitude": 70.059328,
+    "longitude": 22.452753,
+    "area": "Indre Kjerringdal sjø, Alta, Fi",
+    "source": "https://www.gbif.org/occurrence/6937085340",
+    "behaviors": [
+      "reported"
+    ],
+    "notable": true
+  },
+  {
+    "id": "2026-12-02-southern-shores-beac-humpback-07",
+    "name": "Humpback sighting (Southern Shores Beach, Dare County, NC, USA)",
+    "species": "Humpback",
+    "info": "iNaturalist observation by jefflewisnature.",
+    "date": "2026-12-02",
+    "latitude": 36.160764821700006,
+    "longitude": -75.7316728723,
+    "area": "Southern Shores Beach, Dare County, NC, USA",
+    "source": "https://www.inaturalist.org/observations/421093927",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2026-12-02T15:56:00Z",
+    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/776349902/medium.jpg",
+    "photoLicense": "cc-by-nc",
+    "photoAttribution": "(c) jefflewisnature, some rights reserved (CC BY-NC)",
+    "notable": true
+  },
+  {
+    "id": "2026-12-02-yzerfontein-south-af-humpback-08",
     "name": "Humpback sighting (Yzerfontein, South Africa)",
     "species": "Humpback",
     "info": "iNaturalist observation by koosretief.",
@@ -3216,6 +5814,24 @@
     "photoLicense": "cc-by",
     "photoAttribution": "(c) Jacobus Retief, some rights reserved (CC BY)",
     "notable": true
+  },
+  {
+    "id": "2026-12-02-korsfjorden-alta-nor-humpback-09",
+    "name": "Humpback sighting (Korsfjorden, Alta, Norway)",
+    "species": "Humpback",
+    "info": "iNaturalist observation by bierdna.",
+    "date": "2026-12-02",
+    "latitude": 70.2299655629,
+    "longitude": 23.2952118842,
+    "area": "Korsfjorden, Alta, Norway",
+    "source": "https://www.inaturalist.org/observations/419175682",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2026-12-02T12:46:00Z",
+    "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/772445319/medium.jpg",
+    "photoLicense": "cc-by-nc",
+    "photoAttribution": "(c) bjørn lie fostad, some rights reserved (CC BY-NC)"
   },
   {
     "id": "2026-12-01-port-protection-ak-u-humpback-01",
@@ -3235,60 +5851,15 @@
     "notable": true
   },
   {
-    "id": "2026-12-01-global-orca-01",
-    "name": "Orca sighting (Global (GBIF))",
-    "species": "Orca",
+    "id": "2026-12-01-tasmania-humpback-02",
+    "name": "Humpback sighting (Tasmania)",
+    "species": "Humpback",
     "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-01.",
     "date": "2026-12-01",
-    "latitude": -59.5011,
-    "longitude": -50.042482,
-    "area": "Global (GBIF)",
-    "source": "https://www.gbif.org/occurrence/6951910263",
-    "behaviors": [
-      "reported"
-    ],
-    "notable": true
-  },
-  {
-    "id": "2026-12-01-antarctica-southern--orca-02",
-    "name": "Orca sighting (Antarctica / Southern Ocean (GBIF))",
-    "species": "Orca",
-    "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-01.",
-    "date": "2026-12-01",
-    "latitude": -59.5011,
-    "longitude": -50.042482,
-    "area": "Antarctica / Southern Ocean (GBIF)",
-    "source": "https://www.gbif.org/occurrence/6951910263",
-    "behaviors": [
-      "reported"
-    ],
-    "notable": true
-  },
-  {
-    "id": "2026-12-01-antarctica-southern--orca-03",
-    "name": "Orca sighting (Antarctica / Southern Ocean (GBIF))",
-    "species": "Orca",
-    "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-01.",
-    "date": "2026-12-01",
-    "latitude": -59.576919,
-    "longitude": -50.13267,
-    "area": "Antarctica / Southern Ocean (GBIF)",
-    "source": "https://www.gbif.org/occurrence/6953422801",
-    "behaviors": [
-      "reported"
-    ],
-    "notable": true
-  },
-  {
-    "id": "2026-12-01-antarctica-southern--orca-04",
-    "name": "Orca sighting (Antarctica / Southern Ocean (GBIF))",
-    "species": "Orca",
-    "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-01.",
-    "date": "2026-12-01",
-    "latitude": -59.43653,
-    "longitude": -50.466314,
-    "area": "Antarctica / Southern Ocean (GBIF)",
-    "source": "https://www.gbif.org/occurrence/6953651679",
+    "latitude": -41.870939,
+    "longitude": 148.301436,
+    "area": "Tasmania",
+    "source": "https://www.gbif.org/occurrence/6951928509",
     "behaviors": [
       "reported"
     ],
@@ -3330,6 +5901,65 @@
     "notable": true
   },
   {
+    "id": "2026-11-30-veraguas-humpback-02",
+    "name": "Humpback sighting (Veraguas)",
+    "species": "Humpback",
+    "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-11-30.",
+    "date": "2026-11-30",
+    "latitude": 7.611567,
+    "longitude": -81.711587,
+    "area": "Veraguas",
+    "source": "https://www.gbif.org/occurrence/6953231812",
+    "behaviors": [
+      "reported"
+    ],
+    "seasonalStatus": "Colombia Pacific breeding season"
+  },
+  {
+    "id": "2026-11-30-south-georgia-southe-humpback-03",
+    "name": "Humpback sighting (South Georgia / Southern Ocean (GBIF))",
+    "species": "Humpback",
+    "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-11-30.",
+    "date": "2026-11-30",
+    "latitude": -53.855312,
+    "longitude": -37.015861,
+    "area": "South Georgia / Southern Ocean (GBIF)",
+    "source": "https://www.gbif.org/occurrence/6953036434",
+    "behaviors": [
+      "reported"
+    ],
+    "notable": true
+  },
+  {
+    "id": "2026-11-30-south-atlantic-ocean-humpback-04",
+    "name": "Humpback sighting (South Atlantic Ocean (GBIF))",
+    "species": "Humpback",
+    "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-11-30.",
+    "date": "2026-11-30",
+    "latitude": -53.855312,
+    "longitude": -37.015861,
+    "area": "South Atlantic Ocean (GBIF)",
+    "source": "https://www.gbif.org/occurrence/6953036434",
+    "behaviors": [
+      "reported"
+    ],
+    "notable": true
+  },
+  {
+    "id": "2026-11-30-norway-humpback-05",
+    "name": "Humpback sighting (Norway (GBIF))",
+    "species": "Humpback",
+    "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-11-30.",
+    "date": "2026-11-30",
+    "latitude": 70.124951,
+    "longitude": 20.29996,
+    "area": "Norway (GBIF)",
+    "source": "https://www.gbif.org/occurrence/6953418330",
+    "behaviors": [
+      "reported"
+    ]
+  },
+  {
     "id": "2026-11-30-ashburton-nz-ca-nz-orca-02",
     "name": "Orca sighting (Ashburton, NZ-CA, NZ)",
     "species": "Orca",
@@ -3348,7 +5978,67 @@
     "notable": true
   },
   {
-    "id": "2026-11-30-capital-regional-dis-orca-03",
+    "id": "2026-11-30-canterbury-orca-03",
+    "name": "Orca sighting (Canterbury)",
+    "species": "Orca",
+    "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-11-30.",
+    "date": "2026-11-30",
+    "latitude": -43.991158000000006,
+    "longitude": 171.998467,
+    "area": "Canterbury",
+    "source": "https://www.gbif.org/occurrence/6943903781",
+    "behaviors": [
+      "reported"
+    ],
+    "notable": true
+  },
+  {
+    "id": "2026-11-30-california-humpback-06",
+    "name": "Humpback sighting (California)",
+    "species": "Humpback",
+    "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-11-30.",
+    "date": "2026-11-30",
+    "latitude": 36.638817,
+    "longitude": -121.901535,
+    "area": "California",
+    "source": "https://www.gbif.org/occurrence/6952223550",
+    "behaviors": [
+      "reported"
+    ],
+    "notable": true
+  },
+  {
+    "id": "2026-11-30-california-humpback-07",
+    "name": "Humpback sighting (California)",
+    "species": "Humpback",
+    "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-11-30.",
+    "date": "2026-11-30",
+    "latitude": 36.638797000000004,
+    "longitude": -121.901573,
+    "area": "California",
+    "source": "https://www.gbif.org/occurrence/6954132391",
+    "behaviors": [
+      "reported"
+    ],
+    "notable": true
+  },
+  {
+    "id": "2026-11-30-british-columbia-orca-04",
+    "name": "Orca sighting (British Columbia)",
+    "species": "Orca",
+    "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-11-30.",
+    "date": "2026-11-30",
+    "latitude": 48.888767,
+    "longitude": -123.287851,
+    "area": "British Columbia",
+    "source": "https://www.gbif.org/occurrence/6951979791",
+    "behaviors": [
+      "reported"
+    ],
+    "seasonalStatus": "Salish Sea (SRKW range)"
+  },
+  {
+    "id": "2026-11-30-capital-regional-dis-orca-05",
     "name": "Orca sighting (Capital Regional District, BC, Canada)",
     "species": "Orca",
     "info": "iNaturalist observation by kevintoo.",
