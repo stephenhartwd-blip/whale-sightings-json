@@ -501,47 +501,69 @@ def parse_date_from_url(url: str, tz_name: str) -> Optional[datetime]:
         return datetime(y, mo, d, tzinfo=tz.gettz(tz_name))
     return None
 
+_MONTH_NUM = {m[:3].lower(): i + 1 for i, m in enumerate(MONTHS)}
+_MON = r"(?:" + "|".join(MONTHS) + r"|Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sept|Sep|Oct|Nov|Dec)\b\.?"
+_ORD = r"(?:st|nd|rd|th)?"
+# "December 28", "Dec 28, 2026", "October 31st, 2026", and ranges such as
+# "December 24-26, 2026", which count as their last day.
+_MONTH_DAY_RE = re.compile(
+    rf"\b(?P<mon>{_MON})[ \t\xa0]+(?P<day>\d{{1,2}}){_ORD}\b(?:\s?[-\u2013]\s?(?P<last>\d{{1,2}}){_ORD}\b)?(?:,?\s+(?P<year>20\d{{2}})\b)?")
+# "28 December 2026", "4th December 2026". The year is required, so "5 May ..." is not a date.
+_DAY_MONTH_RE = re.compile(rf"\b(?P<day>\d{{1,2}}){_ORD}[ \t\xa0]+(?P<mon>{_MON}),?\s+(?P<year>20\d{{2}})\b")
+
+
+def _safe_date(y: int, mo: int, d: int, tz_name: str) -> Optional[datetime]:
+    """A date, or None when the numbers are not one (13/45/2026, February 30)."""
+    try:
+        return datetime(y, mo, d, tzinfo=tz.gettz(tz_name))
+    except ValueError:
+        return None
+
+
 def best_effort_parse_date(s: str, tz_name: str, today: datetime) -> Optional[datetime]:
     s = (s or "").strip()
 
     m = re.match(r"^(\d{4})-(\d{2})-(\d{2})$", s)
     if m:
         y, mo, d = int(m.group(1)), int(m.group(2)), int(m.group(3))
-        return datetime(y, mo, d, tzinfo=tz.gettz(tz_name))
+        return _safe_date(y, mo, d, tz_name)
 
     m = re.match(r"^(\d{1,2})/(\d{1,2})/(\d{2,4})$", s)
     if m:
         mo, d, y = int(m.group(1)), int(m.group(2)), int(m.group(3))
         if y < 100:
             y += 2000
-        return datetime(y, mo, d, tzinfo=tz.gettz(tz_name))
+        return _safe_date(y, mo, d, tz_name)
 
     m = re.match(r"^(\d{1,2})\.(\d{1,2})\.(\d{2,4})$", s)
     if m:
         d, mo, y = int(m.group(1)), int(m.group(2)), int(m.group(3))
         if y < 100:
             y += 2000
-        return datetime(y, mo, d, tzinfo=tz.gettz(tz_name))
+        return _safe_date(y, mo, d, tz_name)
 
-    month_re = r"(January|February|March|April|May|June|July|August|September|October|November|December)"
-    m = re.match(rf"^({month_re})\s+(\d{{1,2}})(?:,?\s+(\d{{4}}))?$", s)
+    m = _MONTH_DAY_RE.match(s)
     if m:
-        month_name = m.group(1)
-        day = int(m.group(2))
-        year = int(m.group(3)) if m.group(3) else today.year
-        dt = datetime.strptime(f"{year} {month_name} {day}", "%Y %B %d")
-        dt = dt.replace(tzinfo=tz.gettz(tz_name))
-        if dt.date() > today.date() and not m.group(3):
-            dt = dt.replace(year=year - 1)
-        return dt
+        month, day, year_s = m.group("mon"), int(m.group("last") or m.group("day")), m.group("year")
+    else:
+        m = _DAY_MONTH_RE.match(s)
+        if not m:
+            return None
+        month, day, year_s = m.group("mon"), int(m.group("day")), m.group("year")
 
-    return None
+    mo = _MONTH_NUM[month[:3].lower()]
+    dt = _safe_date(int(year_s) if year_s else today.year, mo, day, tz_name)
+    if dt and not year_s and dt.date() > today.date():
+        dt = _safe_date(today.year - 1, mo, day, tz_name)
+    return dt
 
 def detect_species(text: str, force: Optional[List[str]] = None) -> List[str]:
     if force:
         return [s for s in force if s in ALLOWED_SPECIES]
 
     t = (text or "").lower()
+    # Names that contain "orca" or "killer whale" but are not killer whales.
+    t = re.sub(r"(?:false|pygmy)\s+killer\s+whales?|orcas\s+island|orca\s+spirit", " ", t)
     hits: List[str] = []
 
     if any(k in t for k in ["orca", "killer whale", "killer whales", "bigg", "southern resident"]):
@@ -710,23 +732,42 @@ class Candidate:
 # Generic "dated sections" extraction (HTML)
 # -------------------------
 
-def extract_dated_sections(text: str, tz_name: str, today: datetime) -> List[Tuple[datetime, str]]:
+_WHALE_WORD = r"(?:whales?|humpbacks?|orcas?|killer whales?|finbacks?)"
+_NEGATED_RE = re.compile(
+    r"\b(?:no|not|never|without|zero|didn.t|weren.t|wasn.t|couldn.t|hop(?:e|ed|ing))\b"
+    r"(?!\s+(?:only|just|long|far|shortage|fewer|less|surprise))"
+    rf"[^.!?;:,|]{{0,60}}?\b{_WHALE_WORD}\b", re.IGNORECASE)
+
+
+def drop_negated(text: str) -> str:
+    """Remove phrases such as "no whales today" so they are not read as sightings."""
+    return _NEGATED_RE.sub(" ", text)
+
+
+def extract_dated_sections(text: str, tz_name: str, today: datetime,
+                           cfg: Optional[Dict[str, Any]] = None) -> List[Tuple[datetime, str]]:
+    """Split a page into (date, text about that date).
+
+    Optional config, for pages where the text after a date is not all about it:
+      section_end:  regex; the section stops there ("Read More")
+      title_before: true when the headline is the line above its date
+      title_only:   true to read only that headline
+      section_pick: regex; only its first group is read
+    """
+    cfg = cfg or {}
     patterns = [
         r"\b\d{4}-\d{2}-\d{2}\b",
         r"\b\d{1,2}/\d{1,2}/\d{2,4}\b",
         r"\b\d{1,2}\.\d{1,2}\.\d{2,4}\b",
-        rf"\b(?:{'|'.join(MONTHS)})\s+\d{{1,2}}(?:,?\s+\d{{4}})?\b",
+        _DAY_MONTH_RE,
+        _MONTH_DAY_RE,
     ]
 
     matches: List[Tuple[int, int, str]] = []
     for pat in patterns:
         for m in re.finditer(pat, text):
             matches.append((m.start(), m.end(), m.group(0)))
-
-    if not matches:
-        return []
-
-    matches.sort(key=lambda x: x[0])
+    matches.sort(key=lambda x: (x[0], -x[1]))
 
     cleaned: List[Tuple[int, int, str]] = []
     last_end = -1
@@ -741,14 +782,22 @@ def extract_dated_sections(text: str, tz_name: str, today: datetime) -> List[Tup
         dt = best_effort_parse_date(dstr, tz_name, today)
         if not dt:
             continue
-        section_start = e
-        section_end = cleaned[i + 1][0] if i + 1 < len(cleaned) else len(text)
-        section = text[section_start:section_end].strip()
-        if len(section) < 20:
-            continue
-        out.append((dt, section))
+        section = text[e:cleaned[i + 1][0] if i + 1 < len(cleaned) else min(len(text), e + 3000)]
+        if cfg.get("section_pick"):
+            m = re.search(cfg["section_pick"], section)
+            section = m.group(1) if m else ""
+        elif cfg.get("section_end"):
+            section = re.split(cfg["section_end"], section, maxsplit=1)[0]
+        if cfg.get("title_before") or cfg.get("title_only"):
+            above = [ln.strip() for ln in text[max(0, s - 400):s].splitlines() if ln.strip()]
+            title = above[-1] if above else ""
+            section = title if cfg.get("title_only") else f"{title}. {section}"
+        section = section.strip()
+        if section:
+            out.append((dt, section))
 
     return out
+
 
 def build_candidates_from_generic_html(
     cfg: Dict[str, Any],
@@ -756,63 +805,49 @@ def build_candidates_from_generic_html(
     tz_name: str,
     source_key: str,
 ) -> List[Candidate]:
+    """One pin per species: the most recent dated sighting the page reports.
+
+    Every sighting from a page shares one approximate position, so older ones
+    would only stack underneath. A page with no dates yields nothing: text
+    without a date is an advert or a species guide, not a sighting.
+    """
     url = cfg["url"]
     area = (cfg.get("area", "") or "").strip()
-    lat0 = float(cfg.get("latitude", 0.0))
-    lon0 = float(cfg.get("longitude", 0.0))
     max_items = int(cfg.get("max_items", 10))
 
     text = fetch_text(session, url)
     today = now_local(tz_name)
 
-    force_species: Optional[List[str]] = None
-    fs = cfg.get("force_species")
-    if fs:
-        force_species = [str(x) for x in (fs if isinstance(fs, list) else [fs])]
+    nud = cfg.get("uncertain_offshore_nudge") or {}
+    lat, lon = clamp_nudge(float(cfg.get("latitude", 0.0)), float(cfg.get("longitude", 0.0)),
+                           float(nud.get("dlat", 0.0)), float(nud.get("dlon", 0.0)))
+    fixed = ensure_ocean(lat, lon)
+    if not fixed:
+        return []
 
-    sections = extract_dated_sections(text, tz_name, today)
-    candidates: List[Candidate] = []
+    latest: Dict[str, Tuple[datetime, str]] = {}
+    for dt, section in extract_dated_sections(text, tz_name, today, cfg):
+        if dt.date() > today.date() or is_dead_observation(section):
+            continue
+        for species in detect_species(drop_negated(section)):
+            if species not in latest or dt > latest[species][0]:
+                latest[species] = (dt, section)
 
-    def add_candidate(dt: datetime, blob: str, species: str) -> None:
-        nud = cfg.get("uncertain_offshore_nudge") or {}
-        lat, lon = clamp_nudge(lat0, lon0, float(nud.get("dlat", 0.0)), float(nud.get("dlon", 0.0)))
-
-        fixed = ensure_ocean(lat, lon)
-        if not fixed:
-            return
-        lat2, lon2 = fixed
-
-        name = f"{species} sighting ({area})" if area else f"{species} sighting"
-        info = f"Parsed from {source_key} on {to_date_str(dt)}."
-        candidates.append(
-            Candidate(
-                date=dt,
-                species=species,
-                name=name,
-                info=info,
-                area=area,
-                source=url,
-                latitude=float(lat2),
-                longitude=float(lon2),
-                behaviors=infer_behaviors(blob),
-                source_key=source_key,
-            )
+    candidates = [
+        Candidate(
+            date=dt,
+            species=species,
+            name=f"{species} sighting ({area})" if area else f"{species} sighting",
+            info=f"Reported by {cfg.get('credit') or source_key} on {to_date_str(dt)}. Approximate location.",
+            area=area,
+            source=url,
+            latitude=float(fixed[0]),
+            longitude=float(fixed[1]),
+            behaviors=infer_behaviors(section),
+            source_key=source_key,
         )
-
-    if sections:
-        for dt, section in sections:
-            if is_dead_observation(section):
-                continue
-            species_list = detect_species(section, force=force_species)
-            for species in species_list[:2]:
-                add_candidate(dt, section, species)
-    else:
-        if not is_dead_observation(text):
-            dt = parse_date_from_url(url, tz_name) or today
-            species_list = detect_species(text, force=force_species)
-            for species in species_list[:2]:
-                add_candidate(dt, text, species)
-
+        for species, (dt, section) in latest.items()
+    ]
     candidates.sort(key=lambda c: c.date, reverse=True)
     return candidates[:max_items]
 
@@ -845,9 +880,14 @@ def parse_rss_feed(cfg: Dict[str, Any], session: requests.Session, tz_name: str,
         summary = (entry.get("summary") or entry.get("description") or "").strip()
         link = (entry.get("link") or url).strip()
 
-        blob = (title + "\n" + summary).strip()
+        if cfg.get("title_match") and not re.search(cfg["title_match"], title, re.IGNORECASE):
+            continue
 
-        species_list = detect_species(blob, force=force_species)
+        blob = (title + "\n" + summary).strip()
+        if cfg.get("use_content"):
+            blob += "\n" + normalize_text(" ".join(c.get("value", "") for c in entry.get("content") or []))
+
+        species_list = detect_species(drop_negated(blob), force=force_species)
         if not species_list:
             continue
 
@@ -871,7 +911,7 @@ def parse_rss_feed(cfg: Dict[str, Any], session: requests.Session, tz_name: str,
 
         species = species_list[0]
         name = f"{species} sighting ({area})" if area else f"{species} sighting"
-        info = f"From RSS feed {source_key} on {to_date_str(dt)}."
+        info = f"Reported by {cfg.get('credit') or source_key} on {to_date_str(dt)}. Approximate location."
 
         candidates.append(
             Candidate(
@@ -892,7 +932,11 @@ def parse_rss_feed(cfg: Dict[str, Any], session: requests.Session, tz_name: str,
             break
 
     candidates.sort(key=lambda c: c.date, reverse=True)
-    return candidates[:max_items]
+    # Same rule as web pages: newest per species at any one spot.
+    newest: Dict[Tuple[str, float, float], Candidate] = {}
+    for c in candidates:
+        newest.setdefault((c.species, c.latitude, c.longitude), c)
+    return list(newest.values())[:max_items]
 
 
 # -------------------------

@@ -40,25 +40,10 @@ sources:
   # -------------------------
   # CANADA / USA (Salish Sea & Pacific NW)
   # -------------------------
-  - key: orcanetwork_recent
-    parser: orcanetwork_recent_sightings
-    url: https://www.orcanetwork.org/recent-sightings
-    area: "Salish Sea (offshore), BC/WA, Canada/USA"
-    latitude: 48.45
-    longitude: -123.05
-    max_items: 15
-    uncertain_offshore_nudge: { dlat: 0.00, dlon: 0.00 }
-  - key: whalesanddolphinsbc_latest
-    parser: generic_dated_page
-    url: https://whalesanddolphinsbc.com/latest-sightings/
-    area: "Vancouver Island (offshore), BC, Canada"
-    latitude: 48.55
-    longitude: -123.45
-    max_items: 15
-    uncertain_offshore_nudge: { dlat: 0.02, dlon: -0.03 }
   - key: eaglewing_daily
     parser: eaglewing_daily_sighting_report
     url: https://eaglewingtours.com/daily-sighting-report/
+    credit: "Eagle Wing Tours"
     area: "Victoria (offshore), BC, Canada"
     latitude: 48.41
     longitude: -123.45
@@ -67,6 +52,8 @@ sources:
   - key: victoria_whalewatching_log
     parser: victoriawhalewatching_captains_log
     url: https://www.victoriawhalewatching.com/captains_log/
+    credit: "SpringTide Whale Watching"
+    title_only: true
     area: "Juan de Fuca Strait (offshore), BC, Canada"
     latitude: 48.40
     longitude: -124.10
@@ -74,7 +61,9 @@ sources:
     uncertain_offshore_nudge: { dlat: 0.00, dlon: 0.00 }
   - key: sanjuan_safaris_whale_report
     parser: article_basic
-    url: https://www.sanjuansafaris.com/whale-report/
+    url: https://www.sanjuansafaris.com/whale-report
+    credit: "San Juan Safaris"
+    section_pick: '(?s)Read more\s+about\s+([^\n]+)'
     area: "San Juan Islands (offshore), WA, USA"
     latitude: 48.55
     longitude: -123.15
@@ -83,33 +72,12 @@ sources:
   # -------------------------
   # USA (California)
   # -------------------------
-  - key: monterey_sightings
-    parser: montereybay_sightings
-    url: https://montereybaywhalewatch.com/sightings/slstcurr/
-    area: "Monterey Bay (offshore), CA, USA"
-    latitude: 36.80
-    longitude: -122.10
-    max_items: 15
-    uncertain_offshore_nudge: { dlat: 0.00, dlon: 0.00 }
-  - key: monterey_bay_whalewatch_sightings_alt
-    parser: generic_dated_page
-    url: https://www.gowhales.com/sightings/slst0303/
-    area: "Monterey Bay (offshore), CA, USA"
-    latitude: 36.62
-    longitude: -122.05
-    max_items: 15
-    uncertain_offshore_nudge: { dlat: 0.01, dlon: -0.02 }
-  - key: captain_dave_sightings_log
-    parser: generic_dated_page
-    url: https://dolphinsafari.com/category/sightings-log/
-    area: "Dana Point (offshore), CA, USA"
-    latitude: 33.43
-    longitude: -117.70
-    max_items: 15
-    uncertain_offshore_nudge: { dlat: 0.01, dlon: -0.02 }
   - key: dolphinsafari_log
     parser: dolphinsafari_sightings_log
     url: https://www.dolphinsafari.com/sightings-log/
+    credit: "Captain Dave's Dolphin & Whale Safari"
+    # Rows are: date / number of trips / what was seen. Anything else is menu text.
+    section_pick: '^\s*\d+\s*\n\s*([^\n]+)'
     area: "Dana Point (offshore), CA, USA"
     latitude: 33.45
     longitude: -117.75
@@ -117,7 +85,10 @@ sources:
     uncertain_offshore_nudge: { dlat: 0.00, dlon: 0.00 }
   - key: san_diego_whale_watch_recent
     parser: generic_dated_page
-    url: https://sdwhalewatch.com/category/recent-sightings/
+    url: https://sdwhalewatch.com/recent-sightings/
+    credit: "San Diego Whale Watch"
+    title_before: true
+    section_end: 'Read More|Recent Sightings'
     area: "San Diego (offshore), CA, USA"
     latitude: 32.70
     longitude: -117.45
@@ -126,6 +97,9 @@ sources:
   - key: next_level_sailing_report
     parser: generic_dated_page
     url: https://www.nextlevelsailing.com/blog/whale-watching-report/
+    credit: "Next Level Sailing"
+    # Read the tally line(s) only; the story below also mentions whales not seen that day.
+    section_pick: '^\s*((?:(?:AM|PM|Noon|Sunset)\b[^\n]*\s*)+|[^\n]+)'
     area: "San Diego (offshore), CA, USA"
     latitude: 32.73
     longitude: -117.45
@@ -136,34 +110,23 @@ sources:
   # -------------------------
   - key: hawaiianadventures_weekly
     parser: hawaiianadventures_weekly_whale_report
-    url: https://www.hawaiianadventureskona.com/humpback-whales/weekly-whale-report/
+    url: https://www.hawaiianadventureskona.com/whalereport
+    credit: "Hawaiian Adventures Kona"
+    section_end: 'Read More'
     area: "Kona (offshore), HI, USA"
     latitude: 19.70
     longitude: -156.10
     max_items: 15
     uncertain_offshore_nudge: { dlat: 0.00, dlon: 0.00 }
-  - key: hawaii_newsnow_article
-    parser: article_basic
-    url: https://www.hawaiinewsnow.com/2026/01/12/humpback-whale-mugs-boat-lahaina-several-times/
-    area: "Lahaina (offshore), Maui, HI, USA"
-    latitude: 20.88
-    longitude: -156.70
-    max_items: 15
-    uncertain_offshore_nudge: { dlat: 0.00, dlon: 0.00 }
   # -------------------------
   # CANADA (Atlantic / Bay of Fundy)
   # -------------------------
-  - key: brier_island_whale_sightings
-    parser: generic_dated_page
-    url: https://brierislandwhalewatch.com/whale-watching/whale-sightings/
-    area: "Bay of Fundy (offshore), NS, Canada"
-    latitude: 44.25
-    longitude: -66.40
-    max_items: 15
-    uncertain_offshore_nudge: { dlat: 0.01, dlon: -0.02 }
   - key: quoddy_link_marine_blog
     parser: generic_dated_page
     url: https://quoddylinkmarine.com/blog/
+    credit: "Quoddy Link Marine"
+    title_before: true
+    section_end: '\.\.\.|\u2026'
     area: "Bay of Fundy (offshore), NB, Canada"
     latitude: 44.95
     longitude: -66.85
@@ -175,6 +138,8 @@ sources:
   - key: akureyri_blog
     parser: whalewatchingakureyri_blog
     url: https://www.whalewatchingakureyri.is/new-blog/
+    credit: "Whale Watching Akureyri"
+    section_end: 'Read More'
     area: "Eyjafjordur (offshore), Akureyri, Iceland"
     latitude: 65.75
     longitude: -18.20
@@ -183,14 +148,19 @@ sources:
   - key: elding_diary
     parser: elding_whale_diary
     url: https://elding.is/whale-diary
+    credit: "Elding"
+    section_end: 'Preview Image'
     area: "Faxafloi Bay (offshore), Reykjavik, Iceland"
     latitude: 64.20
     longitude: -22.40
     max_items: 15
     uncertain_offshore_nudge: { dlat: 0.00, dlon: 0.00 }
   - key: seatrips_diary
-    parser: seatrips_whale_diary
-    url: https://seatrips.is/news/whale-diary-january/
+    parser: rss_feed
+    url: https://seatrips.is/feed/
+    credit: "Sea Trips Reykjavik"
+    title_match: 'diary'
+    use_content: true
     area: "Reykjavik (offshore), Iceland"
     latitude: 64.18
     longitude: -22.60
@@ -199,95 +169,14 @@ sources:
   # -------------------------
   # AUSTRALIA (whales + sharks)
   # -------------------------
-  - key: whale_watch_wa
-    parser: whalewatchwesternaustralia_daily
-    url: https://whalewatchwesternaustralia.com/killer-whale-tours-in-january/
-    area: "Bremer Canyon (offshore), WA, Australia"
-    latitude: -34.70
-    longitude: 119.90
-    max_items: 15
-    uncertain_offshore_nudge: { dlat: 0.00, dlon: 0.00 }
-  - key: whale_watching_sydney_sightings
-    parser: generic_dated_page
-    url: https://www.whalewatchingsydney.com.au/whale-sightings/
-    area: "Sydney (offshore), NSW, Australia"
-    latitude: -33.85
-    longitude: 151.55
-    max_items: 15
-    uncertain_offshore_nudge: { dlat: -0.01, dlon: 0.02 }
-  - key: captain_cook_sydney_sightings
-    parser: generic_dated_page
-    url: https://www.captaincook.com.au/sydney/whale-watching/whale-sightings/
-    area: "Sydney (offshore), NSW, Australia"
-    latitude: -33.87
-    longitude: 151.55
-    max_items: 15
-    uncertain_offshore_nudge: { dlat: -0.01, dlon: 0.02 }
   # shark sources removed — not whales
   # -------------------------
   # UK / Ireland (sightings aggregators)
   # -------------------------
   # ORCA surveys Hamburg→North Cape and North Sea ferry routes — reports humpbacks
-  - key: orca_blog_north_sea
-    parser: generic_dated_page
-    url: https://orca.org.uk/news-blog
-    area: "North Sea / Norwegian coast (offshore)"
-    latitude: 58.0
-    longitude: 4.0
-    max_items: 15
-    force_species: ["Humpback", "Fin Whale"]
-    uncertain_offshore_nudge: { dlat: 0.02, dlon: 0.02 }
-  - key: uk_seawatch_sightings
-    parser: article_basic
-    url: https://www.seawatchfoundation.org.uk/sightings/
-    area: "United Kingdom (offshore)"
-    latitude: 57.50
-    longitude: -6.50
-    max_items: 15
-    uncertain_offshore_nudge: { dlat: 0.00, dlon: 0.00 }
-  - key: hwdt_whale_track_recent
-    parser: generic_dated_page
-    url: https://www.whaletrack.hwdt.org/
-    area: "Hebrides (offshore), Scotland, UK"
-    latitude: 57.70
-    longitude: -6.90
-    max_items: 15
-    uncertain_offshore_nudge: { dlat: 0.01, dlon: -0.02 }
-  - key: uk_hwdt_sightings
-    parser: article_basic
-    url: https://hwdt.org/sightings/
-    area: "Hebrides (offshore), Scotland, UK"
-    latitude: 57.60
-    longitude: -7.10
-    max_items: 15
-    uncertain_offshore_nudge: { dlat: 0.00, dlon: 0.00 }
   # -------------------------
   # RSS feeds (extra global/UK/US coverage)
   # -------------------------
-  - key: wdc_uk_feed
-    parser: rss_feed
-    url: https://uk.whales.org/feed/
-    area: "UK waters (offshore)"
-    latitude: 50.00
-    longitude: -5.60
-    max_items: 15
-    uncertain_offshore_nudge: { dlat: 0.02, dlon: -0.02 }
-  - key: wdc_us_feed
-    parser: rss_feed
-    url: https://us.whales.org/feed/
-    area: "US Atlantic (offshore)"
-    latitude: 41.60
-    longitude: -70.30
-    max_items: 15
-    uncertain_offshore_nudge: { dlat: 0.02, dlon: -0.02 }
-  - key: world_cetacean_alliance_feed
-    parser: rss_feed
-    url: https://worldcetaceanalliance.org/feed/
-    area: "Global (offshore)"
-    latitude: 0.00
-    longitude: -20.00
-    max_items: 15
-    uncertain_offshore_nudge: { dlat: 0.02, dlon: -0.02 }
   # -------------------------
   # SOUTH AFRICA (shark program)
   # -------------------------
@@ -295,14 +184,6 @@ sources:
   # -------------------------
   # PORTUGAL (Azores anchor)
   # -------------------------
-  - key: pt_azores_whales
-    parser: article_basic
-    url: https://www.visitazores.com/en/whale-watching
-    area: "Azores (offshore), Portugal"
-    latitude: 38.55
-    longitude: -28.10
-    max_items: 15
-    uncertain_offshore_nudge: { dlat: 0.00, dlon: 0.00 }
   # -------------------------
   # iNaturalist — original 14 queries
   # -------------------------
@@ -1716,16 +1597,6 @@ sources:
     uncertain_offshore_nudge: { dlat: 0.00, dlon: 0.00 }
 
   # Project Jonah NZ — NZ whale rescue org, posts dated sighting news
-  - key: project_jonah_nz
-    parser: generic_dated_page
-    url: https://projectjonah.org.nz/news/
-    area: "New Zealand"
-    latitude: -41.00
-    longitude: 174.00
-    max_items: 15
-    force_species: ["Humpback", "Orca", "Sperm whale"]
-    uncertain_offshore_nudge: { dlat: 0.00, dlon: 0.00 }
-
   # ── GBIF Australia & New Zealand ─────────────────────────────────────────────
   # GBIF aggregates verified human observations from CSIRO, Australian Museum,
   # Queensland Museum, Museums Victoria, Te Papa (NZ), DOC NZ, and universities.
@@ -2174,33 +2045,6 @@ sources:
   # Norwegian whale watching operators — sighting logs (HTML)
   # Andenes (Vesterålen) is the primary humpback + sperm whale hub
   # -------------------------
-  - key: andenes_whale_safari
-    parser: article_basic
-    url: https://www.andeneswhalewatching.com/
-    area: "Andenes, Vesterålen, Norway (offshore)"
-    latitude: 69.3
-    longitude: 16.1
-    max_items: 15
-    uncertain_offshore_nudge: { dlat: 0.00, dlon: 0.02 }
-
-  - key: arctic_whale_tours_tromso
-    parser: article_basic
-    url: https://www.arctic-whale.no/
-    area: "Tromsø, Norway (offshore)"
-    latitude: 69.7
-    longitude: 19.0
-    max_items: 15
-    uncertain_offshore_nudge: { dlat: 0.00, dlon: 0.02 }
-
-  - key: whale_safari_norway
-    parser: article_basic
-    url: https://whalewatching.no/
-    area: "Vesterålen, Norway (offshore)"
-    latitude: 68.8
-    longitude: 15.5
-    max_items: 15
-    uncertain_offshore_nudge: { dlat: 0.00, dlon: 0.02 }
-
   # -------------------------
   # Norwegian fjords south — Rogaland and Agder (humpbacks entering fjords)
   # -------------------------
@@ -2651,42 +2495,6 @@ sources:
   # -------------------------
   # West Coast USA (new whale watching operator logs)
   # -------------------------
-  - key: pacific_whale_foundation_maui
-    parser: article_basic
-    url: https://www.pacificwhale.org/blog/
-    area: "Maui, Hawaii (offshore), US"
-    latitude: 20.8
-    longitude: -156.5
-    max_items: 15
-    uncertain_offshore_nudge: { dlat: -0.01, dlon: 0.00 }
-
-  - key: tofino_whale_watching
-    parser: article_basic
-    url: https://www.remotespassages.com/sightings/
-    area: "Tofino, BC (offshore), Canada"
-    latitude: 49.2
-    longitude: -126.0
-    max_items: 15
-    uncertain_offshore_nudge: { dlat: 0.00, dlon: -0.02 }
-
-  - key: whale_watch_cape_cod
-    parser: article_basic
-    url: https://whalewatch.com/blog/
-    area: "Cape Cod, MA (offshore), US"
-    latitude: 42.0
-    longitude: -70.2
-    max_items: 15
-    uncertain_offshore_nudge: { dlat: 0.01, dlon: 0.00 }
-
-  - key: center_coastal_studies_blog
-    parser: article_basic
-    url: https://coastalstudies.org/news/
-    area: "Cape Cod Bay, MA (offshore), US"
-    latitude: 42.0
-    longitude: -70.2
-    max_items: 15
-    uncertain_offshore_nudge: { dlat: 0.01, dlon: 0.00 }
-
   # -------------------------
   # Alaska — expanded bbox sources (Gulf of Alaska, Bering Sea, Inside Passage)
   # -------------------------
