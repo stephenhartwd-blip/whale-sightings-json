@@ -1,5 +1,52 @@
 [
   {
+    "id": "2027-01-01-mx-humpback-01",
+    "name": "Humpback sighting (MX)",
+    "species": "Humpback",
+    "info": "iNaturalist observation by otters-blotter.",
+    "date": "2027-01-01",
+    "latitude": 20.7355826702,
+    "longitude": -105.5326686034,
+    "area": "MX",
+    "source": "https://www.inaturalist.org/observations/423057815",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2027-01-01T22:24:31Z",
+    "seasonalStatus": "Mexican Pacific breeding season"
+  },
+  {
+    "id": "2027-01-01-salish-sea-gray-01",
+    "name": "Gray Whale sighting (Salish Sea (offshore), BC/WA)",
+    "species": "Gray Whale",
+    "info": "Acartia cooperative sighting (1 sighted). Source: Spotter-API. Latest of 2 reports of this group.",
+    "date": "2027-01-01",
+    "latitude": 48.11984,
+    "longitude": -122.52056,
+    "area": "Salish Sea (offshore), BC/WA",
+    "source": "https://acartia.io/#9aceea3d-a283-4245-8047-e0b2d806186d",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2027-01-01T22:19:00Z"
+  },
+  {
+    "id": "2027-01-01-salish-sea-humpback-02",
+    "name": "Humpback sighting (Salish Sea (offshore), BC/WA)",
+    "species": "Humpback",
+    "info": "Acartia cooperative sighting (3 sighted). Source: Spotter-API.",
+    "date": "2027-01-01",
+    "latitude": 48.03113,
+    "longitude": -122.61683,
+    "area": "Salish Sea (offshore), BC/WA",
+    "source": "https://acartia.io/#0e5ff0e7-cfb2-4989-bbb9-c9339be61004",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2027-01-01T22:15:00Z",
+    "notable": true
+  },
+  {
     "id": "2027-01-01-salish-sea-orca-01",
     "name": "Orca sighting (Salish Sea (offshore), BC/WA)",
     "species": "Orca",
@@ -48,21 +95,6 @@
     "seasonalStatus": "Salish Sea (SRKW range)"
   },
   {
-    "id": "2027-01-01-salish-sea-gray-01",
-    "name": "Gray Whale sighting (Salish Sea (offshore), BC/WA)",
-    "species": "Gray Whale",
-    "info": "Acartia cooperative sighting (1 sighted). Source: Spotter-API.",
-    "date": "2027-01-01",
-    "latitude": 48.09902,
-    "longitude": -122.54728,
-    "area": "Salish Sea (offshore), BC/WA",
-    "source": "https://acartia.io/#43520633-2cb1-4350-b0b6-277f95164613",
-    "behaviors": [
-      "reported"
-    ],
-    "observedAt": "2027-01-01T21:55:00Z"
-  },
-  {
     "id": "2027-01-01-seadrift-rd-stinson--gray-02",
     "name": "Gray Whale sighting (Seadrift Rd, Stinson Beach, CA, US)",
     "species": "Gray Whale",
@@ -78,7 +110,7 @@
     "observedAt": "2027-01-01T21:00:58Z"
   },
   {
-    "id": "2027-01-01-salish-sea-humpback-01",
+    "id": "2027-01-01-salish-sea-humpback-03",
     "name": "Humpback sighting (Salish Sea (offshore), BC/WA)",
     "species": "Humpback",
     "info": "Acartia cooperative sighting (1 sighted). Source: Spotter-API. Latest of 2 reports of this group.",
@@ -110,7 +142,7 @@
     "seasonalStatus": "Salish Sea (SRKW range)"
   },
   {
-    "id": "2027-01-01-eyjafjordur-humpback-02",
+    "id": "2027-01-01-eyjafjordur-humpback-04",
     "name": "Humpback sighting (Eyjafjordur (offshore), Akureyri, Iceland)",
     "species": "Humpback",
     "info": "Reported by Whale Watching Akureyri on 2027-01-01. Approximate location.",
@@ -1242,23 +1274,7 @@
     "seasonalStatus": "Mexican Pacific breeding season"
   },
   {
-    "id": "2026-12-28-nayarit-mx-humpback-11",
-    "name": "Humpback sighting (Nayarit, MX)",
-    "species": "Humpback",
-    "info": "iNaturalist observation by tidechaser96.",
-    "date": "2026-12-28",
-    "latitude": 20.6861527491,
-    "longitude": -105.303269695,
-    "area": "Nayarit, MX",
-    "source": "https://www.inaturalist.org/observations/422657513",
-    "behaviors": [
-      "reported"
-    ],
-    "observedAt": "2026-12-28T16:09:00Z",
-    "seasonalStatus": "Mexican Pacific breeding season"
-  },
-  {
-    "id": "2026-12-28-hi-us-humpback-12",
+    "id": "2026-12-28-hi-us-humpback-11",
     "name": "Humpback sighting (HI, US)",
     "species": "Humpback",
     "info": "iNaturalist observation by crg1998.",
@@ -1277,7 +1293,7 @@
     "seasonalStatus": "Hawaii breeding season"
   },
   {
-    "id": "2026-12-28-faxafloi-bay-humpback-13",
+    "id": "2026-12-28-faxafloi-bay-humpback-12",
     "name": "Humpback sighting (Faxafloi Bay (offshore), Reykjavik, Iceland)",
     "species": "Humpback",
     "info": "Reported by Elding on 2026-12-28. Approximate location.",
@@ -1325,22 +1341,6 @@
     "photoLicense": "cc-by-nc",
     "photoAttribution": "(c) mwang, some rights reserved (CC BY-NC)",
     "seasonalStatus": "California migration corridor"
-  },
-  {
-    "id": "2026-12-27-salish-sea-orca-02",
-    "name": "Orca sighting (Salish Sea (offshore), BC/WA)",
-    "species": "Orca",
-    "info": "Acartia cooperative sighting (3 sighted). Source: Spotter-API. Latest of 6 reports of this group.",
-    "date": "2026-12-27",
-    "latitude": 48.21648,
-    "longitude": -122.59637,
-    "area": "Salish Sea (offshore), BC/WA",
-    "source": "https://acartia.io/#c74f5ed0-88a7-4b9f-a500-8c78e56d9303",
-    "behaviors": [
-      "reported"
-    ],
-    "observedAt": "2026-12-27T23:12:00Z",
-    "seasonalStatus": "Salish Sea (SRKW range)"
   },
   {
     "id": "2026-12-27-wa-us-gray-02",
@@ -1426,7 +1426,7 @@
     "notable": true
   },
   {
-    "id": "2026-12-27-washington-us-orca-03",
+    "id": "2026-12-27-washington-us-orca-02",
     "name": "Orca sighting (Washington, US)",
     "species": "Orca",
     "info": "iNaturalist observation by rjedig.",
