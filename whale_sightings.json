@@ -3,20 +3,36 @@
     "id": "2027-01-01-salish-sea-orca-01",
     "name": "Orca sighting (Salish Sea (offshore), BC/WA)",
     "species": "Orca",
-    "info": "Acartia cooperative sighting (28 sighted). Source: Spotter-API. Latest of 10 reports of this group.",
+    "info": "Acartia cooperative sighting (10 sighted). Source: Spotter-API. Latest of 13 reports of this group.",
     "date": "2027-01-01",
-    "latitude": 48.09945,
-    "longitude": -122.46914,
+    "latitude": 47.37766,
+    "longitude": -122.82229,
     "area": "Salish Sea (offshore), BC/WA",
-    "source": "https://acartia.io/#567c976a-4132-40bb-b8a4-64f057c56db5",
+    "source": "https://acartia.io/#4d97c203-b04b-4565-abce-23c0ac4bd383",
     "behaviors": [
       "reported"
     ],
-    "observedAt": "2027-01-01T22:33:00Z",
+    "observedAt": "2027-01-01T22:48:00Z",
     "seasonalStatus": "Salish Sea (SRKW range)"
   },
   {
     "id": "2027-01-01-salish-sea-orca-02",
+    "name": "Orca sighting (Salish Sea (offshore), BC/WA)",
+    "species": "Orca",
+    "info": "Acartia cooperative sighting (28 sighted). Source: Spotter-API. Latest of 11 reports of this group.",
+    "date": "2027-01-01",
+    "latitude": 48.0632,
+    "longitude": -122.41585,
+    "area": "Salish Sea (offshore), BC/WA",
+    "source": "https://acartia.io/#902cb0c7-cae8-4ff1-acf1-b91a356d5b3a",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2027-01-01T22:46:00Z",
+    "seasonalStatus": "Salish Sea (SRKW range)"
+  },
+  {
+    "id": "2027-01-01-salish-sea-orca-03",
     "name": "Orca sighting (Salish Sea (offshore), BC/WA)",
     "species": "Orca",
     "info": "Acartia cooperative sighting (5 sighted). Source: Spotter-API. Latest of 3 reports of this group.",
@@ -29,22 +45,6 @@
       "reported"
     ],
     "observedAt": "2027-01-01T22:33:00Z",
-    "seasonalStatus": "Salish Sea (SRKW range)"
-  },
-  {
-    "id": "2027-01-01-salish-sea-orca-03",
-    "name": "Orca sighting (Salish Sea (offshore), BC/WA)",
-    "species": "Orca",
-    "info": "Acartia cooperative sighting (10 sighted). Source: Spotter-API. Latest of 12 reports of this group.",
-    "date": "2027-01-01",
-    "latitude": 47.34626,
-    "longitude": -122.81045,
-    "area": "Salish Sea (offshore), BC/WA",
-    "source": "https://acartia.io/#a4019e02-d5d1-49ff-897a-06ecd3a4e74b",
-    "behaviors": [
-      "reported"
-    ],
-    "observedAt": "2027-01-01T22:26:00Z",
     "seasonalStatus": "Salish Sea (SRKW range)"
   },
   {
@@ -154,6 +154,21 @@
     "behaviors": [
       "reported"
     ]
+  },
+  {
+    "id": "2027-01-01-victoria-humpback-05",
+    "name": "Humpback sighting (Victoria (offshore), BC, Canada)",
+    "species": "Humpback",
+    "info": "Reported by Eagle Wing Tours on 2027-01-01. Approximate location.",
+    "date": "2027-01-01",
+    "latitude": 48.41,
+    "longitude": -123.45,
+    "area": "Victoria (offshore), BC, Canada",
+    "source": "https://eaglewingtours.com/daily-sighting-report/",
+    "behaviors": [
+      "reported"
+    ],
+    "notable": true
   },
   {
     "id": "2026-12-31-salish-sea-orca-01",
@@ -315,21 +330,6 @@
     "photoURL": "https://inaturalist-open-data.s3.amazonaws.com/photos/780023984/medium.jpg",
     "photoLicense": "cc-by",
     "photoAttribution": "(c) Damon H, some rights reserved (CC BY)",
-    "notable": true
-  },
-  {
-    "id": "2026-12-31-victoria-humpback-02",
-    "name": "Humpback sighting (Victoria (offshore), BC, Canada)",
-    "species": "Humpback",
-    "info": "Reported by Eagle Wing Tours on 2026-12-31. Approximate location.",
-    "date": "2026-12-31",
-    "latitude": 48.41,
-    "longitude": -123.45,
-    "area": "Victoria (offshore), BC, Canada",
-    "source": "https://eaglewingtours.com/daily-sighting-report/",
-    "behaviors": [
-      "reported"
-    ],
     "notable": true
   },
   {
@@ -4271,6 +4271,22 @@
     "notable": true
   },
   {
+    "id": "2026-12-04-reykjavik-humpback-02",
+    "name": "Humpback sighting (Reykjavik (offshore), Iceland)",
+    "species": "Humpback",
+    "info": "Reported by Sea Trips Reykjavik on 2026-12-04. Approximate location.",
+    "date": "2026-12-04",
+    "latitude": 64.18,
+    "longitude": -22.6,
+    "area": "Reykjavik (offshore), Iceland",
+    "source": "https://seatrips.is/whale-watching-daily-diary-4th-december-2026/",
+    "behaviors": [
+      "reported",
+      "feeding",
+      "traveling"
+    ]
+  },
+  {
     "id": "2026-12-04-seaside-or-97138-usa-gray-01",
     "name": "Gray Whale sighting (Seaside, OR 97138, USA)",
     "species": "Gray Whale",
@@ -4287,7 +4303,7 @@
     "seasonalStatus": "California migration corridor"
   },
   {
-    "id": "2026-12-04-western-cape-humpback-02",
+    "id": "2026-12-04-western-cape-humpback-03",
     "name": "Humpback sighting (Western Cape)",
     "species": "Humpback",
     "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-04.",
@@ -4317,7 +4333,7 @@
     "notable": true
   },
   {
-    "id": "2026-12-04-new-zealand-humpback-03",
+    "id": "2026-12-04-new-zealand-humpback-04",
     "name": "Humpback sighting (New Zealand)",
     "species": "Humpback",
     "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-04.",
@@ -4332,7 +4348,7 @@
     "notable": true
   },
   {
-    "id": "2026-12-04-canterbury-humpback-04",
+    "id": "2026-12-04-canterbury-humpback-05",
     "name": "Humpback sighting (Canterbury)",
     "species": "Humpback",
     "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-04.",
@@ -4347,7 +4363,7 @@
     "notable": true
   },
   {
-    "id": "2026-12-04-canterbury-humpback-05",
+    "id": "2026-12-04-canterbury-humpback-06",
     "name": "Humpback sighting (Canterbury)",
     "species": "Humpback",
     "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-04.",
@@ -4362,7 +4378,7 @@
     "notable": true
   },
   {
-    "id": "2026-12-04-pacific-ocean-humpback-06",
+    "id": "2026-12-04-pacific-ocean-humpback-07",
     "name": "Humpback sighting (Pacific Ocean (GBIF))",
     "species": "Humpback",
     "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-04.",
@@ -4422,7 +4438,7 @@
     "notable": true
   },
   {
-    "id": "2026-12-04-dare-county-nc-usa-humpback-07",
+    "id": "2026-12-04-dare-county-nc-usa-humpback-08",
     "name": "Humpback sighting (Dare County, NC, USA)",
     "species": "Humpback",
     "info": "iNaturalist observation by garryaceae.",
@@ -4438,7 +4454,7 @@
     "notable": true
   },
   {
-    "id": "2026-12-04-simon-s-town-cape-to-humpback-08",
+    "id": "2026-12-04-simon-s-town-cape-to-humpback-09",
     "name": "Humpback sighting (Simon's Town, Cape Town, 7975, South Africa)",
     "species": "Humpback",
     "info": "iNaturalist observation by slowphiebland.",
@@ -4455,22 +4471,6 @@
     "photoLicense": "cc-by-nc",
     "photoAttribution": "(c) Sophie Bland, some rights reserved (CC BY-NC)",
     "notable": true
-  },
-  {
-    "id": "2026-12-04-reykjavik-humpback-09",
-    "name": "Humpback sighting (Reykjavik (offshore), Iceland)",
-    "species": "Humpback",
-    "info": "Reported by Sea Trips Reykjavik on 2026-12-04. Approximate location.",
-    "date": "2026-12-04",
-    "latitude": 64.18,
-    "longitude": -22.6,
-    "area": "Reykjavik (offshore), Iceland",
-    "source": "https://seatrips.is/whale-watching-daily-diary-4th-december-2026/",
-    "behaviors": [
-      "reported",
-      "feeding",
-      "traveling"
-    ]
   },
   {
     "id": "2026-12-03-yambuk-vic-3285-aust-sperm-01",
