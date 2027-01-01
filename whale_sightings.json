@@ -1,5 +1,19 @@
 [
   {
+    "id": "2027-01-01-eyjafjordur-humpback-01",
+    "name": "Humpback sighting (Eyjafjordur (offshore), Akureyri, Iceland)",
+    "species": "Humpback",
+    "info": "Reported by Whale Watching Akureyri on 2027-01-01. Approximate location.",
+    "date": "2027-01-01",
+    "latitude": 65.75,
+    "longitude": -18.15,
+    "area": "Eyjafjordur (offshore), Akureyri, Iceland",
+    "source": "https://www.whalewatchingakureyri.is/new-blog/",
+    "behaviors": [
+      "reported"
+    ]
+  },
+  {
     "id": "2026-12-31-salish-sea-orca-01",
     "name": "Orca sighting (Salish Sea (offshore), BC/WA)",
     "species": "Orca",
@@ -811,20 +825,6 @@
       "reported"
     ],
     "observedAt": "2026-12-29T10:17:03Z"
-  },
-  {
-    "id": "2026-12-29-eyjafjordur-humpback-14",
-    "name": "Humpback sighting (Eyjafjordur (offshore), Akureyri, Iceland)",
-    "species": "Humpback",
-    "info": "Reported by Whale Watching Akureyri on 2026-12-29. Approximate location.",
-    "date": "2026-12-29",
-    "latitude": 65.75,
-    "longitude": -18.15,
-    "area": "Eyjafjordur (offshore), Akureyri, Iceland",
-    "source": "https://www.whalewatchingakureyri.is/new-blog/",
-    "behaviors": [
-      "reported"
-    ]
   },
   {
     "id": "2026-12-28-ca-us-humpback-01",
@@ -2954,6 +2954,21 @@
     "photoAttribution": "(c) Liz, some rights reserved (CC BY-NC)"
   },
   {
+    "id": "2026-12-14-black-river-sperm-01",
+    "name": "Sperm whale sighting (Black River)",
+    "species": "Sperm whale",
+    "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-14.",
+    "date": "2026-12-14",
+    "latitude": -20.299123,
+    "longitude": 57.304306,
+    "area": "Black River",
+    "source": "https://www.gbif.org/occurrence/6953731067",
+    "behaviors": [
+      "reported"
+    ],
+    "notable": true
+  },
+  {
     "id": "2026-12-13-caleta-vald-s-chubut-orca-01",
     "name": "Orca sighting (Caleta Valdés, Chubut, AR)",
     "species": "Orca",
@@ -3003,7 +3018,22 @@
     "notable": true
   },
   {
-    "id": "2026-12-13-kaikoura-new-zealand-sperm-01",
+    "id": "2026-12-13-global-sperm-01",
+    "name": "Sperm whale sighting (Global (GBIF))",
+    "species": "Sperm whale",
+    "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-13.",
+    "date": "2026-12-13",
+    "latitude": -42.731565,
+    "longitude": 173.723881,
+    "area": "Global (GBIF)",
+    "source": "https://www.gbif.org/occurrence/6954072335",
+    "behaviors": [
+      "reported"
+    ],
+    "notable": true
+  },
+  {
+    "id": "2026-12-13-kaikoura-new-zealand-sperm-02",
     "name": "Sperm whale sighting (Kaikoura, New Zealand)",
     "species": "Sperm whale",
     "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-13.",
@@ -3282,7 +3312,22 @@
     "notable": true
   },
   {
-    "id": "2026-12-09-australia-sperm-01",
+    "id": "2026-12-09-global-sperm-01",
+    "name": "Sperm whale sighting (Global (GBIF))",
+    "species": "Sperm whale",
+    "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-09.",
+    "date": "2026-12-09",
+    "latitude": -34.781868,
+    "longitude": 119.705974,
+    "area": "Global (GBIF)",
+    "source": "https://www.gbif.org/occurrence/6953807815",
+    "behaviors": [
+      "reported"
+    ],
+    "notable": true
+  },
+  {
+    "id": "2026-12-09-australia-sperm-02",
     "name": "Sperm whale sighting (Australia)",
     "species": "Sperm whale",
     "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-09.",
@@ -3660,6 +3705,36 @@
     "notable": true
   },
   {
+    "id": "2026-12-06-global-sperm-04",
+    "name": "Sperm whale sighting (Global (GBIF))",
+    "species": "Sperm whale",
+    "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-06.",
+    "date": "2026-12-06",
+    "latitude": -33.132221,
+    "longitude": -74.38587,
+    "area": "Global (GBIF)",
+    "source": "https://www.gbif.org/occurrence/6952972943",
+    "behaviors": [
+      "reported"
+    ],
+    "notable": true
+  },
+  {
+    "id": "2026-12-06-global-sperm-05",
+    "name": "Sperm whale sighting (Global (GBIF))",
+    "species": "Sperm whale",
+    "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-06.",
+    "date": "2026-12-06",
+    "latitude": -33.126276,
+    "longitude": -74.57329,
+    "area": "Global (GBIF)",
+    "source": "https://www.gbif.org/occurrence/6953599320",
+    "behaviors": [
+      "reported"
+    ],
+    "notable": true
+  },
+  {
     "id": "2026-12-06-global-blue-01",
     "name": "Blue Whale sighting (Global (GBIF))",
     "species": "Blue Whale",
@@ -3675,7 +3750,7 @@
     "notable": true
   },
   {
-    "id": "2026-12-06-victoria-sperm-04",
+    "id": "2026-12-06-victoria-sperm-06",
     "name": "Sperm whale sighting (Victoria)",
     "species": "Sperm whale",
     "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-06.",
@@ -3870,7 +3945,7 @@
     "notable": true
   },
   {
-    "id": "2026-12-06-victoria-au-sperm-05",
+    "id": "2026-12-06-victoria-au-sperm-07",
     "name": "Sperm whale sighting (Victoria, AU)",
     "species": "Sperm whale",
     "info": "iNaturalist observation by ttsquid.",
@@ -3908,6 +3983,21 @@
     "notable": true
   },
   {
+    "id": "2026-12-05-global-sperm-02",
+    "name": "Sperm whale sighting (Global (GBIF))",
+    "species": "Sperm whale",
+    "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-05.",
+    "date": "2026-12-05",
+    "latitude": -33.385583,
+    "longitude": -74.551384,
+    "area": "Global (GBIF)",
+    "source": "https://www.gbif.org/occurrence/6954012357",
+    "behaviors": [
+      "reported"
+    ],
+    "notable": true
+  },
+  {
     "id": "2026-12-05-global-blue-01",
     "name": "Blue Whale sighting (Global (GBIF))",
     "species": "Blue Whale",
@@ -3938,14 +4028,14 @@
     "notable": true
   },
   {
-    "id": "2026-12-05-kaikoura-new-zealand-sperm-02",
-    "name": "Sperm whale sighting (Kaikoura, New Zealand)",
+    "id": "2026-12-05-global-sperm-03",
+    "name": "Sperm whale sighting (Global (GBIF))",
     "species": "Sperm whale",
     "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-05.",
     "date": "2026-12-05",
     "latitude": -42.496977,
     "longitude": 173.605077,
-    "area": "Kaikoura, New Zealand",
+    "area": "Global (GBIF)",
     "source": "https://www.gbif.org/occurrence/6953805261",
     "behaviors": [
       "reported"
@@ -4074,6 +4164,21 @@
     "notable": true
   },
   {
+    "id": "2026-12-05-kaikoura-new-zealand-sperm-04",
+    "name": "Sperm whale sighting (Kaikoura, New Zealand)",
+    "species": "Sperm whale",
+    "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-05.",
+    "date": "2026-12-05",
+    "latitude": -42.496977,
+    "longitude": 173.605077,
+    "area": "Kaikoura, New Zealand",
+    "source": "https://www.gbif.org/occurrence/6953805261",
+    "behaviors": [
+      "reported"
+    ],
+    "notable": true
+  },
+  {
     "id": "2026-12-04-kaik-ura-7300-new-ze-humpback-01",
     "name": "Humpback sighting (Kaikōura 7300, New Zealand)",
     "species": "Humpback",
@@ -4093,6 +4198,22 @@
     "notable": true
   },
   {
+    "id": "2026-12-04-reykjavik-humpback-02",
+    "name": "Humpback sighting (Reykjavik (offshore), Iceland)",
+    "species": "Humpback",
+    "info": "Reported by Sea Trips Reykjavik on 2026-12-04. Approximate location.",
+    "date": "2026-12-04",
+    "latitude": 64.18,
+    "longitude": -22.6,
+    "area": "Reykjavik (offshore), Iceland",
+    "source": "https://seatrips.is/whale-watching-daily-diary-4th-december-2026/",
+    "behaviors": [
+      "reported",
+      "feeding",
+      "traveling"
+    ]
+  },
+  {
     "id": "2026-12-04-seaside-or-97138-usa-gray-01",
     "name": "Gray Whale sighting (Seaside, OR 97138, USA)",
     "species": "Gray Whale",
@@ -4109,7 +4230,7 @@
     "seasonalStatus": "California migration corridor"
   },
   {
-    "id": "2026-12-04-western-cape-humpback-02",
+    "id": "2026-12-04-western-cape-humpback-03",
     "name": "Humpback sighting (Western Cape)",
     "species": "Humpback",
     "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-04.",
@@ -4139,7 +4260,7 @@
     "notable": true
   },
   {
-    "id": "2026-12-04-new-zealand-humpback-03",
+    "id": "2026-12-04-new-zealand-humpback-04",
     "name": "Humpback sighting (New Zealand)",
     "species": "Humpback",
     "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-04.",
@@ -4154,7 +4275,7 @@
     "notable": true
   },
   {
-    "id": "2026-12-04-canterbury-humpback-04",
+    "id": "2026-12-04-canterbury-humpback-05",
     "name": "Humpback sighting (Canterbury)",
     "species": "Humpback",
     "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-04.",
@@ -4169,7 +4290,7 @@
     "notable": true
   },
   {
-    "id": "2026-12-04-canterbury-humpback-05",
+    "id": "2026-12-04-canterbury-humpback-06",
     "name": "Humpback sighting (Canterbury)",
     "species": "Humpback",
     "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-04.",
@@ -4178,6 +4299,21 @@
     "longitude": 173.66559,
     "area": "Canterbury",
     "source": "https://www.gbif.org/occurrence/6953566832",
+    "behaviors": [
+      "reported"
+    ],
+    "notable": true
+  },
+  {
+    "id": "2026-12-04-pacific-ocean-humpback-07",
+    "name": "Humpback sighting (Pacific Ocean (GBIF))",
+    "species": "Humpback",
+    "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-04.",
+    "date": "2026-12-04",
+    "latitude": 24.265464,
+    "longitude": -111.617764,
+    "area": "Pacific Ocean (GBIF)",
+    "source": "https://www.gbif.org/occurrence/6951860071",
     "behaviors": [
       "reported"
     ],
@@ -4199,7 +4335,22 @@
     "notable": true
   },
   {
-    "id": "2026-12-04-kaikoura-new-zealand-sperm-02",
+    "id": "2026-12-04-global-sperm-02",
+    "name": "Sperm whale sighting (Global (GBIF))",
+    "species": "Sperm whale",
+    "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-04.",
+    "date": "2026-12-04",
+    "latitude": -42.401739,
+    "longitude": 173.750233,
+    "area": "Global (GBIF)",
+    "source": "https://www.gbif.org/occurrence/6952297048",
+    "behaviors": [
+      "reported"
+    ],
+    "notable": true
+  },
+  {
+    "id": "2026-12-04-kaikoura-new-zealand-sperm-03",
     "name": "Sperm whale sighting (Kaikoura, New Zealand)",
     "species": "Sperm whale",
     "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-04.",
@@ -4214,22 +4365,7 @@
     "notable": true
   },
   {
-    "id": "2026-12-04-pacific-ocean-humpback-06",
-    "name": "Humpback sighting (Pacific Ocean (GBIF))",
-    "species": "Humpback",
-    "info": "GBIF record from iNaturalist research-grade observations. Observed 2026-12-04.",
-    "date": "2026-12-04",
-    "latitude": 24.265464,
-    "longitude": -111.617764,
-    "area": "Pacific Ocean (GBIF)",
-    "source": "https://www.gbif.org/occurrence/6951860071",
-    "behaviors": [
-      "reported"
-    ],
-    "notable": true
-  },
-  {
-    "id": "2026-12-04-dare-county-nc-usa-humpback-07",
+    "id": "2026-12-04-dare-county-nc-usa-humpback-08",
     "name": "Humpback sighting (Dare County, NC, USA)",
     "species": "Humpback",
     "info": "iNaturalist observation by garryaceae.",
@@ -4245,7 +4381,7 @@
     "notable": true
   },
   {
-    "id": "2026-12-04-simon-s-town-cape-to-humpback-08",
+    "id": "2026-12-04-simon-s-town-cape-to-humpback-09",
     "name": "Humpback sighting (Simon's Town, Cape Town, 7975, South Africa)",
     "species": "Humpback",
     "info": "iNaturalist observation by slowphiebland.",
@@ -4262,22 +4398,6 @@
     "photoLicense": "cc-by-nc",
     "photoAttribution": "(c) Sophie Bland, some rights reserved (CC BY-NC)",
     "notable": true
-  },
-  {
-    "id": "2026-12-04-reykjavik-humpback-09",
-    "name": "Humpback sighting (Reykjavik (offshore), Iceland)",
-    "species": "Humpback",
-    "info": "Reported by Sea Trips Reykjavik on 2026-12-04. Approximate location.",
-    "date": "2026-12-04",
-    "latitude": 64.18,
-    "longitude": -22.6,
-    "area": "Reykjavik (offshore), Iceland",
-    "source": "https://seatrips.is/whale-watching-daily-diary-4th-december-2026/",
-    "behaviors": [
-      "reported",
-      "feeding",
-      "traveling"
-    ]
   },
   {
     "id": "2026-12-03-yambuk-vic-3285-aust-sperm-01",
