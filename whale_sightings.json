@@ -1,5 +1,21 @@
 [
   {
+    "id": "2027-01-01-salish-sea-orca-01",
+    "name": "Orca sighting (Salish Sea (offshore), BC/WA)",
+    "species": "Orca",
+    "info": "Acartia cooperative sighting (10 sighted). Source: Spotter-API.",
+    "date": "2027-01-01",
+    "latitude": 47.2645,
+    "longitude": -122.55789999999999,
+    "area": "Salish Sea (offshore), BC/WA",
+    "source": "https://acartia.io/#b96f0f20-94cf-40b2-9d45-daffec608fa9",
+    "behaviors": [
+      "reported"
+    ],
+    "observedAt": "2027-01-01T16:24:00Z",
+    "seasonalStatus": "Salish Sea (SRKW range)"
+  },
+  {
     "id": "2027-01-01-eyjafjordur-humpback-01",
     "name": "Humpback sighting (Eyjafjordur (offshore), Akureyri, Iceland)",
     "species": "Humpback",
@@ -1261,22 +1277,6 @@
     "id": "2026-12-27-salish-sea-orca-05",
     "name": "Orca sighting (Salish Sea (offshore), BC/WA)",
     "species": "Orca",
-    "info": "Acartia cooperative sighting (5 sighted). Source: Spotter-API.",
-    "date": "2026-12-27",
-    "latitude": 47.96787,
-    "longitude": -122.33975,
-    "area": "Salish Sea (offshore), BC/WA",
-    "source": "https://acartia.io/#15a38009-d336-4579-bb96-23c517bcb028",
-    "behaviors": [
-      "reported"
-    ],
-    "observedAt": "2026-12-27T19:57:00Z",
-    "seasonalStatus": "Salish Sea (SRKW range)"
-  },
-  {
-    "id": "2026-12-27-salish-sea-orca-06",
-    "name": "Orca sighting (Salish Sea (offshore), BC/WA)",
-    "species": "Orca",
     "info": "Acartia cooperative sighting (4 sighted). Source: Spotter-API.",
     "date": "2026-12-27",
     "latitude": 48.59024,
@@ -1333,7 +1333,7 @@
     "notable": true
   },
   {
-    "id": "2026-12-27-washington-us-orca-07",
+    "id": "2026-12-27-washington-us-orca-06",
     "name": "Orca sighting (Washington, US)",
     "species": "Orca",
     "info": "iNaturalist observation by rjedig.",
